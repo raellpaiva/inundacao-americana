@@ -1,0 +1,31 @@
+{
+  "resolucao_m_por_pixel": 35.2,
+  "grade_celulas": [
+    512,
+    896
+  ],
+  "limiar_drenagem_celulas": 500,
+  "area_contribuinte_limiar_km2": 0.62,
+  "fonte": "AWS Terrain Tiles Terrarium (base SRTM), zoom 13, agregado 2x2",
+  "data_acesso": "09/12/2026",
+  "altitude_dem_vs_relevo_fino": {
+    "diferenca_media_m": 0.06,
+    "diferenca_abs_media_m": 0.96,
+    "diferenca_abs_max_m": 8.75
+  },
+  "hand_m": {
+    "min": 1.0,
+    "mediana": 33.9,
+    "max": 77.5
+  },
+  "twi": {
+    "min": 4.8,
+    "mediana": 7.28,
+    "max": 14.8
+  },
+  "solo_confianca": {
+    "n_amostrados_confianca_1": 400,
+    "mediana": 0.618,
+    "min": 0.468
+  }
+}

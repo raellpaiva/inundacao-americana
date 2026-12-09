@@ -243,6 +243,65 @@ quando a tabela é regenerada com `distancia_rio_v2_m`.
 
 <!-- V2-ITEM3-END -->
 
+<!-- V2-ITEM4-START -->
+
+## Variáveis físicas (v2 — item 4)
+
+**O que mudou:** quatro variáveis físicas novas, calculadas de um MDE de
+~35 m (Terrarium/SRTM, zoom 13 agregado 2x2, grade de 512×896
+células; roteamento D8 com pysheds):
+
+- **HAND** (altura acima da drenagem mais próxima): drenagem = células com
+  área contribuinte ≥ 500 células
+  (~0.62 km²). Mediana 33.9 m
+  (mín. 1.0 m, máx. 77.5 m).
+  Método: pysheds compute_hand (caminho de fluxo).
+- **TWI** (índice topográfico de umidade): mediana 7.28.
+- **Acúmulo de fluxo** (`acum_fluxo_log_km2`, log10 da área contribuinte).
+- **Curvatura** (`curvatura_1m`, laplaciano do MDE).
+
+**Limitação da rede de drenagem (importante):** o D8 NÃO reproduz o
+Ribeirão Quilombo: a acumulação máxima no MDE é de 1.148 células
+(~1,4 km²) e, sobre a linha OSM do Quilombo, a acumulação mediana é 3
+células (máx. 259). O SRTM de 30 m não resolve os córregos estreitos,
+canalizados e em parte cobertos da área urbana, e o recorte corta as
+nascentes (o Quilombo nasce fora do município). HAND/TWI/fluxo são
+calculados como definidos, mas carregam pouco sinal de drenagem real —
+a ablação abaixo testa se mesmo assim ajudam.
+
+Sanidade: a altitude amostrada do MDE agregado difere da grade fina
+(`relevo_fino.csv`) em média 0.96 m
+(máx. 8.75 m) — compatível com a
+agregação de ~35 m.
+
+**Distância ao rio:** `distancia_rio_m` agora é a distância ao **traçado real**
+(item 3, BallTree haversine sobre vértices densificados a 25 m), não mais a
+1 ponto por rio. `rio_mais_proximo` passa a ser o rio do traçado.
+
+**Solo:** a classe imputada continua a do vizinho amostrado mais próximo,
+mas agora acompanhada de `solo_confianca = exp(-d/1000)` (1,0 no ponto
+amostrado; mediana 0.618). A incerteza fica
+explícita em vez de escondida.
+
+**Uso do solo / impermeabilização:** a tentativa de ler o raster MapBiomas
+por janela (Coleção 10, 2024, via range-read) **falhou**: o bucket
+`storage.googleapis.com/mapbiomas-public` devolve **403 neste ambiente**
+(testado nas coleções 6, 8 e 10; outros buckets e o S3 funcionam). Por isso
+não há percentual de área impermeável por ponto nem classe MapBiomas por
+ponto — mantém-se a classe `Area_Urbana` do BDIA como indicador de
+impermeabilização, como na v1. Pendência para o Antonio: baixar o raster no
+navegador (plataforma MapBiomas) ou pedir a um computador fora deste
+ambiente.
+
+**Ablação — o solo ajuda?** (RF, validação espacial, rótulo v2, 36 positivos):
+com solo + físicas, PR-AUC 0.395; sem solo, PR-AUC
+0.375; só com as features da v1 (sem as físicas), PR-AUC
+0.410. Conclusão: o solo AJUDA (diferença a favor de mantê-lo).
+As variáveis físicas não melhoram a PR-AUC
+em relação às features da v1 sobre o rótulo v2.
+
+<!-- V2-ITEM4-END -->
+
 ## O que melhoraria o modelo (por ordem de impacto)
 
 1. Mais rótulos reais: registros de ocorrência da Defesa Civil de Americana (pontos exatos

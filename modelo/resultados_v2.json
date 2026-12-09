@@ -625,6 +625,83 @@
         "mediana": 4436.5,
         "media": 4537.9
       }
+    },
+    "4_variaveis_fisicas": {
+      "descricao": "HAND, TWI, acúmulo de fluxo e curvatura de MDE ~35 m (pysheds D8); distância ao traçado real do rio; solo_confianca; ablação do solo no rótulo v2",
+      "hand_modo": "pysheds compute_hand (caminho de fluxo)",
+      "mde": {
+        "resolucao_m_por_pixel": 35.2,
+        "grade_celulas": [
+          512,
+          896
+        ],
+        "limiar_drenagem_celulas": 500,
+        "fonte": "AWS Terrain Tiles Terrarium (SRTM), zoom 13 agregado 2x2"
+      },
+      "sanidade_altitude": {
+        "diferenca_media_m": 0.06,
+        "diferenca_abs_media_m": 0.96,
+        "diferenca_abs_max_m": 8.75
+      },
+      "hand_m": {
+        "min": 1.0,
+        "mediana": 33.9,
+        "max": 77.5
+      },
+      "twi": {
+        "min": 4.8,
+        "mediana": 7.28,
+        "max": 14.8
+      },
+      "solo_confianca": {
+        "n_amostrados_confianca_1": 400,
+        "mediana": 0.618,
+        "min": 0.468
+      },
+      "mapbiomas": {
+        "tentativa_ok": false,
+        "detalhe": {
+          "url": "https://storage.googleapis.com/mapbiomas-public/initiatives/brasil/collection_10/lulc/coverage/brazil_coverage_2024.tif",
+          "erro": "RasterioIOError: HTTP response code: 403"
+        },
+        "conclusao": "raster inacessível neste ambiente (403 em todas as coleções tentadas); mantida a classe Area_Urbana do BDIA como indicador de impermeabilização"
+      },
+      "ablacao_rotulo_v2_rf_espacial": {
+        "com_solo_e_fisicas": {
+          "pr_auc": 0.395197615815418,
+          "roc_auc": 0.9335147002672777,
+          "precisao": 0.52,
+          "recall": 0.3611111111111111,
+          "f1": 0.4262295081967213,
+          "pr_auc_ic95": [
+            0.268,
+            0.577
+          ]
+        },
+        "sem_solo": {
+          "pr_auc": 0.3747312327281206,
+          "roc_auc": 0.9172274723176785,
+          "precisao": 0.5,
+          "recall": 0.2777777777777778,
+          "f1": 0.35714285714285715,
+          "pr_auc_ic95": [
+            0.238,
+            0.553
+          ]
+        },
+        "so_features_v1": {
+          "pr_auc": 0.410221878135056,
+          "roc_auc": 0.9258662657502864,
+          "precisao": 0.4722222222222222,
+          "recall": 0.4722222222222222,
+          "f1": 0.4722222222222222,
+          "pr_auc_ic95": [
+            0.28,
+            0.597
+          ]
+        },
+        "n_positivos_v2": 36
+      }
     }
   }
 }
