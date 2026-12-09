@@ -302,6 +302,53 @@ em relação às features da v1 sobre o rótulo v2.
 
 <!-- V2-ITEM4-END -->
 
+<!-- V2-ITEM5-START -->
+
+## Pipeline, calibração e probabilidades out-of-fold (v2 — item 5)
+
+**O que mudou:** `pd.get_dummies` foi trocado por um sklearn **Pipeline**
+(ColumnTransformer + OneHotEncoder(handle_unknown="ignore")) — o app pode
+prever pontos novos sem refazer o one-hot manualmente. As probabilidades
+foram **calibradas** com CalibratedClassifierCV, método **sigmoid** (Platt):
+com só 3.0% de positivos, a isotônica precisaria de muito mais
+dados para estimar a curva sem sobreajustar. A calibração é espacial (os
+splits internos respeitam os blocos — passados como lista de índices, porque
+o sklearn 1.9 não roteia `groups` para dentro do CalibratedClassifierCV).
+
+**Comparação OOF calibrada (validação espacial, rótulo v2, 36 positivos):**
+
+| Modelo | PR-AUC (IC 95%) | ROC-AUC | Precisão | Recall | F1 |
+|---|---|---|---|---|---|
+| Random Forest | 0.434 (0.298–0.624) | 0.935 | 0.562 | 0.250 | 0.346 |
+| Regressão logística | 0.416 (0.283–0.593) | 0.957 | 0.000 | 0.000 | 0.000 |
+
+Modelo final: **random forest** (maior PR-AUC OOF), reajustado com
+todos os dados após a validação. Nota: precisão/recall/F1 na tabela usam o
+limiar de referência 0,5 — a regressão logística marca 0,000 ali porque a
+calibração comprime as probabilidades (prevalência de 3%): quase nenhum ponto
+passa de 0,5 depois de calibrado. Isso não significa que o modelo não separa
+as classes (PR-AUC 0.416); só mostra que
+0,5 não é o ponto de operação de um modelo calibrado com tão poucos positivos
+— por isso os cortes vêm da curva PR, abaixo.
+
+**Cortes de risco (curva precisão-recall do OOF calibrado — nada de 0,33/0,66
+fixos):** alto ≥ **0.178** (limiar de F1 máximo:
+precisão 0.467, recall 0.583,
+F1 0.519); médio ≥ **0.047** (maior limiar com
+recall ≥ 0,80 — a faixa de atenção captura pelo menos 80% dos positivos).
+Distribuição (probabilidades out-of-fold): alto **45**, médio
+**41**, baixo **1114** pontos. Os cortes são
+baixos em valor absoluto (0,178 e 0,047) porque as probabilidades calibradas
+são comprimidas pela prevalência de 3% — o que importa é a ordem, não o
+número: "alto" são os 45 pontos com maior probabilidade calibrada.
+
+**Mapa:** `prob_inundacao` na tabela agora é a probabilidade **out-of-fold**
+(o ponto nunca estava no treino quando foi previsto) e `risco` usa os novos
+cortes. O arquivo do modelo final (`modelo_random_forest.joblib`) é binário e
+não vai para o GitHub; o mapa (`mapa_risco.png`) também não.
+
+<!-- V2-ITEM5-END -->
+
 ## O que melhoraria o modelo (por ordem de impacto)
 
 1. Mais rótulos reais: registros de ocorrência da Defesa Civil de Americana (pontos exatos

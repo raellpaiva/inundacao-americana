@@ -702,6 +702,68 @@
         },
         "n_positivos_v2": 36
       }
+    },
+    "5_pipeline_calibracao": {
+      "descricao": "Pipeline ColumnTransformer+OneHotEncoder, calibração sigmoid com CV espacial, cortes pela curva PR, OOF espacial",
+      "modelo_final": "random_forest",
+      "comparacao_oof_calibrado": {
+        "random_forest": {
+          "n": 1200,
+          "n_positivos": 36,
+          "roc_auc": 0.9351135929744178,
+          "pr_auc": 0.4343926358443394,
+          "precisao": 0.5625,
+          "recall": 0.25,
+          "f1": 0.34615384615384615,
+          "limiar": 0.5,
+          "roc_auc_ic95": [
+            0.871,
+            0.98
+          ],
+          "pr_auc_ic95": [
+            0.298,
+            0.624
+          ],
+          "n_boot_efetivo": 2000
+        },
+        "regressao_logistica": {
+          "n": 1200,
+          "n_positivos": 36,
+          "roc_auc": 0.9574742268041238,
+          "pr_auc": 0.41552098936020404,
+          "precisao": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "limiar": 0.5,
+          "roc_auc_ic95": [
+            0.925,
+            0.979
+          ],
+          "pr_auc_ic95": [
+            0.283,
+            0.593
+          ],
+          "n_boot_efetivo": 2000
+        }
+      },
+      "cortes": {
+        "corte_alto": 0.178,
+        "corte_medio": 0.047,
+        "precisao_no_corte_alto": 0.467,
+        "recall_no_corte_alto": 0.583,
+        "f1_max_oof": 0.519
+      },
+      "distribuicao_risco_oof": {
+        "alto": 45,
+        "medio": 41,
+        "baixo": 1114
+      },
+      "n_positivos_v2": 36,
+      "calibracao": {
+        "metodo": "sigmoid",
+        "cv_interno": 3,
+        "nota": "cv espacial via lista de splits; sklearn 1.9 não roteia groups p/ dentro do CalibratedClassifierCV"
+      }
     }
   }
 }
