@@ -1,24 +1,34 @@
 /* Service worker do Mapa de Risco de Inundação — Americana-SP.
-   Cache-first para o app shell; cache de execução para tiles do
-   OpenStreetMap e Google Fonts; fallback offline para o index.html. */
+   App shell local (Leaflet e fontes hospedados no próprio site, sem CDN).
+   Estratégia: stale-while-revalidate para app.js e data.js (responde o
+   cache e atualiza em segundo plano, para ninguém ficar com dados
+   velhos) e para o restante do app shell; navegação tenta a rede e
+   cai para o index.html em cache quando offline. Tiles do
+   OpenStreetMap ficam em cache de execução com limite.
+   A VERSION é gerada por site-build/build_sw_version.py (hash do
+   conteúdo do app shell) — rode o script antes de cada deploy. */
 'use strict';
 
-var VERSION = 'inundacao-americana-v3';
+var VERSION = 'inundacao-americana-c4a495bab5c8';
 var TILE_CACHE = 'inundacao-americana-tiles-v1';
-var FONT_CACHE = 'inundacao-americana-fonts-v1';
 var MAX_TILES = 120;
-var MAX_FONTS = 30;
 
 var APP_SHELL = [
   '/',
- '/index.html',
+  '/index.html',
   '/assets/app.js',
   '/assets/style.css',
   '/assets/data.js',
   '/assets/manifest.json',
   '/assets/logo-prefeitura.png',
   '/assets/icons/icon-192.png',
-  '/assets/icons/icon-512.png'
+  '/assets/icons/icon-512.png',
+  '/assets/vendor/leaflet.js',
+  '/assets/vendor/leaflet.css',
+  '/assets/fonts/ibm-plex-sans-400.woff2',
+  '/assets/fonts/ibm-plex-sans-500.woff2',
+  '/assets/fonts/ibm-plex-sans-600.woff2',
+  '/assets/fonts/ibm-plex-sans-700.woff2'
 ];
 
 self.addEventListener('install', function (event) {
@@ -33,10 +43,18 @@ self.addEventListener('activate', function (event) {
   event.waitUntil(
     caches.keys().then(function (keys) {
       return Promise.all(keys.filter(function (k) {
-        return k !== VERSION && k !== TILE_CACHE && k !== FONT_CACHE;
+        return k !== VERSION && k !== TILE_CACHE;
       }).map(function (k) { return caches.delete(k); }));
     }).then(function () { return self.clients.claim(); })
   );
+});
+
+// O app pede para ativar o service worker novo quando o usuário toca
+// em "Atualizar" no aviso de nova versão.
+self.addEventListener('message', function (event) {
+  if (event.data && event.data.type === 'SKIP_WAITING') {
+    self.skipWaiting();
+  }
 });
 
 function trimCache(cacheName, maxEntries) {
@@ -61,27 +79,46 @@ function cacheFirst(request, cacheName) {
   });
 }
 
+// Responde o cache (se houver) e busca a rede em segundo plano para
+// atualizar o cache; sem cache, espera a rede.
+function staleWhileRevalidate(request, cacheName) {
+  return caches.open(cacheName).then(function (cache) {
+    return cache.match(request).then(function (cached) {
+      var network = fetch(request).then(function (resp) {
+        if (resp && resp.status === 200) {
+          cache.put(request, resp.clone());
+        }
+        return resp;
+      }).catch(function () { return cached; });
+      return cached || network;
+    });
+  });
+}
+
 self.addEventListener('fetch', function (event) {
   var req = event.request;
   if (req.method !== 'GET') { return; }
   var url = new URL(req.url);
 
-  // Navegação: cache-first no app shell; offline volta para o index.html.
+  // Navegação: tenta a rede; offline, volta para o index.html em cache.
   if (req.mode === 'navigate') {
     event.respondWith(
-      caches.match('/index.html').then(function (cached) {
-        if (cached) { return cached; }
-        return fetch(req).then(function (resp) { return resp; })
-          .catch(function () { return caches.match('/index.html'); });
-      })
+      fetch(req).then(function (resp) {
+        if (resp && resp.status === 200) {
+          var copy = resp.clone();
+          caches.open(VERSION).then(function (cache) { cache.put('/index.html', copy); });
+        }
+        return resp;
+      }).catch(function () { return caches.match('/index.html'); })
     );
     return;
   }
 
-  // App shell (mesma origem): cache-first.
+  // App shell (mesma origem): stale-while-revalidate — nunca serve
+  // dados velhos por mais de uma visita.
   if (url.origin === self.location.origin) {
     event.respondWith(
-      cacheFirst(req, VERSION).catch(function () { return caches.match('/index.html'); })
+      staleWhileRevalidate(req, VERSION).catch(function () { return caches.match('/index.html'); })
     );
     return;
   }
@@ -91,17 +128,6 @@ self.addEventListener('fetch', function (event) {
     event.respondWith(
       cacheFirst(req, TILE_CACHE).then(function (resp) {
         trimCache(TILE_CACHE, MAX_TILES);
-        return resp;
-      }).catch(function () { return fetch(req); })
-    );
-    return;
-  }
-
-  // Google Fonts (CSS e arquivos): cache de execução com limite.
-  if (url.hostname === 'fonts.googleapis.com' || url.hostname === 'fonts.gstatic.com') {
-    event.respondWith(
-      cacheFirst(req, FONT_CACHE).then(function (resp) {
-        trimCache(FONT_CACHE, MAX_FONTS);
         return resp;
       }).catch(function () { return fetch(req); })
     );

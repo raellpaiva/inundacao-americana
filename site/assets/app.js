@@ -196,7 +196,9 @@
     el.hidden = false;
 
     if (searchMarker) { map.removeLayer(searchMarker); }
-    searchMarker = L.marker([lat, lon]).addTo(map);
+    searchMarker = L.marker([lat, lon], {
+      icon: L.divIcon({ className: '', html: '<span class="search-marker"></span>', iconSize: [18, 18], iconAnchor: [9, 9] })
+    }).addTo(map);
     searchMarker.bindPopup('<b>' + esc(label) + '</b><br>' + RISK_LABEL[cls] + ' — ' + (est.prob * 100).toFixed(0) + '%').openPopup();
     map.setView([lat, lon], 14);
     el.scrollIntoView({ behavior: 'smooth', block: 'nearest' });

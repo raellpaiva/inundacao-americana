@@ -10,11 +10,8 @@
 <link rel="apple-touch-icon" href="assets/icons/icon-192.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<link rel="stylesheet" href="assets/vendor/leaflet.css">
+<script src="assets/vendor/leaflet.js"></script>
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
@@ -62,6 +59,11 @@
   </section>
 </main>
 
+<div id="banner-atualizacao" class="banner-atualizacao" hidden>
+  <span>Nova versão disponível.</span>
+  <button type="button" id="btn-atualizar">Atualizar</button>
+</div>
+
 <footer>
   <div class="wrap">
     <p>Projeto independente de Antonio Rael de Paiva · <a href="https://github.com/raellpaiva/inundacao-americana">Dados e método no GitHub</a></p>
@@ -74,10 +76,34 @@
 <script>
   if ('serviceWorker' in navigator) {
     window.addEventListener('load', function () {
+      var banner = document.getElementById('banner-atualizacao');
+      var btnAtualizar = document.getElementById('btn-atualizar');
+      var waitingWorker = null;
+      function mostrarBanner(worker) {
+        waitingWorker = worker;
+        banner.hidden = false;
+      }
       navigator.serviceWorker.register('assets/sw.js').then(function (reg) {
         console.log('Service worker registrado:', reg.scope);
+        if (reg.waiting) { mostrarBanner(reg.waiting); }
+        reg.addEventListener('updatefound', function () {
+          var novo = reg.installing;
+          if (!novo) { return; }
+          novo.addEventListener('statechange', function () {
+            if (novo.state === 'installed' && navigator.serviceWorker.controller) {
+              mostrarBanner(novo);
+            }
+          });
+        });
       }).catch(function (err) {
         console.log('Falha ao registrar o service worker:', err);
+      });
+      btnAtualizar.addEventListener('click', function () {
+        if (waitingWorker) { waitingWorker.postMessage({ type: 'SKIP_WAITING' }); }
+      });
+      var recarregado = false;
+      navigator.serviceWorker.addEventListener('controllerchange', function () {
+        if (!recarregado) { recarregado = true; window.location.reload(); }
       });
     });
   }
