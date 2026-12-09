@@ -87,7 +87,21 @@
       lon >= BOUNDS.lonMin && lon <= BOUNDS.lonMax;
   }
 
-  /* ---------- Mapa ---------- */
+  function fmt(n) { return Number(n).toLocaleString('pt-BR'); }
+
+  /* ---------- Números dinâmicos (de SITE_DATA.meta, nunca fixos) ---------- */
+  (function fillDynamicNumbers() {
+    var meta = D.meta;
+    document.querySelectorAll('[data-count]').forEach(function (el) {
+      var key = el.getAttribute('data-count');
+      if (meta[key] != null) { el.textContent = fmt(meta[key]); }
+    });
+    var nota = document.getElementById('nota-pontos');
+    if (nota) {
+      nota.textContent = 'O mapa tem ' + fmt(meta.points) +
+        ' pontos avaliados em Americana. Toque num ponto para ver os detalhes.';
+    }
+  })();
   var map = L.map('map').setView([-22.745, -47.33], 13);
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
     maxZoom: 18,
@@ -128,10 +142,10 @@
   legend.onAdd = function () {
     var d = L.DomUtil.create('div', 'legend');
     d.innerHTML = '<b>Suscetibilidade</b><br>' +
-      '<i style="background:#d73027"></i>Risco alto (60)<br>' +
-      '<i style="background:#e6b800"></i>Risco médio (53)<br>' +
-      '<i style="background:#2ca25f"></i>Baixa suscetibilidade (1.087)<br>' +
-      '✕ Local de alagamento conhecido<br>★ Ribeirão Quilombo';
+      '<i style="background:#d73027"></i>Risco alto (' + fmt(D.meta.alto) + ')<br>' +
+      '<i style="background:#e6b800"></i>Risco médio (' + fmt(D.meta.medio) + ')<br>' +
+      '<i style="background:#2ca25f"></i>Baixa suscetibilidade (' + fmt(D.meta.baixo) + ')<br>' +
+      '✕ Local de alagamento conhecido (' + fmt(D.anchors.length) + ')<br>★ Ribeirão Quilombo';
     return d;
   };
   legend.addTo(map);

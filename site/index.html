@@ -52,13 +52,13 @@
   <section id="mapa" class="card">
     <h2>O mapa</h2>
     <div class="filtros" id="filtros">
-      <label><input type="checkbox" data-layer="alto" checked> Risco alto (60)</label>
-      <label><input type="checkbox" data-layer="medio" checked> Risco médio (53)</label>
-      <label><input type="checkbox" data-layer="baixo" checked> Baixa suscetibilidade (1.087)</label>
-      <label><input type="checkbox" data-layer="ancoras" checked> Locais de alagamento</label>
+      <label><input type="checkbox" data-layer="alto" checked> Risco alto (<span data-count="alto">…</span>)</label>
+      <label><input type="checkbox" data-layer="medio" checked> Risco médio (<span data-count="medio">…</span>)</label>
+      <label><input type="checkbox" data-layer="baixo" checked> Baixa suscetibilidade (<span data-count="baixo">…</span>)</label>
+      <label><input type="checkbox" data-layer="ancoras" checked> Locais de alagamento (<span data-count="ancoras">…</span>)</label>
     </div>
     <div id="map"></div>
-    <p class="nota">O mapa tem 1.200 pontos avaliados em Americana. Toque num ponto para ver os detalhes.</p>
+    <p class="nota" id="nota-pontos">O mapa tem pontos avaliados em Americana. Toque num ponto para ver os detalhes.</p>
   </section>
 </main>
 
