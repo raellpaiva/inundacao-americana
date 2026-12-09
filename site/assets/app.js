@@ -210,16 +210,69 @@
     el.hidden = false;
   }
 
+  /* ---------- Cache de geocodificação (localStorage, 7 dias) ---------- */
+  var GEO_CACHE_KEY = 'inundacao-americana-geocache-v1';
+  var GEO_CACHE_TTL_MS = 7 * 24 * 60 * 60 * 1000;
+  function cacheKey(texto) {
+    return norm(texto).replace(/\s+/g, ' ').trim();
+  }
+  function cacheGet(texto) {
+    try {
+      var all = JSON.parse(localStorage.getItem(GEO_CACHE_KEY) || '{}');
+      var entry = all[cacheKey(texto)];
+      if (!entry) { return null; }
+      if (Date.now() - entry.ts > GEO_CACHE_TTL_MS) { return null; }
+      return { lat: entry.lat, lon: entry.lon, label: entry.label };
+    } catch (e) { return null; }
+  }
+  function cacheSet(texto, res) {
+    try {
+      var all = JSON.parse(localStorage.getItem(GEO_CACHE_KEY) || '{}');
+      all[cacheKey(texto)] = { lat: res.lat, lon: res.lon, label: res.label, ts: Date.now() };
+      localStorage.setItem(GEO_CACHE_KEY, JSON.stringify(all));
+    } catch (e) { /* armazenamento indisponível: segue sem cache */ }
+  }
+
+  /* ---------- Limite de taxa do Nominatim: no máximo 1 req/s ---------- */
+  var nominatimQueue = Promise.resolve();
+  var lastNominatimCall = 0;
+  function nominatimFetch(url) {
+    nominatimQueue = nominatimQueue.then(function () {
+      var wait = Math.max(0, 1000 - (Date.now() - lastNominatimCall));
+      return new Promise(function (resolve) { setTimeout(resolve, wait); });
+    }).then(function () {
+      lastNominatimCall = Date.now();
+      return fetch(url, { headers: { 'Accept': 'application/json' } });
+    });
+    return nominatimQueue;
+  }
+
+  var sawNetworkError = false;
   function geocodeNominatim(q, structured) {
+    if (navigator.onLine === false) {
+      sawNetworkError = true;
+      return Promise.reject(new Error('offline'));
+    }
     var url = 'https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=br&' +
       (structured ? structured : 'q=' + encodeURIComponent(q));
-    return fetch(url, { headers: { 'Accept': 'application/json' } })
-      .then(function (resp) { return resp.json(); })
+    return nominatimFetch(url)
+      .then(function (resp) {
+        if (!resp.ok) {
+          // Ex.: 429 (limite de taxa) — não é "endereço não encontrado".
+          throw new Error('http:' + resp.status);
+        }
+        return resp.json();
+      })
       .then(function (data) {
         if (!data || !data.length) { return null; }
         return { lat: parseFloat(data[0].lat), lon: parseFloat(data[0].lon), label: data[0].display_name };
       })
-      .catch(function () { return null; });
+      .catch(function (err) {
+        if (err && (err.message === 'offline' || err.message.indexOf('http:') === 0)) { throw err; }
+        // Falha de rede (sem internet, DNS, etc.): não é "não encontrado".
+        sawNetworkError = true;
+        throw new Error('offline');
+      });
   }
 
   // Tenta várias formas de geocodificar, em ordem, até uma dar resultado.
@@ -231,9 +284,20 @@
     return chain;
   }
 
+  var consultaEmAndamento = false;
+  var btnConsultar = document.querySelector('#form-consulta button[type="submit"]');
+  function setConsultando(ativo) {
+    consultaEmAndamento = ativo;
+    if (btnConsultar) { btnConsultar.disabled = ativo; }
+  }
+
   function consultar(texto) {
     var q = texto.trim();
     if (!q) { return; }
+    // Debounce: ignora submissões repetidas enquanto uma consulta roda.
+    if (consultaEmAndamento) { return; }
+    setConsultando(true);
+    sawNetworkError = false;
     var el = $('resultado');
     el.className = 'resultado';
     el.innerHTML = '<p>Consultando…</p>';
@@ -243,6 +307,15 @@
     // O Centro Cívico de verdade é o Paço Municipal, na Av. Brasil.
     if (norm(q).indexOf('centro civico') !== -1) {
       showResult(CENTRO_CIVICO[0], CENTRO_CIVICO[1], 'Centro Cívico — Paço Municipal, Av. Brasil');
+      setConsultando(false);
+      return;
+    }
+
+    // Cache: consultas iguais (texto normalizado) reuse o resultado por 7 dias.
+    var cached = cacheGet(q);
+    if (cached) {
+      showResult(cached.lat, cached.lon, cached.label.split(',').slice(0, 2).join(','));
+      setConsultando(false);
       return;
     }
 
@@ -297,13 +370,26 @@
       });
     }).then(function (res) {
       if (!res) {
-        showError('Não encontrei esse endereço. Tente com a rua e o bairro, ou com o CEP (ex.: 13478-779).');
+        if (sawNetworkError || navigator.onLine === false) {
+          showError('Sem conexão com a internet. Verifique a conexão e tente novamente.');
+        } else {
+          showError('Não encontrei esse endereço. Tente com a rua e o bairro, ou com o CEP (ex.: 13478-779).');
+        }
         return;
       }
+      cacheSet(q, res);
       showResult(res.lat, res.lon, res.label.split(',').slice(0, 2).join(','));
-    }).catch(function () {
-      showError('Não consegui consultar agora — verifique a conexão e tente novamente.');
-    });
+    }).catch(function (err) {
+      if (err && err.message === 'offline') {
+        showError('Sem conexão com a internet. Verifique a conexão e tente novamente.');
+      } else if (err && err.message === 'http:429') {
+        showError('Muitas consultas em pouco tempo. Aguarde um pouco e tente novamente.');
+      } else if (err && err.message && err.message.indexOf('http:') === 0) {
+        showError('O serviço de localização respondeu com erro. Tente novamente em instantes.');
+      } else {
+        showError('Não consegui consultar agora — verifique a conexão e tente novamente.');
+      }
+    }).then(function () { setConsultando(false); });
   }
 
   /* ---------- Alternar CEP / Rua (só muda o teclado e o exemplo) ---------- */
@@ -359,10 +445,16 @@
         btnLoc.disabled = false;
         btnLoc.textContent = '⌖ Usar minha localização';
         showResult(pos.coords.latitude, pos.coords.longitude, 'Minha localização');
-      }, function () {
+      }, function (err) {
         btnLoc.disabled = false;
         btnLoc.textContent = '⌖ Usar minha localização';
-        showError('Ative a localização do navegador para usar este recurso.');
+        if (err && err.code === 1) {
+          showError('Você negou o acesso à localização. Para usar este recurso, libere a permissão de localização do navegador e tente de novo — ou consulte pelo CEP ou pela rua.');
+        } else if (err && err.code === 3) {
+          showError('A localização demorou demais para responder. Tente novamente.');
+        } else {
+          showError('Não foi possível determinar sua localização agora. Tente com o CEP ou com a rua.');
+        }
       }, { enableHighAccuracy: true, timeout: 10000, maximumAge: 60000 });
     });
   }
