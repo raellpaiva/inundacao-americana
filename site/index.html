@@ -5,6 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mapa de risco de inundação de Americana — SP</title>
 <meta name="description" content="Mapa de suscetibilidade a inundação de Americana-SP, com 1.200 pontos avaliados por um modelo de aprendizado de máquina e consulta por endereço ou CEP.">
+<meta name="theme-color" content="#14532d">
+<link rel="manifest" href="assets/manifest.json">
+<link rel="apple-touch-icon" href="assets/icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -36,6 +41,7 @@
       <input id="input-consulta" type="text" placeholder="Ex.: Centro Cívico, Avenida Bandeirantes, 13478-779" autocomplete="off" required>
       <button type="submit">Consultar</button>
     </form>
+    <button type="button" id="btn-localizacao" class="btn-localizacao">⌖ Usar minha localização</button>
     <p class="exemplos">Exemplos:
       <button type="button" class="exemplo" data-q="Centro Cívico">Centro Cívico</button>
       <button type="button" class="exemplo" data-q="Avenida Bandeirantes, Americana">Avenida Bandeirantes</button>
@@ -135,5 +141,16 @@
 
 <script src="assets/data.js"></script>
 <script src="assets/app.js"></script>
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('assets/sw.js').then(function (reg) {
+        console.log('Service worker registrado:', reg.scope);
+      }).catch(function (err) {
+        console.log('Falha ao registrar o service worker:', err);
+      });
+    });
+  }
+</script>
 </body>
 </html>

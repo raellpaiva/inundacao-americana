@@ -88,6 +88,19 @@ main { padding: 24px 0 8px; }
   cursor: pointer;
 }
 #form-consulta button:hover { background: var(--verde-escuro); }
+.btn-localizacao {
+  font: inherit;
+  font-weight: 600;
+  padding: 10px 16px;
+  margin-top: 10px;
+  border: 1px solid var(--verde);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--verde);
+  cursor: pointer;
+}
+.btn-localizacao:hover { background: #f0fdf4; }
+.btn-localizacao:disabled { opacity: 0.6; cursor: default; }
 .exemplos { font-size: 0.9rem; }
 .exemplo {
   font: inherit;

@@ -237,4 +237,26 @@
       consultar(btn.getAttribute('data-q'));
     });
   });
+
+  /* ---------- Geolocalização: "Usar minha localização" ---------- */
+  var btnLoc = $('btn-localizacao');
+  if (btnLoc) {
+    btnLoc.addEventListener('click', function () {
+      if (!('geolocation' in navigator)) {
+        showError('Ative a localização do navegador para usar este recurso.');
+        return;
+      }
+      btnLoc.disabled = true;
+      btnLoc.textContent = 'Localizando…';
+      navigator.geolocation.getCurrentPosition(function (pos) {
+        btnLoc.disabled = false;
+        btnLoc.textContent = '⌖ Usar minha localização';
+        showResult(pos.coords.latitude, pos.coords.longitude, 'Minha localização');
+      }, function () {
+        btnLoc.disabled = false;
+        btnLoc.textContent = '⌖ Usar minha localização';
+        showError('Ative a localização do navegador para usar este recurso.');
+      }, { enableHighAccuracy: true, timeout: 10000, maximumAge: 60000 });
+    });
+  }
 })();
