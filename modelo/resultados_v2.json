@@ -1,0 +1,378 @@
+{
+  "versao": "v2",
+  "itens": {
+    "1_validacao_espacial": {
+      "descricao": "GroupKFold espacial (20 blocos), leave-one-âncora-out e leave-one-event-out; rótulo v1; features v1; limiar 0,5",
+      "groupkfold_espacial": {
+        "n": 1200,
+        "n_positivos": 61,
+        "roc_auc": 0.9078354610745694,
+        "pr_auc": 0.40710066729286953,
+        "precisao": 0.4375,
+        "recall": 0.5737704918032787,
+        "f1": 0.49645390070921985,
+        "limiar": 0.5,
+        "roc_auc_ic95": [
+          0.863,
+          0.947
+        ],
+        "pr_auc_ic95": [
+          0.306,
+          0.547
+        ],
+        "n_boot_efetivo": 2000,
+        "por_fold": [
+          {
+            "fold": 0,
+            "n_teste": 240,
+            "n_positivos_teste": 0,
+            "roc_auc": null,
+            "pr_auc": null,
+            "precisao": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          {
+            "fold": 1,
+            "n_teste": 240,
+            "n_positivos_teste": 0,
+            "roc_auc": null,
+            "pr_auc": null,
+            "precisao": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          {
+            "fold": 2,
+            "n_teste": 240,
+            "n_positivos_teste": 24,
+            "roc_auc": 0.9160879629629628,
+            "pr_auc": 0.45305555391005514,
+            "precisao": 0.4,
+            "recall": 0.75,
+            "f1": 0.5217391304347826
+          },
+          {
+            "fold": 3,
+            "n_teste": 240,
+            "n_positivos_teste": 37,
+            "roc_auc": 0.8879643189988018,
+            "pr_auc": 0.6221153896757428,
+            "precisao": 0.6296296296296297,
+            "recall": 0.4594594594594595,
+            "f1": 0.53125
+          },
+          {
+            "fold": 4,
+            "n_teste": 240,
+            "n_positivos_teste": 0,
+            "roc_auc": null,
+            "pr_auc": null,
+            "precisao": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        ],
+        "n_blocos": 20
+      },
+      "leave_one_ancora_out": {
+        "n": 1194,
+        "n_positivos": 55,
+        "roc_auc": 0.9370660068640754,
+        "pr_auc": 0.38625226576082317,
+        "precisao": 0.36904761904761907,
+        "recall": 0.5636363636363636,
+        "f1": 0.4460431654676259,
+        "limiar": 0.5,
+        "roc_auc_ic95": [
+          0.907,
+          0.961
+        ],
+        "pr_auc_ic95": [
+          0.284,
+          0.51
+        ],
+        "n_boot_efetivo": 2000,
+        "por_fold": [
+          {
+            "fold": 0,
+            "n_teste": 3,
+            "n_positivos_teste": 2,
+            "roc_auc": 0.0,
+            "pr_auc": 0.5833333333333333,
+            "precisao": 0.5,
+            "recall": 0.5,
+            "f1": 0.5,
+            "ancora": "Avenida Bandeirantes"
+          },
+          {
+            "fold": 1,
+            "n_teste": 83,
+            "n_positivos_teste": 5,
+            "roc_auc": 0.9743589743589743,
+            "pr_auc": 0.5926190476190476,
+            "precisao": 0.6666666666666666,
+            "recall": 0.4,
+            "f1": 0.5,
+            "ancora": "Rua Carioba"
+          },
+          {
+            "fold": 2,
+            "n_teste": 398,
+            "n_positivos_teste": 5,
+            "roc_auc": 0.9837150127226464,
+            "pr_auc": 0.62,
+            "precisao": 0.16129032258064516,
+            "recall": 1.0,
+            "f1": 0.2777777777777778,
+            "ancora": "Avenida da Saúde"
+          },
+          {
+            "fold": 3,
+            "n_teste": 35,
+            "n_positivos_teste": 6,
+            "roc_auc": 0.925287356321839,
+            "pr_auc": 0.7172008547008547,
+            "precisao": 0.4166666666666667,
+            "recall": 0.8333333333333334,
+            "f1": 0.5555555555555556,
+            "ancora": "Avenida Brasil"
+          },
+          {
+            "fold": 4,
+            "n_teste": 5,
+            "n_positivos_teste": 4,
+            "roc_auc": 1.0,
+            "pr_auc": 1.0,
+            "precisao": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "ancora": "Centro Cívico"
+          },
+          {
+            "fold": 5,
+            "n_teste": 2,
+            "n_positivos_teste": 2,
+            "observacao": "fold sem as duas classes no teste ou no treino; sem métricas",
+            "ancora": "Mercado Municipal"
+          },
+          {
+            "fold": 6,
+            "n_teste": 156,
+            "n_positivos_teste": 3,
+            "roc_auc": 0.9891067538126361,
+            "pr_auc": 0.6984126984126984,
+            "precisao": 0.4,
+            "recall": 0.6666666666666666,
+            "f1": 0.5,
+            "ancora": "Terminal Rodoviário de Americana"
+          },
+          {
+            "fold": 7,
+            "n_teste": 167,
+            "n_positivos_teste": 6,
+            "roc_auc": 0.968944099378882,
+            "pr_auc": 0.6712962962962963,
+            "precisao": 0.75,
+            "recall": 0.5,
+            "f1": 0.6,
+            "ancora": "Parque Ecológico de Americana"
+          },
+          {
+            "fold": 8,
+            "n_teste": 3,
+            "n_positivos_teste": 3,
+            "observacao": "fold sem as duas classes no teste ou no treino; sem métricas",
+            "ancora": "Rua Diogo de Faria"
+          },
+          {
+            "fold": 9,
+            "n_teste": 134,
+            "n_positivos_teste": 7,
+            "roc_auc": 0.9550056242969629,
+            "pr_auc": 0.49242749731471536,
+            "precisao": 0.4444444444444444,
+            "recall": 0.5714285714285714,
+            "f1": 0.5,
+            "ancora": "Avenida Europa"
+          },
+          {
+            "fold": 10,
+            "n_teste": 121,
+            "n_positivos_teste": 8,
+            "roc_auc": 0.9363938053097345,
+            "pr_auc": 0.5578042328042329,
+            "precisao": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "ancora": "Rua Igaratá"
+          },
+          {
+            "fold": 11,
+            "n_teste": 15,
+            "n_positivos_teste": 5,
+            "roc_auc": 1.0,
+            "pr_auc": 1.0,
+            "precisao": 1.0,
+            "recall": 0.6,
+            "f1": 0.75,
+            "ancora": "Cemitério da Saudade"
+          },
+          {
+            "fold": 12,
+            "n_teste": 77,
+            "n_positivos_teste": 4,
+            "roc_auc": 0.9075342465753425,
+            "pr_auc": 0.2556818181818182,
+            "precisao": 0.2,
+            "recall": 0.5,
+            "f1": 0.2857142857142857,
+            "ancora": "Rua Bahia"
+          },
+          {
+            "fold": 13,
+            "n_teste": 1,
+            "n_positivos_teste": 1,
+            "observacao": "fold sem as duas classes no teste ou no treino; sem métricas",
+            "ancora": "Rua Anhanguera"
+          }
+        ],
+        "cobertura_pontos": 1194,
+        "cobertura_positivos": 55
+      },
+      "leave_one_event_out": {
+        "n": 1200,
+        "n_positivos": 61,
+        "roc_auc": 0.8964723153758689,
+        "pr_auc": 0.4391262260234384,
+        "precisao": 0.4673913043478261,
+        "recall": 0.7049180327868853,
+        "f1": 0.5620915032679739,
+        "limiar": 0.5,
+        "roc_auc_ic95": [
+          0.853,
+          0.934
+        ],
+        "pr_auc_ic95": [
+          0.318,
+          0.572
+        ],
+        "n_boot_efetivo": 2000,
+        "por_fold": [
+          {
+            "fold": 0,
+            "n_teste": 166,
+            "n_positivos_teste": 14,
+            "roc_auc": 0.9567669172932332,
+            "pr_auc": 0.5328762004616042,
+            "precisao": 0.45,
+            "recall": 0.6428571428571429,
+            "f1": 0.5294117647058824,
+            "evento": "ALG-2026-10-26"
+          },
+          {
+            "fold": 1,
+            "n_teste": 225,
+            "n_positivos_teste": 19,
+            "roc_auc": 0.9647419519672968,
+            "pr_auc": 0.5575557583227397,
+            "precisao": 0.625,
+            "recall": 0.5263157894736842,
+            "f1": 0.5714285714285714,
+            "evento": "ALG-2026-11-24"
+          },
+          {
+            "fold": 2,
+            "n_teste": 174,
+            "n_positivos_teste": 21,
+            "roc_auc": 0.9411764705882353,
+            "pr_auc": 0.6131293947580707,
+            "precisao": 0.6666666666666666,
+            "recall": 0.38095238095238093,
+            "f1": 0.48484848484848486,
+            "evento": "ALG-2026-12-06"
+          },
+          {
+            "fold": 3,
+            "n_teste": 35,
+            "n_positivos_teste": 6,
+            "roc_auc": 0.925287356321839,
+            "pr_auc": 0.7172008547008547,
+            "precisao": 0.4166666666666667,
+            "recall": 0.8333333333333334,
+            "f1": 0.5555555555555556,
+            "evento": "ALG-2013-11-19"
+          },
+          {
+            "fold": 4,
+            "n_teste": 398,
+            "n_positivos_teste": 5,
+            "roc_auc": 0.9837150127226464,
+            "pr_auc": 0.62,
+            "precisao": 0.16129032258064516,
+            "recall": 1.0,
+            "f1": 0.2777777777777778,
+            "evento": "ALG-2023-10-31"
+          },
+          {
+            "fold": 5,
+            "n_teste": 421,
+            "n_positivos_teste": 16,
+            "roc_auc": 0.974074074074074,
+            "pr_auc": 0.565409288778854,
+            "precisao": 0.35714285714285715,
+            "recall": 0.9375,
+            "f1": 0.5172413793103449,
+            "evento": "ALG-2026-01-28"
+          },
+          {
+            "fold": 6,
+            "n_teste": 877,
+            "n_positivos_teste": 28,
+            "roc_auc": 0.8705199394245331,
+            "pr_auc": 0.3195156108658903,
+            "precisao": 0.375,
+            "recall": 0.6428571428571429,
+            "f1": 0.47368421052631576,
+            "evento": "ALG-2026-02-01"
+          },
+          {
+            "fold": 7,
+            "n_teste": 644,
+            "n_positivos_teste": 19,
+            "roc_auc": 0.9698526315789474,
+            "pr_auc": 0.41911735672819916,
+            "precisao": 0.34615384615384615,
+            "recall": 0.9473684210526315,
+            "f1": 0.5070422535211268,
+            "evento": "ALG-2026-09-12"
+          }
+        ],
+        "cobertura_pontos": 1200,
+        "cobertura_positivos": 61,
+        "eventos_sem_ancora_mapeada": [
+          "ALG-2022-12-23",
+          "ALG-2012-01-09"
+        ],
+        "eventos_avaliados": [
+          "ALG-2026-10-26",
+          "ALG-2026-11-24",
+          "ALG-2026-12-06",
+          "ALG-2013-11-19",
+          "ALG-2023-10-31",
+          "ALG-2026-01-28",
+          "ALG-2026-02-01",
+          "ALG-2026-09-12"
+        ]
+      },
+      "comparacao_v1_teste_aleatorio": {
+        "acuracia": 0.95,
+        "precisao": 0.5,
+        "recall": 0.733,
+        "f1": 0.595,
+        "roc_auc": 0.975,
+        "nota": "valores da v1 (split aleatório 25%); não comparáveis diretamente com OOF espacial — o split aleatório infla as métricas porque pontos vizinhos ficam dos dois lados do corte"
+      }
+    }
+  }
+}

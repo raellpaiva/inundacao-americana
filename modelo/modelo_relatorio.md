@@ -82,6 +82,49 @@ Ver `mapa_risco.png`.
 6. **Sem validação externa:** nenhum evento fora da amostra e nenhuma checagem de campo.
    **Não usar este mapa para decisões de moradia, obras ou evacuação.**
 
+<!-- V2-ITEM1-START -->
+
+## Validação espacial (v2 — item 1)
+
+**O que mudou:** o split aleatório (25%) e o KFold com shuffle da v1 foram
+substituídos por validação espacial. A grade foi dividida em **20 blocos**
+(4 faixas de latitude × 5 de longitude, ~60 pontos cada) e o GroupKFold (5 folds)
+mantém blocos inteiros no treino ou no teste — pontos vizinhos nunca ficam dos dois
+lados do corte. A métrica principal passa a ser a **PR-AUC**, porque só
+5.1% dos pontos são positivos e a ROC-AUC é otimista nesse caso.
+Intervalos de confiança por bootstrap (2.000 reamostragens das previsões
+out-of-fold). Rótulo e features ainda são os da v1; o limiar de referência é 0,5.
+
+**GroupKFold espacial (OOF, 1200 pontos, 61 positivos):**
+PR-AUC 0.407 (IC 95% 0.306–0.547); ROC-AUC
+0.908 (IC 95% 0.863–0.947); precisão 0.438;
+recall 0.574; F1 0.496.
+Na v1, o teste aleatório dava ROC-AUC 0,975 e F1 0,595 — esses números estavam
+inflados pelo vazamento espacial (vizinhos no treino e no teste) e **não** são
+comparáveis com o OOF espacial. A queda é esperada e correta: o modelo
+generaliza pior para regiões novas da cidade do que para vizinhos de pontos
+já vistos.
+
+**Leave-one-âncora-out (14 âncoras; cobertura de 1194 pontos,
+55 positivos):** PR-AUC 0.386;
+ROC-AUC 0.937; precisão 0.369; recall
+0.564; F1 0.446. Cada fold testa a célula de Voronoi
+de uma âncora (todos os pontos cuja âncora mais próxima é ela) — é o teste mais
+duro: o modelo precisa prever alagamento num local que nunca viu, sem nenhum
+vizinho positivo no treino próximo dali. Seis pontos positivos não entram na
+avaliação LOAO: são as células inteiras de Rua Anhanguera (1 ponto), Mercado
+Municipal (2) e Rua Diogo de Faria (3), que só têm positivos no teste — sem
+negativos, precisão/recall não se definem nesses folds.
+
+**Leave-one-event-out (8 eventos avaliados):** PR-AUC 0.439;
+ROC-AUC 0.896; precisão 0.467; recall
+0.705; F1 0.562. Cobertura de
+1200 pontos (61 positivos).
+Eventos sem âncora mapeada (sem local detalhado nas fontes) e fora da avaliação:
+ALG-2022-12-23, ALG-2012-01-09.
+
+<!-- V2-ITEM1-END -->
+
 ## O que melhoraria o modelo (por ordem de impacto)
 
 1. Mais rótulos reais: registros de ocorrência da Defesa Civil de Americana (pontos exatos
