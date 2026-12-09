@@ -9,7 +9,7 @@
    conteúdo do app shell) — rode o script antes de cada deploy. */
 'use strict';
 
-var VERSION = 'inundacao-americana-ce70d14a8864';
+var VERSION = 'inundacao-americana-6faefcbfee4c';
 var TILE_CACHE = 'inundacao-americana-tiles-v1';
 var MAX_TILES = 120;
 

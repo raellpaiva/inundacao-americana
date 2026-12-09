@@ -32,7 +32,16 @@ Projeto de Machine Learning para mapear as áreas de Americana-SP com maior risc
 3. **Rótulo por geometria:** 800 m de ponto único → 250 m da linha real (ruas e Quilombo, via OSM; Overpass indisponível, geometrias em `expansao/geometrias_osm.json`). Positivos: 61 → 36 (34 saíram, 9 entraram).
 4. **Variáveis físicas:** HAND, TWI, acúmulo de fluxo e curvatura de MDE ~35 m (D8/pysheds); distância ao traçado real do rio; `solo_confianca` no lugar da imputação silenciosa. As físicas não melhoraram a PR-AUC (o D8 não reproduz o Quilombo no SRTM); o solo ajuda um pouco.
 5. **Pipeline e calibração:** Pipeline sklearn (prevê pontos novos), calibração sigmoid, cortes pela curva precisão-recall, mapa com probabilidades out-of-fold.
-6. **Qualidade de código:** parâmetros em `modelo/config.py`, `requirements.txt` com versões fixas, 7 testes pytest em `tests/`, relatório gerado a partir de `modelo/resultados_v2.json` (sem números fixos no texto).
+6. **Qualidade de código:** parâmetros em `modelo/config.py`, `requirements.txt` com versões fixas, 8 testes pytest em `tests/`, relatório gerado a partir de `modelo/resultados_v2.json` (sem números fixos no texto).
+7. **Segurança da mensagem (app):** "Risco baixo" virou "Baixa suscetibilidade", com aviso visível no cartão de resultado ("isso não garante segurança") e a base do resultado ("proximidade a alagamentos registrados e características do terreno"). Emergência 199/193 sempre à vista.
+8. **Resultado mais correto (app):** o ponto mais próximo da grade foi substituído por interpolação IDW dos 4 vizinhos; se o ponto mais próximo estiver a mais de 500 m, o app avisa que o endereço está longe da grade. O retângulo de limites foi substituído pelo polígono do município (IBGE, malha 3501608, 182 vértices).
+9. **Números dinâmicos (app):** contadores, legenda e filtros agora vêm de `SITE_DATA.meta`, gerado por `site-build/build_site_data.py` a partir da tabela final do v2 (1.200 pontos; 45 alto / 42 médio / 1.113 baixo; cortes 0,047/0,178).
+10. **Service worker (app):** cache-first → stale-while-revalidate para `app.js`/`data.js` e o shell; versão gerada automaticamente por hash (`site-build/build_sw_version.py`), com aviso "Nova versão disponível, atualizar". Leaflet 1.9.4 e fontes IBM Plex hospedados localmente (sem CDN); o app funciona offline.
+11. **Geocodificação (app):** debounce, cache de consultas em localStorage (7 dias), limite de 1 requisição por segundo ao Nominatim e mensagens de erro distintas (sem internet, endereço não encontrado, geolocalização negada/expirada).
+12. **Acessibilidade e desempenho (app):** `aria-live` no resultado, foco gerenciado após a consulta, contraste revisado (badge "baixo" corrigido para 7,13:1), descrição textual do mapa, `preferCanvas` no Leaflet e ícones do manifest separados em `any` e `maskable`.
+13. **Privacidade e testes (app):** texto curto informando que o endereço digitado é enviado ao ViaCEP e ao Nominatim só para localizar, e que a localização do celular não é guardada. Teste de fumaça Playwright em `site/tests/` (CEP, rua, localização, endereço inexistente e privacidade) — 2/5 passaram neste ambiente; os 3 testes de consulta precisam de internet para rodar.
+
+**Fase 3 (só o plano, em `docs/fase3-plano.md`):** botão "Reportar alagamento" (backend, moderação, LGPD) e modelo dependente da chuva para alertas — nada implementado; depende de decisões do Antonio.
 
 ### Ribeirão Colombo
 
