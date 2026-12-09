@@ -107,6 +107,38 @@ def densificar_linha(linha, passo_m=25.0):
     return np.array(out, dtype=float)
 
 
+def carregar_rotulos_defesa_civil(path=None):
+    """Lê rótulos reais da Defesa Civil, se o arquivo existir.
+
+    Formato esperado de expansao/rotulos_defesa_civil.csv:
+        lat, lon, data [, evento_id, local]
+    Exemplo:
+        -22.7341067,-47.3293182,2026-10-26,ALG-2026-10-26,Av. Bandeirantes
+    Retorna um DataFrame ou None quando o arquivo não existe (o código
+    NÃO falha sem ele — hoje o arquivo não existe). Linhas sem lat/lon
+    válidos são descartadas e registradas no log.
+    """
+    import pandas as pd
+
+    from config import ROTULOS_DEFESA_CIVIL_CSV
+
+    path = path or ROTULOS_DEFESA_CIVIL_CSV
+    if not os.path.exists(path):
+        return None
+    df = pd.read_csv(path)
+    for col in ("lat", "lon", "data"):
+        if col not in df.columns:
+            raise ValueError(
+                f"rotulos_defesa_civil.csv precisa das colunas lat, lon, data; "
+                f"falta '{col}'")
+    antes = len(df)
+    df = df.dropna(subset=["lat", "lon"])
+    df = df[(df["lat"].between(-90, 90)) & (df["lon"].between(-180, 180))]
+    if len(df) < antes:
+        print(f"rotulos_defesa_civil: {antes - len(df)} linhas sem lat/lon válido descartadas")
+    return df
+
+
 def carregar_eventos():
     """Os 10 eventos verificados de alagamentos.json."""
     with open(os.path.join(BASE_DIR, "alagamentos.json"), encoding="utf-8") as f:

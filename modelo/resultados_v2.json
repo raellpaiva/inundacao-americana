@@ -571,6 +571,60 @@
           "importancia": 0.0
         }
       ]
+    },
+    "3_rotulo_v2": {
+      "descricao": "Rótulo por geometria: buffer 250 m sobre linhas OSM (ruas) e pontos-âncora; Quilombo por linha (250 m) ou fallback ponto (500 m)",
+      "buffer_rua_m": 250,
+      "buffer_rio_m": 250,
+      "buffer_quilombo_fallback_m": 500,
+      "ruas_com_geometria": [
+        "Avenida Bandeirantes",
+        "Rua Carioba",
+        "Avenida da Saúde",
+        "Avenida Brasil",
+        "Rua Diogo de Faria",
+        "Avenida Europa",
+        "Rua Igaratá",
+        "Rua Bahia",
+        "Rua Anhanguera"
+      ],
+      "ruas_sem_geometria_fallback_ponto": [],
+      "rios_com_geometria": [
+        "Ribeirão do Quilombo",
+        "Córrego Pylles",
+        "Córrego do Parque",
+        "Córrego Fazenda Angélica",
+        "Córrego Recanto das Águas"
+      ],
+      "rios_sem_geometria": [
+        "Córrego da Fazenda Santo Ângelo",
+        "Rio Piracicaba",
+        "Ribeirão Colombo"
+      ],
+      "quilombo_modo": "linha OSM (1 segmentos), buffer 250 m",
+      "positivos_v1": 61,
+      "positivos_v2": 36,
+      "intersecao_v1_v2": 27,
+      "so_v1": 34,
+      "so_v2": 9,
+      "prevalencia_v2_pct": 3.0,
+      "rotulos_defesa_civil": {
+        "arquivo_existe": false,
+        "n_pontos": 0,
+        "n_pontos_grade_no_buffer": 0
+      },
+      "distancia_rio_v2_m": {
+        "min": 5.1,
+        "mediana": 4105.700000000001,
+        "media": 4290.4,
+        "max": 10634.9,
+        "n_menos_500m": 49
+      },
+      "distancia_rio_v1_m_para_comparar": {
+        "min": 118.0,
+        "mediana": 4436.5,
+        "media": 4537.9
+      }
     }
   }
 }

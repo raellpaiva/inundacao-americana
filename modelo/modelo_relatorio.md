@@ -188,6 +188,61 @@ ganham importância espúria).
 
 <!-- V2-ITEM2-END -->
 
+<!-- V2-ITEM3-START -->
+
+## Rótulo v2 por geometria (v2 — item 3)
+
+**O que mudou:** o rótulo deixou de ser "a até 800 m de um ponto único" e
+passou a usar a geometria real: buffer de **250 m sobre a linha** das
+ruas citadas nos eventos (traçado do OpenStreetMap — Nominatim + API do OSM,
+porque a Overpass API estava indisponível neste ambiente em 09/12/2026:
+banimento em overpass-api.de, 429/timeout em kumi, erro de banco de dados em
+private.coffee; geometrias em `expansao/geometrias_osm.json`) e buffer de
+250 m ao redor das âncoras que são pontos (Centro Cívico, Mercado
+Municipal, Terminal Rodoviário, Parque Ecológico, Cemitério da Saudade).
+O Ribeirão Quilombo usa o traçado OSM (linha OSM (1 segmentos), buffer 250 m).
+
+**Por que 250 m e não 800 m:** o raio de 800 m da v1 existia para compensar o
+fato de a âncora ser um ponto único sobre ruas de quilômetros de extensão.
+Com a linha real, 250 m cobre ~1 célula da grade (espaçamento ~350 m) ao
+redor do eixo da rua ou do rio — mais honesto e menos inflado.
+
+**Contagens (1.200 pontos):** positivos v1: **61**; positivos v2:
+**36** (3.0%); interseção: 27; só v1: 34
+(pontos que eram positivos pelo raio de 800 m mas estão a mais de 250 m de
+qualquer rua/rio — o raio antigo inflava a área); só v2: 9.
+
+**Cobertura OSM:** ruas com geometria: 9/9
+— todas as 9 ruas foram encontradas.
+Rios com traçado: Ribeirão do Quilombo (368 vértices), Córrego Pylles (31 vértices), Córrego do Parque (36 vértices), Córrego Fazenda Angélica (78 vértices), Córrego Recanto das Águas (38 vértices).
+Atenção: os traçados de Córrego Pylles e Córrego do Parque vieram como
+fragmentos curtos (9 e 17 vértices) — o Nominatim só indexa parte desses
+córregos urbanos. A distância até eles está superestimada onde o traçado
+falta; o Quilombo (150 vértices) é o único traçado completo. O Rio
+Piracicaba não tem traçado: a única resposta do Nominatim era a rua "Rua
+Rio Piracicaba", descartada pela checagem de tag (`waterway`) — usar a rua
+como rio teria corrompido a distância.
+Sem traçado no OSM: Córrego da Fazenda Santo Ângelo, Rio Piracicaba, Ribeirão Colombo. O Ribeirão Colombo continua sem traçado verificado (ver `expansao/ribeirao_colombo_pesquisa.md`) — nada foi inventado.
+
+**Distância ao rio (nova, traçado real):** mediana
+4106 m (v1, a 1 ponto por rio: mediana
+4436 m); 49
+pontos a menos de 500 m de um rio (v1: 17).
+Como esperado, a distância real é menor — a v1 superestimava a distância ao leito.
+
+**Rótulos reais da Defesa Civil:** o código está pronto para ler
+`expansao/rotulos_defesa_civil.csv` (colunas `lat, lon, data`, opcionais
+`evento_id, local`) e somar cada ponto com buffer de 250 m ao `alagou_v2`.
+O arquivo **não existe** — nenhum rótulo real foi somado. Só o Antonio pode
+obtê-lo (pedido à Defesa Civil de Americana); sem ele, o rótulo v2 continua
+sendo uma aproximação por proximidade, agora por geometria.
+
+O rótulo antigo fica na coluna `alagou` (v1) para comparação; o novo é
+`alagou_v2`. A variável `distancia_rio_m` (v1) fica na tabela até o item 5,
+quando a tabela é regenerada com `distancia_rio_v2_m`.
+
+<!-- V2-ITEM3-END -->
+
 ## O que melhoraria o modelo (por ordem de impacto)
 
 1. Mais rótulos reais: registros de ocorrência da Defesa Civil de Americana (pontos exatos
