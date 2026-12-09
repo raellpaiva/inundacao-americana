@@ -104,35 +104,6 @@
     });
   });
 
-  // Lista dos pontos de risco alto e médio
-  (function renderHighMedList() {
-    var rows = POINTS.filter(function (p) { return p[2] >= 1; })
-      .sort(function (a, b) { return b[3] - a[3]; });
-    var html = '<table><tr><th>Ponto</th><th>Risco</th><th>Prob.</th><th>Local mais próximo</th></tr>';
-    rows.forEach(function (p) {
-      html += '<tr><td><span class="dot" style="background:' + COLORS[p[2]] + '"></span>' + esc(p[4]) + '</td>' +
-        '<td>' + RISK_LABEL[p[2]] + '</td><td>' + (p[3] * 100).toFixed(0) + '%</td>' +
-        '<td>' + esc(ANCHORS[p[9]][2]) + '</td></tr>';
-    });
-    html += '</table>';
-    $('lista-pontos-conteudo').innerHTML = html;
-  })();
-
-  /* ---------- Eventos ---------- */
-  (function renderEvents() {
-    var html = '';
-    D.events.forEach(function (e) {
-      html += '<article class="evento"><h3>' + esc(e.date) + '</h3>' +
-        '<p class="meta">' + esc(e.period) + (e.rain24 ? ' · Chuva em 24 h: ' + esc(e.rain24) + ' mm' : '') +
-        (e.rain48 ? ' · 48 h: ' + esc(e.rain48) + ' mm' : '') + '</p>' +
-        '<p><strong>Locais:</strong> ' + esc(e.places) + '</p>' +
-        '<p>' + esc(e.desc) + '</p>' +
-        '<p class="fonte">Fonte: <a href="' + esc(e.url) + '" target="_blank" rel="noopener">' + esc(e.source) + '</a></p>' +
-        '</article>';
-    });
-    $('lista-eventos').innerHTML = html;
-  })();
-
   /* ---------- Consulta por endereço / CEP ---------- */
   var searchMarker = null;
   function showResult(lat, lon, label) {
@@ -171,15 +142,25 @@
     el.hidden = false;
   }
 
-  function geocodeNominatim(q) {
-    var url = 'https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=br&q=' +
-      encodeURIComponent(q);
+  function geocodeNominatim(q, structured) {
+    var url = 'https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=br&' +
+      (structured ? structured : 'q=' + encodeURIComponent(q));
     return fetch(url, { headers: { 'Accept': 'application/json' } })
       .then(function (resp) { return resp.json(); })
       .then(function (data) {
         if (!data || !data.length) { return null; }
         return { lat: parseFloat(data[0].lat), lon: parseFloat(data[0].lon), label: data[0].display_name };
-      });
+      })
+      .catch(function () { return null; });
+  }
+
+  // Tenta várias formas de geocodificar, em ordem, até uma dar resultado.
+  function geocodeFirst(attempts) {
+    var chain = Promise.resolve(null);
+    attempts.forEach(function (fn) {
+      chain = chain.then(function (res) { return res || fn(); });
+    });
+    return chain;
   }
 
   function consultar(texto) {
@@ -202,20 +183,50 @@
     var chain = Promise.resolve(null);
 
     if (isCep) {
-      // CEP: ViaCEP resolve o endereço, depois geocodifica.
+      // CEP: ViaCEP resolve o endereço; o Nominatim nem sempre acha a rua
+      // com o bairro no meio (ex.: "Rua Valência, Jardim Bertoni" não retorna
+      // nada), então tentamos sem o bairro e de forma estruturada.
       chain = fetch('https://viacep.com.br/ws/' + cep + '/json/')
         .then(function (resp) { return resp.json(); })
         .then(function (data) {
           if (data.erro) { return null; }
-          var addr = [data.logradouro, data.bairro, data.localidade, data.uf].filter(Boolean).join(', ');
-          return geocodeNominatim(addr);
+          var city = [data.localidade, data.uf].filter(Boolean).join(', ');
+          if (!data.logradouro) { return geocodeNominatim(city); }
+          var streetLabel = data.logradouro + (data.bairro ? ', ' + data.bairro : '');
+          return geocodeFirst([
+            function () {
+              return geocodeNominatim(null, 'street=' + encodeURIComponent(data.logradouro) +
+                '&city=' + encodeURIComponent(data.localidade) +
+                '&state=' + encodeURIComponent(data.uf) + '&country=BR');
+            },
+            function () { return geocodeNominatim(data.logradouro + ', ' + city); },
+            function () { return geocodeNominatim(streetLabel + ', ' + city); }
+          ]).then(function (res) {
+            if (res) { return res; }
+            // Último recurso: centro da cidade, avisando que é aproximado.
+            return geocodeNominatim(city).then(function (c) {
+              if (!c) { return null; }
+              c.label = streetLabel + ' — aproximado (centro de ' + data.localidade + ')';
+              return c;
+            });
+          });
         })
         .catch(function () { return null; });
     }
 
     chain.then(function (res) {
       if (res) { return res; }
-      return geocodeNominatim(q + (norm(q).indexOf('americana') === -1 ? ', Americana, SP' : ''));
+      var base = q + (norm(q).indexOf('americana') === -1 ? ', Americana, SP' : '');
+      return geocodeNominatim(base).then(function (r) {
+        if (r) { return r; }
+        // Se a busca tem um trecho no meio (bairro), tenta sem ele:
+        // "Rua, Bairro, Cidade" -> "Rua, Cidade".
+        var parts = base.split(',').map(function (s) { return s.trim(); }).filter(Boolean);
+        if (parts.length > 2) {
+          return geocodeNominatim(parts[0] + ', ' + parts.slice(2).join(', '));
+        }
+        return null;
+      });
     }).then(function (res) {
       if (!res) {
         showError('Não encontrei esse endereço. Tente com a rua e o bairro, ou com o CEP (ex.: 13478-779).');
@@ -227,12 +238,40 @@
     });
   }
 
+  /* ---------- Alternar CEP / Rua (só muda o teclado e o exemplo) ---------- */
+  var toggleBtns = document.querySelectorAll('.toggle-modo');
+  var inputConsulta = $('input-consulta');
+  var rotuloConsulta = $('rotulo-consulta');
+  function setModo(modo) {
+    toggleBtns.forEach(function (b) {
+      var ativo = b.getAttribute('data-modo') === modo;
+      b.classList.toggle('ativo', ativo);
+      b.setAttribute('aria-pressed', ativo ? 'true' : 'false');
+    });
+    if (modo === 'cep') {
+      inputConsulta.setAttribute('inputmode', 'numeric');
+      inputConsulta.setAttribute('placeholder', '00000-000');
+      rotuloConsulta.textContent = 'Digite o CEP';
+    } else {
+      inputConsulta.setAttribute('inputmode', 'text');
+      inputConsulta.setAttribute('placeholder', 'Ex.: Rua Valência, Jardim Bertoni');
+      rotuloConsulta.textContent = 'Digite a rua e o bairro';
+    }
+  }
+  toggleBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      setModo(btn.getAttribute('data-modo'));
+      inputConsulta.focus();
+    });
+  });
+
   $('form-consulta').addEventListener('submit', function (ev) {
     ev.preventDefault();
     consultar($('input-consulta').value);
   });
   document.querySelectorAll('.exemplo').forEach(function (btn) {
     btn.addEventListener('click', function () {
+      setModo('rua');
       $('input-consulta').value = btn.getAttribute('data-q');
       consultar(btn.getAttribute('data-q'));
     });

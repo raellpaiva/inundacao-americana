@@ -3,7 +3,7 @@
    OpenStreetMap e Google Fonts; fallback offline para o index.html. */
 'use strict';
 
-var VERSION = 'inundacao-americana-v1';
+var VERSION = 'inundacao-americana-v3';
 var TILE_CACHE = 'inundacao-americana-tiles-v1';
 var FONT_CACHE = 'inundacao-americana-fonts-v1';
 var MAX_TILES = 120;
@@ -16,6 +16,7 @@ var APP_SHELL = [
   '/assets/style.css',
   '/assets/data.js',
   '/assets/manifest.json',
+  '/assets/logo-prefeitura.png',
   '/assets/icons/icon-192.png',
   '/assets/icons/icon-512.png'
 ];
