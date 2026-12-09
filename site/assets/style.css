@@ -150,6 +150,7 @@ main { padding: 20px 0 8px; }
 .resultado dt { color: var(--cinza); }
 .resultado dd { margin: 0; font-weight: 500; }
 .resultado .erro { color: var(--alto); font-weight: 600; font-size: 1.05rem; margin: 0; }
+.resultado .metodo-resultado { font-size: 0.95rem; color: var(--cinza); margin: 8px 0 0; }
 .resultado .aviso { color: #92400e; font-size: 1rem; }
 .resultado .aviso-seguranca {
   margin: 14px 0 0;

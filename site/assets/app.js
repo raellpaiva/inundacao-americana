@@ -15,6 +15,17 @@
   var RISK_LABEL = ['Baixa suscetibilidade', 'Risco médio', 'Risco alto'];
   var COLORS = { 0: '#2ca25f', 1: '#e6b800', 2: '#d73027' };
   var BOUNDS = { latMin: -22.81, latMax: -22.68, lonMin: -47.42, lonMax: -47.19 };
+  // Polígono do município (IBGE, malha 3501608), embutido em data.js como
+  // meta.poligonoAmericana ([lat, lon], 183 vértices). Sem ele, volta o retângulo.
+  var POLYGON = D.meta.poligonoAmericana || null;
+  // Cortes de probabilidade entre as classes (de meta.cortes, se existir;
+  // senão os cortes observados na tabela v1: baixo<=0.33, médio<=0.66).
+  var CORTES = D.meta.cortes || { medio: 0.33, alto: 0.66 };
+  function classFromProb(prob) {
+    if (prob >= CORTES.alto) { return 2; }
+    if (prob >= CORTES.medio) { return 1; }
+    return 0;
+  }
 
   function $(id) { return document.getElementById(id); }
   function esc(s) {
@@ -33,16 +44,45 @@
   function norm(s) {
     return String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
   }
-  function nearestPoint(lat, lon) {
-    var best = null, bestD = Infinity;
-    for (var i = 0; i < POINTS.length; i++) {
-      var p = POINTS[i];
-      var d = haversine(lat, lon, p[0], p[1]);
-      if (d < bestD) { bestD = d; best = p; }
+  function nearestPoints(lat, lon, k) {
+    var scored = POINTS.map(function (p) {
+      return { point: p, dist: haversine(lat, lon, p[0], p[1]) };
+    });
+    scored.sort(function (a, b) { return a.dist - b.dist; });
+    return scored.slice(0, k);
+  }
+  // Interpolação IDW (inverso do quadrado da distância) da probabilidade
+  // a partir dos 4 pontos vizinhos mais próximos. Se o endereço cair em
+  // cima de um ponto da grade, vale a probabilidade desse ponto.
+  function idwEstimate(lat, lon) {
+    var near = nearestPoints(lat, lon, 4);
+    var exact = near.filter(function (n) { return n.dist < 1; });
+    if (exact.length) {
+      return { prob: exact[0].point[3], nearest: near[0], neighbors: near };
     }
-    return { point: best, dist: bestD };
+    var wSum = 0, pSum = 0;
+    near.forEach(function (n) {
+      var w = 1 / (n.dist * n.dist);
+      wSum += w;
+      pSum += w * n.point[3];
+    });
+    return { prob: pSum / wSum, nearest: near[0], neighbors: near };
+  }
+  function pointInPolygon(lat, lon, poly) {
+    // Ray casting; polígono em [lat, lon].
+    var inside = false;
+    for (var i = 0, j = poly.length - 1; i < poly.length; j = i++) {
+      var xi = poly[i][1], yi = poly[i][0];
+      var xj = poly[j][1], yj = poly[j][0];
+      if (((yi > lat) !== (yj > lat)) &&
+          (lon < (xj - xi) * (lat - yi) / (yj - yi) + xi)) {
+        inside = !inside;
+      }
+    }
+    return inside;
   }
   function insideAmericana(lat, lon) {
+    if (POLYGON && POLYGON.length >= 3) { return pointInPolygon(lat, lon, POLYGON); }
     return lat >= BOUNDS.latMin && lat <= BOUNDS.latMax &&
       lon >= BOUNDS.lonMin && lon <= BOUNDS.lonMax;
   }
@@ -109,21 +149,26 @@
   /* ---------- Consulta por endereço / CEP ---------- */
   var searchMarker = null;
   function showResult(lat, lon, label) {
-    var r = nearestPoint(lat, lon);
-    var p = r.point;
+    var est = idwEstimate(lat, lon);
+    var p = est.nearest.point;
+    var r = est.nearest.dist;
+    var cls = classFromProb(est.prob);
     var ancora = ANCHORS[p[9]];
     var el = $('resultado');
-    var cls = 'resultado risco-' + RISK_NAME[p[2]];
     var html = '<h3>' + esc(label) + '</h3>' +
-      '<span class="badge ' + RISK_NAME[p[2]] + '">' + RISK_LABEL[p[2]] + '</span> ' +
-      '<span class="prob">' + (p[3] * 100).toFixed(0) + '%</span>' +
+      '<span class="badge ' + RISK_NAME[cls] + '">' + RISK_LABEL[cls] + '</span> ' +
+      '<span class="prob">' + (est.prob * 100).toFixed(0) + '%</span>' +
+      '<p class="metodo-resultado">Estimativa interpolada dos 4 pontos vizinhos mais próximos da grade.</p>' +
       '<dl>' +
-      '<dt>Ponto avaliado</dt><dd>' + esc(p[4]) + ' — a ' + Math.round(r.dist) + ' m do local buscado</dd>' +
+      '<dt>Ponto avaliado mais próximo</dt><dd>' + esc(p[4]) + ' — a ' + Math.round(r) + ' m do local buscado (probabilidade dele: ' + (p[3] * 100).toFixed(0) + '%)</dd>' +
       '<dt>Altitude</dt><dd>' + p[5] + ' m</dd>' +
       '<dt>Declividade</dt><dd>' + p[6] + '%</dd>' +
       '<dt>Distância ao rio</dt><dd>' + p[7].toLocaleString('pt-BR') + ' m</dd>' +
       '<dt>Alagamento mais próximo</dt><dd>' + esc(ancora[2]) + ' — a ' + p[8].toLocaleString('pt-BR') + ' m do ponto</dd>' +
       '</dl>';
+    if (r > 500) {
+      html += '<p class="aviso">Este endereço está a ' + Math.round(r) + ' m do ponto avaliado mais próximo — longe da grade — por isso o resultado é menos confiável.</p>';
+    }
     if (!insideAmericana(lat, lon)) {
       html += '<p class="aviso">Este local fica fora de Americana — o ponto mais próximo da grade pode não representar bem esse endereço.</p>';
     }
@@ -132,13 +177,13 @@
     html += '<p class="aviso-seguranca">Baseado em proximidade a alagamentos registrados e características do terreno. ' +
       'Isso não garante segurança: em chuva forte, evite áreas alagadas e siga as orientações da Defesa Civil. ' +
       'Emergência: <strong>199</strong> (Defesa Civil) · <strong>193</strong> (Bombeiros).</p>';
-    el.className = cls;
+    el.className = 'resultado risco-' + RISK_NAME[cls];
     el.innerHTML = html;
     el.hidden = false;
 
     if (searchMarker) { map.removeLayer(searchMarker); }
     searchMarker = L.marker([lat, lon]).addTo(map);
-    searchMarker.bindPopup('<b>' + esc(label) + '</b><br>' + RISK_LABEL[p[2]] + ' — ' + (p[3] * 100).toFixed(0) + '%').openPopup();
+    searchMarker.bindPopup('<b>' + esc(label) + '</b><br>' + RISK_LABEL[cls] + ' — ' + (est.prob * 100).toFixed(0) + '%').openPopup();
     map.setView([lat, lon], 14);
     el.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
   }
