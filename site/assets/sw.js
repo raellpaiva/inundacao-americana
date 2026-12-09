@@ -9,7 +9,7 @@
    conteúdo do app shell) — rode o script antes de cada deploy. */
 'use strict';
 
-var VERSION = 'inundacao-americana-6faefcbfee4c';
+var VERSION = 'inundacao-americana-3cad60ef07f1';
 var TILE_CACHE = 'inundacao-americana-tiles-v1';
 var MAX_TILES = 120;
 
@@ -21,6 +21,7 @@ var APP_SHELL = [
   '/assets/data.js',
   '/assets/manifest.json',
   '/assets/logo-prefeitura.png',
+  '/assets/foto-capa.jpg',
   '/assets/icons/icon-192.png',
   '/assets/icons/icon-512.png',
   '/assets/icons/icon-512-maskable.png',

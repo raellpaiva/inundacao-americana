@@ -68,6 +68,11 @@ h2 { font-size: 1.4rem; line-height: 1.25; margin: 0 0 14px; }
 .subtitulo { font-size: 1.15rem; font-weight: 600; color: var(--cinza); margin: 0; }
 .aviso-oficial { font-size: 0.85rem; color: var(--cinza); margin: 10px 0 0; }
 
+/* Foto de capa: Centro Cívico alagado em 07/12/2026 (@americanadrone).
+   Faixa curta para a consulta continuar aparecendo sem rolar a tela. */
+.capa { margin: 0; }
+.capa img { display: block; width: 100%; height: 150px; object-fit: cover; object-position: center; }
+
 /* Cartões */
 main { padding: 20px 0 8px; }
 .card {
@@ -257,6 +262,7 @@ main { padding: 20px 0 8px; }
 footer { background: #111827; color: #d1d5db; padding: 24px 0 32px; margin-top: 8px; font-size: 0.95rem; }
 footer a { color: #86efac; }
 footer p { margin: 6px 0; }
+.credito-foto { font-size: 0.85rem; color: #9ca3af; }
 
 @media (max-width: 560px) {
   #map { height: 360px; }
