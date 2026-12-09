@@ -46,7 +46,8 @@ from config import (BUFFER_QUILOMBO_FALLBACK_M, BUFFER_RIO_M, BUFFER_RUA_M,
                     GEOMETRIAS_OSM_JSON, QUILOMBO_REF, TABELA_CSV)
 from geo_utils import (carregar_ancoras, carregar_rotulos_defesa_civil,
                        densificar_linha, distancia_a_linhas,
-                       distancia_mais_proxima, haversine_m)
+                       distancia_mais_proxima, haversine_m,
+                       rotulo_por_buffer)
 from report_sections import (carregar_resultados, fmt, salvar_resultados,
                              upsert_secao)
 
@@ -125,18 +126,17 @@ def main():
                          f"{BUFFER_QUILOMBO_FALLBACK_M} m (traçado não encontrado no OSM)")
     print("Quilombo:", quilombo_modo)
 
-    # --- rótulo v2 ---
-    buffer_rua = BUFFER_RUA_M
-    dentro_rua = df["distancia_rua_m"].values <= buffer_rua
-    dentro_ponto = df["distancia_ponto_m"].values <= BUFFER_RUA_M
+    # --- rótulo v2 (função pura em geo_utils, testada em tests/) ---
     buf_quil = BUFFER_RIO_M if quilombo_linha else BUFFER_QUILOMBO_FALLBACK_M
-    dentro_quilombo = d_quilombo <= buf_quil
+    d_rua = df["distancia_rua_m"].values
     # ruas sem geometria: fallback ao ponto da âncora com o mesmo buffer
     if ruas_sem_geometria:
         pts_falta = [nomes_curtos[n] for n in ruas_sem_geometria]
         d_falta, _ = distancia_mais_proxima(lat, lon, pts_falta)
-        dentro_rua = dentro_rua | (d_falta <= BUFFER_RUA_M)
-    alagou_v2 = (dentro_rua | dentro_ponto | dentro_quilombo).astype(int)
+        d_rua = np.minimum(d_rua, d_falta)
+    alagou_v2 = rotulo_por_buffer(d_rua, df["distancia_ponto_m"].values,
+                                  d_quilombo, buffer_rua_m=BUFFER_RUA_M,
+                                  buffer_quilombo_m=buf_quil)
 
     # --- rótulos reais da Defesa Civil, se o arquivo existir ---
     dc = carregar_rotulos_defesa_civil()

@@ -107,6 +107,37 @@ def densificar_linha(linha, passo_m=25.0):
     return np.array(out, dtype=float)
 
 
+def rotulo_por_buffer(dist_rua_m, dist_ponto_m, dist_quilombo_m,
+                      buffer_rua_m=250, buffer_quilombo_m=250):
+    """Rótulo v2 (item 3) como função pura, testável: 1 se o ponto está a
+    até `buffer_rua_m` de uma rua de evento ou de uma âncora-ponto, ou a
+    até `buffer_quilombo_m` do Ribeirão Quilombo; 0 caso contrário.
+    Aceita escalares ou arrays numpy."""
+    dist_rua_m = np.asarray(dist_rua_m, dtype=float)
+    dist_ponto_m = np.asarray(dist_ponto_m, dtype=float)
+    dist_quilombo_m = np.asarray(dist_quilombo_m, dtype=float)
+    return ((dist_rua_m <= buffer_rua_m) |
+            (dist_ponto_m <= buffer_rua_m) |
+            (dist_quilombo_m <= buffer_quilombo_m)).astype(int)
+
+
+def distancia_rio_v1(df):
+    """Distância ao rio da v1 (1 ponto por rio), como Series alinhada a `df`.
+
+    Fonte: expansao/distancia_rios.csv (a fonte original da v1). Usada
+    pelos itens 1–2, que são definidos sobre as features da v1 — mesmo
+    depois de o item 4 substituir distancia_rio_m pelo traçado real.
+    Se a tabela já tiver a coluna distancia_rio_v1_m, usa ela.
+    """
+    import pandas as pd
+
+    if "distancia_rio_v1_m" in df.columns:
+        return df["distancia_rio_v1_m"]
+    dist = pd.read_csv(os.path.join(EXP, "distancia_rios.csv"))
+    m = dist.set_index("ponto_id")["distancia_rio_m"]
+    return df["ponto_id"].map(m)
+
+
 def carregar_rotulos_defesa_civil(path=None):
     """Lê rótulos reais da Defesa Civil, se o arquivo existir.
 

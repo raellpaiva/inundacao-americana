@@ -1,0 +1,27 @@
+# Modelo v2 — Mapa de Risco de Inundação, Americana-SP
+# Gerado em 09/12/2026 a partir do ambiente de desenvolvimento
+# (.venv). Versões fixas; instalar com:
+#   pip install -r requirements.txt
+# Python 3.12.
+#
+# Dependências diretas do modelo:
+scikit-learn==1.9.1
+pandas==3.1.2
+numpy==2.5.5
+scipy==1.18.1
+matplotlib==3.11.2
+joblib==1.6.0
+requests==2.34.2
+pillow==13.0.0
+pysheds==0.5
+rasterio==1.5.2
+pytest==9.2.0
+openpyxl==3.1.5
+#
+# Notas de compatibilidade (09/12/2026):
+# - pysheds 0.5 usa np.in1d (removido no numpy 2.0); variaveis_fisicas.py
+#   cria o alias np.in1d = np.isin antes de chamar o pysheds.
+# - pysheds 0.5 exige Grid.from_raster (com shape definido); Grid() vazio
+#   faz fill_pits devolver um raster 1x1.
+# - rasterio 1.5.2 com GDAL_HTTP_UNSAFESSL=YES foi usado na tentativa de
+#   ler o raster MapBiomas (que devolve 403 neste ambiente).

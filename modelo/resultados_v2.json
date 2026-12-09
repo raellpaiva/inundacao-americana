@@ -621,9 +621,9 @@
         "n_menos_500m": 49
       },
       "distancia_rio_v1_m_para_comparar": {
-        "min": 118.0,
-        "mediana": 4436.5,
-        "media": 4537.9
+        "min": 5.1,
+        "mediana": 4105.700000000001,
+        "media": 4290.4
       }
     },
     "4_variaveis_fisicas": {
@@ -755,8 +755,8 @@
       },
       "distribuicao_risco_oof": {
         "alto": 45,
-        "medio": 41,
-        "baixo": 1114
+        "medio": 42,
+        "baixo": 1113
       },
       "n_positivos_v2": 36,
       "calibracao": {
@@ -764,6 +764,95 @@
         "cv_interno": 3,
         "nota": "cv espacial via lista de splits; sklearn 1.9 não roteia groups p/ dentro do CalibratedClassifierCV"
       }
+    }
+  },
+  "v1_referencia": {
+    "descricao": "Números publicados da v1 (08/12/2026, teste aleatório 25%) — registro histórico",
+    "modelo": "Random Forest, 300 árvores, class_weight='balanced_subsample', min_samples_leaf=2, random_state=42",
+    "n_pontos": 1200,
+    "n_positivos": 61,
+    "risco": {
+      "alto": 60,
+      "medio": 53,
+      "baixo": 1087
+    },
+    "cortes": [
+      0.33,
+      0.66
+    ],
+    "metricas_teste": {
+      "acuracia": 0.95,
+      "precisao": 0.5,
+      "recall": 0.733,
+      "f1": 0.595,
+      "roc_auc": 0.975,
+      "matriz_confusao": [
+        [
+          274,
+          11
+        ],
+        [
+          4,
+          11
+        ]
+      ],
+      "n_teste": 300,
+      "n_positivos_teste": 15
+    },
+    "cv_5fold": {
+      "f1_media": 0.521,
+      "f1_std": 0.077,
+      "roc_auc_media": 0.964,
+      "roc_auc_std": 0.01
+    },
+    "importancia_impureza": [
+      [
+        "distancia_rio_m",
+        0.54
+      ],
+      [
+        "solo_unidade_Area_Urbana",
+        0.232
+      ],
+      [
+        "altitude_m",
+        0.067
+      ],
+      [
+        "declividade_pct",
+        0.048
+      ],
+      [
+        "solo_unidade_LVd6",
+        0.042
+      ],
+      [
+        "solo_unidade_PVAd20",
+        0.034
+      ],
+      [
+        "solo_unidade_LVwf1",
+        0.033
+      ],
+      [
+        "solo_unidade_Corpo_dagua",
+        0.005
+      ],
+      [
+        "solo_unidade_PVAd9",
+        0.0
+      ],
+      [
+        "solo_unidade_PVAd5",
+        0.0
+      ]
+    ],
+    "chuva": {
+      "max_diaria_mm": 103.33,
+      "media_anual_mm_2021_2025": 1150.4,
+      "dias_gt50mm": 2,
+      "max_48h_mm": 129.16,
+      "max_72h_mm": 141.55
     }
   }
 }

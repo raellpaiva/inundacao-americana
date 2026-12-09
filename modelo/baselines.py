@@ -40,7 +40,7 @@ from sklearn.preprocessing import OneHotEncoder, StandardScaler
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from config import N_SPLITS_ESPACIAL, RF_PARAMS, TABELA_CSV
-from geo_utils import bloco_espacial
+from geo_utils import bloco_espacial, distancia_rio_v1
 from report_sections import (carregar_resultados, fmt, salvar_resultados,
                              upsert_secao)
 from validacao_espacial import bootstrap_ic, metricas, oof_groupkfold
@@ -66,10 +66,16 @@ def main():
     df = pd.read_csv(TABELA_CSV)
     y = df["alagou"].values
     blocos = bloco_espacial(df["latitude"].values, df["longitude"].values)
+    # Distância ao rio da v1 (ver geo_utils.distancia_rio_v1): os itens
+    # 1–2 são definidos sobre as features da v1, mesmo depois de o item 4
+    # substituir distancia_rio_m pelo traçado real.
+    tmp = df[["altitude_m", "declividade_pct", "solo_unidade"]].copy()
+    tmp["distancia_rio_m"] = distancia_rio_v1(df).values
     num = ["altitude_m", "declividade_pct", "distancia_rio_m"]
     cat = ["solo_unidade"]
-    X_raw = df[num + cat]
-    X_v1 = pd.get_dummies(df[num + cat], columns=cat, dtype=float)
+    X_raw = tmp[num + cat]
+    X_v1 = pd.get_dummies(tmp[num + cat], columns=cat, dtype=float)
+    dist_rio_v1 = tmp["distancia_rio_m"].values.astype(float)
 
     # --- (a) regressão logística, mesmo OOF espacial ---
     pre = ColumnTransformer([
@@ -99,8 +105,8 @@ def main():
     # --- (b/c) regras simples (sem treino) ---
     alt_p25 = float(np.percentile(df["altitude_m"], 25))
     res_rio = resumo_oof(
-        "regra_distancia_rio", y, -df["distancia_rio_m"].values.astype(float),
-        ponto_operacao=(df["distancia_rio_m"] <= 1000).values)
+        "regra_distancia_rio", y, -dist_rio_v1,
+        ponto_operacao=(dist_rio_v1 <= 1000))
     res_rio["ponto_operacao"]["regra"] = "distancia_rio_m <= 1000 m"
     res_alt = resumo_oof(
         "regra_altitude_baixa", y, -df["altitude_m"].values.astype(float),
@@ -111,8 +117,8 @@ def main():
     # score contínuo honesto para ela (qualquer combinação das duas escalas
     # seria arbitrária), então PR-AUC/ROC-AUC ficam como "não aplicável".
     from sklearn.metrics import f1_score as _f1, precision_score as _p, recall_score as _r
-    _pred_uniao = ((df["distancia_rio_m"] <= 1000) |
-                   (df["altitude_m"] <= alt_p25)).values.astype(int)
+    _pred_uniao = ((dist_rio_v1 <= 1000) |
+                   (df["altitude_m"] <= alt_p25).values).astype(int)
     res_uniao = {"modelo": "regra_uniao_rio_ou_altitude",
                  "roc_auc": None, "pr_auc": None, "precisao": None,
                  "recall": None, "f1": None,

@@ -49,8 +49,8 @@ from sklearn.ensemble import RandomForestClassifier
 from sklearn.model_selection import StratifiedGroupKFold
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from config import (ESCALA_SOLO_M, EXP, N_SPLITS_ESPACIAL, RF_PARAMS,
-                    TABELA_CSV)
+from config import (AGREGAR_MDE, ESCALA_SOLO_M, EXP, LIMIAR_DRENAGEM_CELULAS,
+                    MAPBIOMAS_URL, N_SPLITS_ESPACIAL, RF_PARAMS, TABELA_CSV)
 from geo_utils import bloco_espacial
 from report_sections import (carregar_resultados, fmt, salvar_resultados,
                              upsert_secao)
@@ -59,10 +59,7 @@ from validacao_espacial import bootstrap_ic, metricas
 Z = 13
 LON_MIN, LON_MAX = -47.42, -47.19
 LAT_MIN, LAT_MAX = -22.81, -22.68
-AGREGAR = 2  # 2x2: ~17,6 m/px -> ~35,2 m/px
-LIMIAR_DRENAGEM_CELULAS = 500  # ~0,61 km² de área contribuinte
-MAPBIOMAS_URL = ("https://storage.googleapis.com/mapbiomas-public/initiatives/"
-                 "brasil/collection_10/lulc/coverage/brazil_coverage_2024.tif")
+AGREGAR = AGREGAR_MDE  # 2x2: ~17,6 m/px -> ~35,2 m/px
 
 
 def lon_to_x(lon, z):
@@ -250,6 +247,14 @@ def main():
     print("HAND:", stats["hand_m"], "| TWI:", stats["twi"])
 
     # --- distancia_rio_m passa a ser o traçado real (item 3) ---
+    # A distância v1 (1 ponto por rio) é preservada na coluna
+    # distancia_rio_v1_m, lida da fonte original (expansao/distancia_rios.csv),
+    # para que os itens 1–2 continuem reproduzíveis com as features da v1
+    # mesmo depois desta substituição.
+    dist_v1 = pd.read_csv(os.path.join(EXP, "distancia_rios.csv"))
+    df = df.merge(dist_v1[["ponto_id", "distancia_rio_m"]].rename(
+        columns={"distancia_rio_m": "distancia_rio_v1_m"}),
+        on="ponto_id", how="left", validate="one_to_one")
     df["distancia_rio_m"] = df["distancia_rio_v2_m"]
     df["rio_mais_proximo"] = df["rio_v2_mais_proximo"]
 

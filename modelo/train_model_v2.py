@@ -141,8 +141,13 @@ def main():
 
     cortes = cortes_pr(y, oof)
     print("cortes PR:", cortes)
-    risco = np.where(oof >= cortes["corte_alto"], "alto",
-                     np.where(oof >= cortes["corte_medio"], "medio", "baixo"))
+    # risco calculado a partir da probabilidade ARREDONDADA (a que fica na
+    # tabela), para tabela e relatório serem auto-consistentes: um ponto
+    # com prob real 0,0466 e corte 0,047 não pode aparecer como "medio"
+    # por causa do arredondamento.
+    oof_r = np.round(oof, 3)
+    risco = np.where(oof_r >= cortes["corte_alto"], "alto",
+                     np.where(oof_r >= cortes["corte_medio"], "medio", "baixo"))
     dist_risco = {c: int((risco == c).sum()) for c in ("alto", "medio", "baixo")}
     print("risco OOF:", dist_risco)
 
@@ -156,7 +161,7 @@ def main():
     print("modelo final salvo (joblib — binário, fora do GitHub)")
 
     # --- tabela: prob OOF + risco dos novos cortes (uma única escrita) ---
-    df["prob_inundacao"] = np.round(oof, 3)
+    df["prob_inundacao"] = oof_r
     df["risco"] = risco
     df.to_csv(TABELA_CSV, index=False, encoding="utf-8")
     print("tabela atualizada (prob OOF + risco v2)")

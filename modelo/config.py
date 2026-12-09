@@ -70,6 +70,15 @@ CALIBRACAO_CV = 3  # folds internos da calibração (GroupKFold espacial)
 # solo_confianca = exp(-d / ESCALA_SOLO_M); 1,0 no ponto amostrado.
 ESCALA_SOLO_M = 1000.0
 
+# --- MDE / variáveis físicas (item 4) ---
+# Mosaico Terrarium zoom 13 (~17,6 m/px) agregado AGREGAR_MDE x AGREGAR_MDE.
+AGREGAR_MDE = 2  # -> ~35 m/px
+# Drenagem = células com área contribuinte >= este limiar (~0,61 km²).
+LIMIAR_DRENAGEM_CELULAS = 500
+# Raster MapBiomas (tentativa de leitura por janela, item 4).
+MAPBIOMAS_URL = ("https://storage.googleapis.com/mapbiomas-public/initiatives/"
+                 "brasil/collection_10/lulc/coverage/brazil_coverage_2024.tif")
+
 # --- Defesa Civil: rótulos reais (item 3) ---
 # Formato esperado de expansao/rotulos_defesa_civil.csv (se existir):
 #   lat, lon, data [, evento_id, local]

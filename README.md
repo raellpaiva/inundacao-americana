@@ -14,16 +14,25 @@ Projeto de Machine Learning para mapear as áreas de Americana-SP com maior risc
 - `mapa-interativo.html` — mapa interativo com os pontos coloridos por risco; abre no navegador, sem servidor
 - `build_mapa.py`, `build_mapa_png.py` — geradores do mapa interativo e do mapa em PNG
 
-## Método
+## Método (v2 — 09/12/2026)
 
-**Modelo:** Random Forest (scikit-learn), 300 árvores, `class_weight='balanced_subsample'`, `min_samples_leaf=2`, `random_state=42`. Treino em 08/12/2026. Relatório completo em `modelo/modelo_relatorio.md`.
+**Modelo:** random forest (Pipeline sklearn + calibração sigmoid). Treino v2 em 09/12/2026. Relatório completo em `modelo/modelo_relatorio.md`; métricas em `modelo/resultados_v2.json`.
 
 - **Base:** grade fina de 1.200 pontos (40×30) sobre Americana-SP (`modelo/tabela_modelagem.csv`).
-- **Variáveis usadas no treino:** altitude, declividade, distância até o rio mais próximo e tipo de solo (one-hot). O uso do solo (MapBiomas, Coleção 11, 2025) faz parte da base de dados do projeto (`csv/Uso_do_solo.csv`). A distância até o local de alagamento mais próximo e as métricas de chuva ficaram fora do treino de propósito: a primeira é circular (o rótulo foi definido a partir dela) e as segundas são constantes para todos os pontos.
-- **Rótulo v1 por proximidade:** um ponto foi marcado como "alagou" se fica a até **800 m de um local de alagamento conhecido** ou a até **500 m do Ribeirão Quilombo**. Positivos: 61 de 1.200 pontos (5,1%).
-- **Risco previsto:** alto 60, médio 53, baixo 1.087.
-- **Métricas no teste** (300 pontos, 15 positivos): acurácia 0,950; precisão 0,500; recall 0,733; F1 0,595; ROC-AUC 0,975. Validação cruzada 5-fold: F1 0,521 ± 0,077; ROC-AUC 0,964 ± 0,010.
-- **Aviso honesto:** as métricas medem o quanto o modelo reproduz a regra de rotulagem por proximidade, **não** uma validação contra alagamentos observados ponto a ponto. O modelo não foi validado com dados de campo nem com eventos fora da amostra. **Não usar para decisões de moradia, obras ou evacuação.**
+- **Variáveis usadas no treino:** altitude, declividade, distância até o rio mais próximo (traçado real OSM), HAND, TWI, acúmulo de fluxo, curvatura, confiança do solo e tipo de solo (one-hot via Pipeline). O uso do solo (MapBiomas, Coleção 11, 2025) faz parte da base de dados do projeto (`csv/Uso_do_solo.csv`); a tentativa de ler o raster MapBiomas por ponto falhou (403 neste ambiente) e a classe `Area_Urbana` do solo continua como indicador de impermeabilização. A distância até o local de alagamento mais próximo e as métricas de chuva ficaram fora do treino de propósito: a primeira é circular (o rótulo foi definido a partir dela) e as segundas são constantes para todos os pontos.
+- **Rótulo v2 por geometria:** um ponto foi marcado como "alagou" se fica a até **250 m da linha** de uma rua citada nos eventos ou do traçado do Ribeirão Quilombo (OpenStreetMap). Positivos: 36 de 1.200 pontos (3.0%) — na v1 eram 61, com raio de 800 m de um ponto único.
+- **Risco previsto (probabilidades out-of-fold):** alto 45, médio 42, baixo 1113. Cortes pela curva precisão-recall: alto ≥ 0.178, médio ≥ 0.047 (nada de 0,33/0,66 fixos).
+- **Métricas (validação espacial por blocos, out-of-fold, rótulo v2):** PR-AUC 0.434 (IC 95% 0.298–0.624); ROC-AUC 0.935; precisão 0.562; recall 0.250; F1 0.346. A regressão logística marcou PR-AUC 0.416. Na v1, o teste aleatório dava ROC-AUC 0,975 e F1 0,595 — números inflados pelo vazamento espacial; a queda é esperada e correta.
+- **Aviso honesto:** as métricas medem o quanto o modelo reproduz a regra de rotulagem por proximidade (agora por geometria), **não** uma validação contra alagamentos observados ponto a ponto. O modelo não foi validado com dados de campo nem com eventos fora da amostra. **Não usar para decisões de moradia, obras ou evacuação.**
+
+## O que mudou da v1 para a v2
+
+1. **Validação espacial:** split aleatório e KFold com shuffle → StratifiedGroupKFold por blocos (4 folds) + leave-one-âncora-out (PR-AUC 0.386) + leave-one-event-out (PR-AUC 0.439). PR-AUC virou a métrica principal, com IC 95% por bootstrap. GroupKFold espacial: PR-AUC 0.385.
+2. **Baselines:** regressão logística e regras simples ("perto do rio", "altitude baixa") comparadas na mesma validação; permutation importance substituiu a importância por impureza. No rótulo v1 a logística venceu o RF; no rótulo v2 calibrado, o RF venceu.
+3. **Rótulo por geometria:** 800 m de ponto único → 250 m da linha real (ruas e Quilombo, via OSM; Overpass indisponível, geometrias em `expansao/geometrias_osm.json`). Positivos: 61 → 36 (34 saíram, 9 entraram).
+4. **Variáveis físicas:** HAND, TWI, acúmulo de fluxo e curvatura de MDE ~35 m (D8/pysheds); distância ao traçado real do rio; `solo_confianca` no lugar da imputação silenciosa. As físicas não melhoraram a PR-AUC (o D8 não reproduz o Quilombo no SRTM); o solo ajuda um pouco.
+5. **Pipeline e calibração:** Pipeline sklearn (prevê pontos novos), calibração sigmoid, cortes pela curva precisão-recall, mapa com probabilidades out-of-fold.
+6. **Qualidade de código:** parâmetros em `modelo/config.py`, `requirements.txt` com versões fixas, 7 testes pytest em `tests/`, relatório gerado a partir de `modelo/resultados_v2.json` (sem números fixos no texto).
 
 ### Ribeirão Colombo
 

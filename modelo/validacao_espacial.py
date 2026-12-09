@@ -43,7 +43,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from config import (LIMIAR_OPERACIONAL, N_BOOTSTRAP, N_SPLITS_ESPACIAL,
                     RAIO_ANCORA_M_V1, RF_PARAMS, TABELA_CSV)
 from geo_utils import (bloco_espacial, carregar_ancoras, carregar_eventos,
-                       mapear_ancoras_para_eventos)
+                       distancia_rio_v1, mapear_ancoras_para_eventos)
 from report_sections import (carregar_resultados, fmt, fmt_ic,
                              salvar_resultados, upsert_secao)
 
@@ -95,9 +95,14 @@ def bootstrap_ic(y_true, y_proba, n_boot=N_BOOTSTRAP):
 
 
 def features_v1(df):
-    """Features da v1, sem a variável circular distancia_ancora_m."""
+    """Features da v1, sem a variável circular distancia_ancora_m.
+    A distância ao rio é a da v1 (1 ponto por rio, coluna
+    distancia_rio_v1_m, preservada pelo item 4); se ela não existir (tabela
+    anterior ao item 4), usa distancia_rio_m."""
+    tmp = df[["altitude_m", "declividade_pct", "solo_unidade"]].copy()
+    tmp["distancia_rio_m"] = distancia_rio_v1(df).values
     return pd.get_dummies(
-        df[["altitude_m", "declividade_pct", "distancia_rio_m", "solo_unidade"]],
+        tmp[["altitude_m", "declividade_pct", "distancia_rio_m", "solo_unidade"]],
         columns=["solo_unidade"], dtype=float)
 
 

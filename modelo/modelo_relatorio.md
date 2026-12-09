@@ -1,86 +1,59 @@
-# Modelo de previsão de suscetibilidade a inundação — Americana-SP (v1)
+# Modelo de previsão de suscetibilidade a inundação — Americana-SP (v2)
 
-**Modelo:** Random Forest (scikit-learn), 300 árvores, `class_weight='balanced_subsample'`, `min_samples_leaf=2`, `random_state=42`.
-**Data do treino:** 08/12/2026. **Base:** grade fina de 1.200 pontos (tabela_modelagem.csv).
+**Modelo final:** random forest (Pipeline sklearn + calibração sigmoid).
+**Data do treino v2:** 09/12/2026. **Base:** grade fina de 1200 pontos (tabela_modelagem.csv).
+**Relatório gerado a partir de `resultados_v2.json` e `tabela_modelagem.csv`** — sem números
+fixos no texto (`modelo/gerar_relatorio.py`). A referência v1 abaixo é o registro histórico
+publicado em 08/12/2026.
 
-## Regra de rótulo (v1) — leia antes de interpretar as métricas
+## Regra de rótulo (v2) — leia antes de interpretar as métricas
 
-`alagou = 1` se o ponto está a até **800 m** de um dos 14 locais de alagamento conhecidos
-(ruas/bairros citados nos 10 eventos verificados, geocodificados via Nominatim) **ou** a até
-**500 m** do ponto de referência do Ribeirão Quilombo. Caso contrário, `alagou = 0`.
+`alagou_v2 = 1` se o ponto está a até **250 m da linha** de uma rua citada
+nos eventos de alagamento (traçado OSM) ou de uma âncora-ponto, **ou** a até
+**250 m do traçado do Ribeirão Quilombo**. Caso contrário, `alagou_v2 = 0`.
 
-- Positivos: **61 de 1.200 pontos (5.1%)**.
-- O rótulo é uma **aproximação por proximidade**, não uma observação de campo ponto a ponto.
-  As ruas são linhas e as âncoras são pontos únicos sobre elas.
+- Positivos v2: **36 de 1200 pontos (3.0%)** (v1: 61).
+- O rótulo continua sendo uma **aproximação por proximidade** (agora por geometria,
+  não por ponto único), não uma observação de campo ponto a ponto.
 - Consequência: as métricas abaixo medem **o quanto o modelo reproduz esta regra de
   proximidade**, e NÃO uma validação contra inundações observadas independentemente.
   O modelo não foi validado com dados de campo nem com eventos fora da amostra.
 
-## Variáveis usadas no treino
+## Variáveis usadas no treino (v2)
 
-- `altitude_m`, `declividade_pct`, `distancia_rio_m`, `solo_unidade` (one-hot).
+- `altitude_m`, `declividade_pct`, `distancia_rio_m` (traçado real, item 3),
+  `hand_m`, `twi`, `acum_fluxo_log_km2`, `curvatura_1m`, `solo_confianca`,
+  `solo_unidade` (one-hot via Pipeline).
 - **Fora do treino, de propósito:**
-  - `distancia_ancora_m` — circular: o rótulo foi definido a partir dela; incluí-la faria o
-    modelo "decorar" a regra em vez de aprender com o terreno.
+  - `distancia_ancora_m` — circular: o rótulo v1 foi definido a partir dela; o rótulo
+    v2 usa as ruas, e a distância à âncora continuaria vazando a regra.
   - Métricas de chuva do CHIRPS (máx. diária 103.33 mm; média anual
     1150.4 mm; 2 dias > 50 mm;
-    máx. 48h 129.16 mm; máx. 72h 141.55 mm) — são **constantes
-    para todos os pontos** (série única municipal), variância zero, sem poder de separação
-    espacial. A estação INMET A726 não foi usada: fica a 30,2 km, tem 560 dias sem leitura
-    e marcou 0,0 mm em 26/10/2026, quando Americana teve >100 mm e alagamentos.
+    máx. 48h 129.16 mm; máx. 72h 141.55 mm) — são
+    **constantes para todos os pontos** (série única municipal), variância zero, sem poder
+    de separação espacial. A estação INMET A726 não foi usada: fica a 30,2 km, tem 560 dias
+    sem leitura e marcou 0,0 mm em 26/10/2026, quando Americana teve >100 mm e alagamentos.
 
-## Métricas (teste estratificado, 25% = 300 pontos, 15 positivos)
+## Métricas v2 (validação espacial, probabilidades out-of-fold calibradas, rótulo v2)
 
-| Métrica | Valor |
-|---|---|
-| Acurácia | 0.950 |
-| Precisão | 0.500 |
-| Recall | 0.733 |
-| F1 | 0.595 |
-| ROC-AUC | 0.975 |
-| F1 validação cruzada (5-fold) | 0.521 ± 0.077 |
-| ROC-AUC validação cruzada (5-fold) | 0.964 ± 0.010 |
+| Métrica | Random Forest (final) | Regressão logística |
+|---|---|---|
+| PR-AUC | 0.434 (IC 95% 0.298–0.624) | 0.416 (IC 95% 0.283–0.593) |
+| ROC-AUC | 0.935 | 0.957 |
+| Precisão (limiar 0,5) | 0.562 | 0.000 |
+| Recall (limiar 0,5) | 0.250 | 0.000 |
+| F1 (limiar 0,5) | 0.346 | 0.000 |
 
-Matriz de confusão no teste [[VN, FP], [FN, VP]]: `[[274, 11], [4, 11]]`
+Cortes de risco (curva precisão-recall do OOF): alto ≥ 0.178,
+médio ≥ 0.047.
 
-## Importância das variáveis
+## Distribuição do risco previsto v2 (1200 pontos, probabilidades out-of-fold)
 
-- distancia_rio_m: 0.540
-- solo_unidade_Area_Urbana: 0.232
-- altitude_m: 0.067
-- declividade_pct: 0.048
-- solo_unidade_LVd6: 0.042
-- solo_unidade_PVAd20: 0.034
-- solo_unidade_LVwf1: 0.033
-- solo_unidade_Corpo_dagua: 0.005
-- solo_unidade_PVAd9: 0.000
-- solo_unidade_PVAd5: 0.000
-
-## Distribuição do risco previsto (1.200 pontos)
-
-- Alto (prob. ≥ 0,66): **60 pontos**
-- Médio (0,33–0,66): **53 pontos**
-- Baixo (< 0,33): **1087 pontos**
+- Alto: **45 pontos**
+- Médio: **42 pontos**
+- Baixo: **1113 pontos**
 
 Ver `mapa_risco.png`.
-
-## Limitações mais importantes
-
-1. **Rótulos aproximados:** só 10 eventos de alagamento verificados e rótulo por proximidade
-   (800 m / 500 m). O modelo aprende "perto de onde já alagou", não a física da inundação.
-2. **Poucos positivos:** 60 de 1.200 pontos (5%). O teste tem só 15 positivos — as métricas
-   são instáveis e podem mudar muito com poucos eventos a mais.
-3. **Distância ao rio é aproximação:** cada rio é um único ponto de referência, não o traçado
-   completo; a distância real até o leito é menor.
-4. **Solos em 2/3 dos pontos são do vizinho amostrado mais próximo** (só 400 de 1.200 pontos
-   foram amostrados no BDIA 1:250.000). Pontos de área urbana e corpo d'água (com `unidade`
-   vazia no BDIA) foram mapeados para as classes `Area_Urbana` e `Corpo_dagua` a partir da
-   legenda, para não perder o sinal de impermeabilização.
-5. **Sem chuva espacial:** não há dado de chuva por ponto — o modelo não distingue um dia de
-   chuva fraca de um de chuva extrema; ele estima suscetibilidade do terreno, não risco em
-   tempo real.
-6. **Sem validação externa:** nenhum evento fora da amostra e nenhuma checagem de campo.
-   **Não usar este mapa para decisões de moradia, obras ou evacuação.**
 
 <!-- V2-ITEM1-START -->
 
@@ -226,8 +199,8 @@ Sem traçado no OSM: Córrego da Fazenda Santo Ângelo, Rio Piracicaba, Ribeirã
 
 **Distância ao rio (nova, traçado real):** mediana
 4106 m (v1, a 1 ponto por rio: mediana
-4436 m); 49
-pontos a menos de 500 m de um rio (v1: 17).
+4106 m); 49
+pontos a menos de 500 m de um rio (v1: 49).
 Como esperado, a distância real é menor — a v1 superestimava a distância ao leito.
 
 **Rótulos reais da Defesa Civil:** o código está pronto para ler
@@ -337,7 +310,7 @@ precisão 0.467, recall 0.583,
 F1 0.519); médio ≥ **0.047** (maior limiar com
 recall ≥ 0,80 — a faixa de atenção captura pelo menos 80% dos positivos).
 Distribuição (probabilidades out-of-fold): alto **45**, médio
-**41**, baixo **1114** pontos. Os cortes são
+**42**, baixo **1113** pontos. Os cortes são
 baixos em valor absoluto (0,178 e 0,047) porque as probabilidades calibradas
 são comprimidas pela prevalência de 3% — o que importa é a ordem, não o
 número: "alto" são os 45 pontos com maior probabilidade calibrada.
@@ -349,22 +322,115 @@ não vai para o GitHub; o mapa (`mapa_risco.png`) também não.
 
 <!-- V2-ITEM5-END -->
 
+## Referência v1 (08/12/2026 — registro histórico, teste aleatório)
+
+**Modelo:** Random Forest, 300 árvores, class_weight='balanced_subsample', min_samples_leaf=2, random_state=42. Rótulo v1: até 800 m de uma âncora ou 500 m do ponto do
+Quilombo; positivos: 61 de 1200.
+
+| Métrica | Valor (teste, 300 pontos, 15 positivos) |
+|---|---|
+| Acurácia | 0.950 |
+| Precisão | 0.500 |
+| Recall | 0.733 |
+| F1 | 0.595 |
+| ROC-AUC | 0.975 |
+| F1 validação cruzada (5-fold) | 0.521 ± 0.077 |
+| ROC-AUC validação cruzada (5-fold) | 0.964 ± 0.010 |
+
+Matriz de confusão no teste [[VN, FP], [FN, VP]]: `[[274, 11], [4, 11]]`
+
+### Importância das variáveis (v1, por impureza — viesada, ver item 2)
+
+- distancia_rio_m: 0.540
+- solo_unidade_Area_Urbana: 0.232
+- altitude_m: 0.067
+- declividade_pct: 0.048
+- solo_unidade_LVd6: 0.042
+- solo_unidade_PVAd20: 0.034
+- solo_unidade_LVwf1: 0.033
+- solo_unidade_Corpo_dagua: 0.005
+- solo_unidade_PVAd9: 0.000
+- solo_unidade_PVAd5: 0.000
+
+### Distribuição do risco previsto v1 (1200 pontos)
+
+- Alto (prob. ≥ 0,66): **60 pontos**
+- Médio (0,33–0,66): **53 pontos**
+- Baixo (< 0,33): **1087 pontos**
+
+## Limitações mais importantes
+
+1. **Rótulos aproximados:** só 10 eventos de alagamento verificados e rótulo por proximidade
+   (250 m de ruas/rio na v2). O modelo aprende "perto de onde já alagou", não a física da inundação.
+2. **Poucos positivos:** 36 de 1200 pontos (3.0%) no rótulo v2 — as métricas
+   são instáveis e podem mudar muito com poucos eventos a mais. Os intervalos de confiança
+   por bootstrap (item 1) mostram essa incerteza.
+3. **Distância ao rio ainda parcial:** os traçados de Córrego Pylles e Córrego do Parque vieram
+   como fragmentos curtos do OSM; o Rio Piracicaba não tem traçado (só uma rua com o mesmo
+   nome, descartada) e o Ribeirão Colombo continua sem traçado verificado.
+4. **Solos em 2/3 dos pontos são do vizinho amostrado mais próximo** (só 400 de 1200 pontos
+   foram amostrados no BDIA 1:250.000), agora com `solo_confianca` explícita. Pontos de área
+   urbana e corpo d'água (com `unidade` vazia no BDIA) foram mapeados para as classes
+   `Area_Urbana` e `Corpo_dagua` a partir da legenda, para não perder o sinal de
+   impermeabilização.
+5. **Sem chuva espacial:** não há dado de chuva por ponto — o modelo não distingue um dia de
+   chuva fraca de um de chuva extrema; ele estima suscetibilidade do terreno, não risco em
+   tempo real.
+6. **Drenagem D8 limitada:** o MDE SRTM de ~35 m não reproduz o Ribeirão Quilombo (item 4) —
+   HAND/TWI/fluxo carregam pouco sinal de drenagem real.
+7. **Sem validação externa:** nenhum evento fora da amostra e nenhuma checagem de campo.
+   **Não usar este mapa para decisões de moradia, obras ou evacuação.**
+
 ## O que melhoraria o modelo (por ordem de impacto)
 
 1. Mais rótulos reais: registros de ocorrência da Defesa Civil de Americana (pontos exatos
    por evento) e/ou levantamento de campo nos 10 eventos conhecidos.
-2. Traçado vetorial dos rios (OpenStreetMap/Overpass) para calcular a distância real até o
-   leito e a cota do terreno em relação ao rio.
+2. Traçado completo dos rios (o Piracicaba e o Colombo continuam sem traçado verificado).
 3. Chuva local: pluviômetro do CEMADEN em Americana (acesso manual em
    mapainterativo.cemaden.gov.br) para substituir a média de grade CHIRPS.
-4. MDE completo de 30 m (SRTM/TOPODATA) em vez da grade amostral de 1.200 pontos, com
-   acúmulo de fluxo e índice topográfico de umidade (TWI) como variáveis.
-5. Uso do solo por ponto (MapBiomas raster) como indicador de impermeabilização.
-6. Validar com um evento futuro ou com parte dos eventos separada no tempo.
+4. Uso do solo por ponto (raster MapBiomas — inacessível neste ambiente, item 4).
+5. Validar com um evento futuro ou com parte dos eventos separada no tempo.
+
+## O que mudou da v1 para a v2
+
+| | v1 (08/12/2026) | v2 (09/12/2026) |
+|---|---|---|
+| Validação | Split aleatório 25% + KFold com shuffle | Validação espacial por blocos (StratifiedGroupKFold, 4 folds) + leave-one-âncora-out + leave-one-event-out; PR-AUC é a métrica principal |
+| PR-AUC (OOF espacial) | não medida | RF 0.434 (IC 95% 0.298–0.624); LR 0.416 |
+| ROC-AUC | 0,975 (teste aleatório — inflado) | 0.935 (OOF espacial) |
+| Rótulo | 800 m de ponto-âncora / 500 m do Quilombo; 61 positivos | 250 m da linha da rua/rio (OSM); 36 positivos |
+| Distância ao rio | 1 ponto por rio | Traçado real (BallTree haversine, vértices a 25 m) |
+| Variáveis novas | — | HAND, TWI, acúmulo de fluxo, curvatura (MDE ~35 m, D8/pysheds); `solo_confianca` |
+| Uso do solo | Só na base, fora do treino | Tentativa de raster MapBiomas falhou (403); mantida `Area_Urbana` como indicador |
+| Pipeline | `pd.get_dummies` | Pipeline sklearn (ColumnTransformer + OneHotEncoder) — prevê pontos novos |
+| Probabilidades | Sem calibração; cortes fixos 0,33/0,66 | Calibração sigmoid; cortes pela curva PR (alto ≥ 0.178, médio ≥ 0.047); mapa com probabilidades out-of-fold |
+| Risco previsto | Alto 60, médio 53, baixo 1087 | Alto 45, médio 42, baixo 1113 |
+| Código | train_model.py (iterrows, tabela salva 2x) | config.py centralizado, requirements.txt, testes pytest (7 testes) |
+
+**Item a item:** (1) a validação espacial derrubou as métricas (PR-AUC 0.385
+contra o ROC-AUC 0,975 inflado da v1) — queda esperada e correta. (2) A regressão logística
+superou o RF no rótulo v1 (PR-AUC 0.567 vs
+0.385), mas no rótulo v2 calibrado o RF voltou a vencer
+(0.434 vs 0.416); a permutation importance confirmou a distância
+ao rio como variável dominante. (3) O rótulo por geometria reduziu os positivos de 61 para
+36 (34 pontos saíram, 9 entraram). (4) As variáveis físicas não
+melhoraram a PR-AUC no rótulo v2 (0.395
+com físicas vs 0.410 só com features
+v1) — o D8 não reproduz o Quilombo no SRTM; o solo ajuda um pouco
+(0.395 vs
+0.375 sem solo). (5) Pipeline +
+calibração sigmoid + cortes pela curva PR + mapa out-of-fold. (6) Código: parâmetros em
+config.py, requirements.txt, 7 testes pytest, relatório gerado a partir de resultados_v2.json.
 
 ## Arquivos
 
-- `train_model.py` — script reutilizável (este modelo).
-- `tabela_modelagem.csv` — 1.200 pontos com features, rótulo, probabilidade e classe de risco.
-- `modelo_random_forest.joblib` — modelo treinado (scikit-learn 1.9.1).
-- `mapa_risco.png` — mapa de suscetibilidade (alto/médio/baixo).
+- `train_model_v2.py` — script do modelo v2 (treino + validação + tabela + mapa).
+- `train_model.py` — script da v1, mantido como registro histórico (não é mais o treinador).
+- `validacao_espacial.py`, `baselines.py`, `rotulo_v2.py`, `geometrias_osm.py`,
+  `variaveis_fisicas.py`, `gerar_relatorio.py` — scripts dos itens 1–6.
+- `config.py` — parâmetros centralizados. `requirements.txt` — dependências com versões fixas.
+- `tests/` — testes pytest.
+- `tabela_modelagem.csv` — 1200 pontos com features, rótulos v1/v2, probabilidade OOF e classe de risco.
+- `modelo_random_forest.joblib` — modelo final calibrado (binário; fora do GitHub).
+- `mapa_risco.png` — mapa de suscetibilidade (alto/médio/baixo, prob. OOF).
+- `resultados_v2.json` — todas as métricas calculadas, por item.
