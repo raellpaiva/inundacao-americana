@@ -10,7 +10,9 @@
   var QUILOMBO = D.meta.quilombo;
   var CENTRO_CIVICO = D.meta.centroCivico; // Paço Municipal, Av. Brasil
   var RISK_NAME = ['baixo', 'médio', 'alto'];
-  var RISK_LABEL = ['Risco baixo', 'Risco médio', 'Risco alto'];
+  // "Baixa suscetibilidade" (nunca "seguro"): o modelo estima suscetibilidade,
+  // não garante segurança de nenhum local.
+  var RISK_LABEL = ['Baixa suscetibilidade', 'Risco médio', 'Risco alto'];
   var COLORS = { 0: '#2ca25f', 1: '#e6b800', 2: '#d73027' };
   var BOUNDS = { latMin: -22.81, latMax: -22.68, lonMin: -47.42, lonMax: -47.19 };
 
@@ -88,7 +90,7 @@
     d.innerHTML = '<b>Suscetibilidade</b><br>' +
       '<i style="background:#d73027"></i>Risco alto (60)<br>' +
       '<i style="background:#e6b800"></i>Risco médio (53)<br>' +
-      '<i style="background:#2ca25f"></i>Risco baixo (1.087)<br>' +
+      '<i style="background:#2ca25f"></i>Baixa suscetibilidade (1.087)<br>' +
       '✕ Local de alagamento conhecido<br>★ Ribeirão Quilombo';
     return d;
   };
@@ -125,6 +127,11 @@
     if (!insideAmericana(lat, lon)) {
       html += '<p class="aviso">Este local fica fora de Americana — o ponto mais próximo da grade pode não representar bem esse endereço.</p>';
     }
+    // Aviso de segurança DENTRO do cartão, em todo resultado (qualquer classe):
+    // o modelo estima suscetibilidade e não garante segurança de nenhum local.
+    html += '<p class="aviso-seguranca">Baseado em proximidade a alagamentos registrados e características do terreno. ' +
+      'Isso não garante segurança: em chuva forte, evite áreas alagadas e siga as orientações da Defesa Civil. ' +
+      'Emergência: <strong>199</strong> (Defesa Civil) · <strong>193</strong> (Bombeiros).</p>';
     el.className = cls;
     el.innerHTML = html;
     el.hidden = false;
