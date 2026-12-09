@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mapa de risco de inundação de Americana — SP</title>
+<meta name="description" content="Mapa de suscetibilidade a inundação de Americana-SP, com 1.200 pontos avaliados por um modelo de aprendizado de máquina e consulta por endereço ou CEP.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <p class="kicker">Projeto de dados abertos · Americana — SP</p>
+    <h1>Mapa de risco de inundação de Americana</h1>
+    <p class="lead">Em dezembro de 2026, a chuva alagou o Centro Cívico, a Avenida Bandeirantes e vários bairros da cidade. Eu montei este mapa para mostrar onde Americana tem mais risco de inundar, usando dados públicos e aprendizado de máquina — para que moradores, Defesa Civil e prefeitura possam se preparar melhor.</p>
+    <p class="byline">Projeto e análise de Antonio Rael de Paiva, professor de matemática e estudante de Inteligência Artificial (UNIVESP)</p>
+    <div class="stats">
+      <div class="stat"><span class="num">1.200</span><span class="lbl">pontos avaliados</span></div>
+      <div class="stat"><span class="num num-alto">60</span><span class="lbl">de risco alto</span></div>
+      <div class="stat"><span class="num num-medio">53</span><span class="lbl">de risco médio</span></div>
+      <div class="stat"><span class="num">10</span><span class="lbl">eventos verificados</span></div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="consulta" class="card">
+    <h2>Qual é o risco do meu endereço?</h2>
+    <p>Digite uma rua, um local ou um CEP de Americana e veja o risco do ponto avaliado mais próximo.</p>
+    <form id="form-consulta">
+      <input id="input-consulta" type="text" placeholder="Ex.: Centro Cívico, Avenida Bandeirantes, 13478-779" autocomplete="off" required>
+      <button type="submit">Consultar</button>
+    </form>
+    <p class="exemplos">Exemplos:
+      <button type="button" class="exemplo" data-q="Centro Cívico">Centro Cívico</button>
+      <button type="button" class="exemplo" data-q="Avenida Bandeirantes, Americana">Avenida Bandeirantes</button>
+      <button type="button" class="exemplo" data-q="Rua Carioba, Americana">Rua Carioba</button>
+    </p>
+    <div id="resultado" class="resultado" hidden></div>
+    <p class="nota">A consulta usa o ponto da grade mais próximo do endereço digitado. A grade tem pontos a cada ~430 m, então o resultado vale para a vizinhança do endereço, não para o número exato da casa.</p>
+  </section>
+
+  <section id="mapa" class="card">
+    <h2>O mapa</h2>
+    <p>Cada ponto é um local avaliado pelo modelo. Vermelho é risco alto, amarelo é médio e verde é baixo. O ✕ marca um local onde já houve alagamento registrado, e a ★ marca o Ribeirão Quilombo. Toque num ponto para ver os detalhes.</p>
+    <div class="filtros" id="filtros">
+      <label><input type="checkbox" data-layer="alto" checked> Risco alto (60)</label>
+      <label><input type="checkbox" data-layer="medio" checked> Risco médio (53)</label>
+      <label><input type="checkbox" data-layer="baixo" checked> Risco baixo (1.087)</label>
+      <label><input type="checkbox" data-layer="ancoras" checked> Locais de alagamento</label>
+    </div>
+    <div id="map"></div>
+    <p class="nota">Base cartográfica: OpenStreetMap. Se o mapa interativo não carregar, os pontos de risco alto e médio estão listados abaixo.</p>
+    <details id="lista-pontos">
+      <summary>Ver a lista dos 113 pontos de risco alto e médio</summary>
+      <div id="lista-pontos-conteudo" class="lista-pontos"></div>
+    </details>
+  </section>
+
+  <section id="modelo" class="card">
+    <h2>Como o modelo funciona</h2>
+    <p>Usei um modelo de <strong>Random Forest</strong> (300 árvores) treinado com 1.200 pontos espalhados por Americana. Cada ponto recebeu informações de relevo (altitude e declividade, do SRTM), distância até o rio mais próximo, tipo de solo (IBGE) e uso do solo. O modelo aprende quais combinações aparecem perto dos locais que já alagaram.</p>
+    <h3>Leia antes de usar estes números</h3>
+    <p>O modelo foi treinado com uma regra de proximidade: um ponto foi marcado como "alagou" se fica a até <strong>800 m de um local de alagamento conhecido</strong> ou a até <strong>500 m do Ribeirão Quilombo</strong>. Isso é uma aproximação — as ruas são linhas e as referências são pontos únicos. As métricas abaixo medem o quanto o modelo reproduz essa regra, e <strong>não</strong> uma validação contra inundações observadas ponto a ponto. O modelo não foi validado com dados de campo nem com eventos fora da amostra.</p>
+    <table class="metricas">
+      <caption>Métricas no teste (300 pontos, 15 positivos)</caption>
+      <tr><th>Acurácia</th><td>0,950</td></tr>
+      <tr><th>Precisão</th><td>0,500</td></tr>
+      <tr><th>Recall</th><td>0,733</td></tr>
+      <tr><th>F1</th><td>0,595</td></tr>
+      <tr><th>ROC-AUC</th><td>0,975</td></tr>
+      <tr><th>F1 validação cruzada (5-fold)</th><td>0,521 ± 0,077</td></tr>
+      <tr><th>ROC-AUC validação cruzada (5-fold)</th><td>0,964 ± 0,010</td></tr>
+    </table>
+    <h3>O que mais pesa na decisão do modelo</h3>
+    <ul>
+      <li>Distância até o rio: 0,540</li>
+      <li>Área urbana (solo impermeabilizado): 0,232</li>
+      <li>Altitude: 0,067</li>
+      <li>Declividade: 0,048</li>
+    </ul>
+    <h3>Limitações que eu conheço</h3>
+    <ul>
+      <li>Só 10 eventos verificados e rótulo por proximidade — o modelo aprende "perto de onde já alagou", não a física da inundação.</li>
+      <li>Poucos positivos: 61 de 1.200 pontos. O teste tem só 15 positivos, então as métricas são instáveis.</li>
+      <li>A distância ao rio é aproximada: cada rio é um único ponto de referência, não o traçado completo.</li>
+      <li>Não há dado de chuva por ponto — o mapa estima suscetibilidade do terreno, não risco em tempo real.</li>
+    </ul>
+    <p class="alerta"><strong>Não use este mapa para decidir onde morar, construir ou evacuar.</strong> Ele mostra suscetibilidade, não uma previsão em tempo real. Em emergência, ligue <strong>199</strong> (Defesa Civil) ou <strong>193</strong> (Corpo de Bombeiros).</p>
+  </section>
+
+  <section id="eventos" class="card">
+    <h2>Os 10 alagamentos que sustentam o mapa</h2>
+    <p>Todos os eventos foram verificados em fontes públicas, com data e link. São eles que definem os 14 locais de referência do modelo.</p>
+    <div id="lista-eventos"></div>
+  </section>
+
+  <section id="fontes" class="card">
+    <h2>Dados e fontes</h2>
+    <p>Todos os dados são públicos e verificáveis. A base completa, em CSV, está no <a href="https://github.com/raellpaiva/inundacao-americana">repositório do projeto no GitHub</a>.</p>
+    <ul class="fontes">
+      <li><strong>Chuva:</strong> CHIRPS (satélite), série diária 01/01/2021–30/09/2026 — <a href="https://climateserv.servirglobal.net/api/">climateserv.servirglobal.net</a></li>
+      <li><strong>Relevo:</strong> SRTM via AWS Terrain Tiles (Terrarium) — <a href="https://github.com/tilezen/joerd">github.com/tilezen/joerd</a></li>
+      <li><strong>Rios e locais:</strong> OpenStreetMap / Nominatim — <a href="https://nominatim.openstreetmap.org/search">nominatim.openstreetmap.org</a></li>
+      <li><strong>Solos:</strong> IBGE BDIA (1:250.000) — <a href="https://geoservicos.ibge.gov.br/geoserver/BDIA/wms">geoservicos.ibge.gov.br</a></li>
+      <li><strong>Uso do solo:</strong> MapBiomas Coleção 11 (2025) — <a href="https://mapbiomas.org">mapbiomas.org</a></li>
+      <li><strong>Chuva local:</strong> INMET, estação A726 Piracicaba (30,2 km de Americana) — <a href="https://portal.inmet.gov.br/">portal.inmet.gov.br</a></li>
+      <li><strong>Eventos:</strong> Prefeitura de Americana, Câmara Municipal de Americana e imprensa local — links em cada evento acima.</li>
+    </ul>
+    <p class="nota">Acesso às fontes: 08/12/2026. A estação do INMET mais próxima fica a 30,2 km e não foi usada no modelo: tem 560 dias sem leitura e marcou 0,0 mm em 26/10/2026, quando Americana teve mais de 100 mm.</p>
+  </section>
+
+  <section id="futuro" class="card">
+    <h2>Próximos passos</h2>
+    <ul>
+      <li>Buscar os pontos exatos de cada alagamento com a Defesa Civil de Americana, para trocar o rótulo por proximidade por rótulos reais.</li>
+      <li>Usar o traçado real dos rios (não só um ponto por rio) e um pluviômetro do CEMADEN em Americana.</li>
+      <li>Juntar a previsão de chuva ao mapa, para avisar com antecedência quais ruas entram em risco.</li>
+      <li>Deixar moradores reportarem alagamentos com foto e local, para o modelo continuar aprendendo.</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Projeto de Antonio Rael de Paiva — Americana-SP</p>
+    <p>Mapa de suscetibilidade v1 (Random Forest). Em emergência: <strong>199</strong> (Defesa Civil) · <strong>193</strong> (Bombeiros). Código e dados: <a href="https://github.com/raellpaiva/inundacao-americana">github.com/raellpaiva/inundacao-americana</a></p>
+  </div>
+</footer>
+
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
