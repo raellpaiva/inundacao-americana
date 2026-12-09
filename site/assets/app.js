@@ -101,8 +101,15 @@
       nota.textContent = 'O mapa tem ' + fmt(meta.points) +
         ' pontos avaliados em Americana. Toque num ponto para ver os detalhes.';
     }
+    var desc = document.getElementById('mapa-descricao');
+    if (desc) {
+      desc.textContent = 'O mapa mostra ' + fmt(meta.points) + ' pontos avaliados em Americana: ' +
+        fmt(meta.alto) + ' de alta suscetibilidade, ' + fmt(meta.medio) + ' de média suscetibilidade e ' +
+        fmt(meta.baixo) + ' de baixa suscetibilidade, além de ' + fmt(D.anchors.length) +
+        ' locais onde já houve alagamento registrado e o ponto de referência do Ribeirão Quilombo.';
+    }
   })();
-  var map = L.map('map').setView([-22.745, -47.33], 13);
+  var map = L.map('map', { preferCanvas: true }).setView([-22.745, -47.33], 13);
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
     maxZoom: 18,
     attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
@@ -194,6 +201,7 @@
     el.className = 'resultado risco-' + RISK_NAME[cls];
     el.innerHTML = html;
     el.hidden = false;
+    el.focus();
 
     if (searchMarker) { map.removeLayer(searchMarker); }
     searchMarker = L.marker([lat, lon], {
@@ -208,6 +216,7 @@
     el.className = 'resultado';
     el.innerHTML = '<p class="erro">' + esc(msg) + '</p>';
     el.hidden = false;
+    el.focus();
   }
 
   /* ---------- Cache de geocodificação (localStorage, 7 dias) ---------- */

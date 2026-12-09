@@ -9,7 +9,7 @@
    conteúdo do app shell) — rode o script antes de cada deploy. */
 'use strict';
 
-var VERSION = 'inundacao-americana-c4a495bab5c8';
+var VERSION = 'inundacao-americana-ce70d14a8864';
 var TILE_CACHE = 'inundacao-americana-tiles-v1';
 var MAX_TILES = 120;
 
@@ -23,6 +23,7 @@ var APP_SHELL = [
   '/assets/logo-prefeitura.png',
   '/assets/icons/icon-192.png',
   '/assets/icons/icon-512.png',
+  '/assets/icons/icon-512-maskable.png',
   '/assets/vendor/leaflet.js',
   '/assets/vendor/leaflet.css',
   '/assets/fonts/ibm-plex-sans-400.woff2',

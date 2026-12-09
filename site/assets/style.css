@@ -176,7 +176,10 @@ main { padding: 20px 0 8px; }
 }
 .badge.alto { background: var(--alto); }
 .badge.medio { background: #a16207; }
-.badge.baixo { background: var(--baixo); }
+/* Verde escuro no selo "baixo": o verde claro (#2ca25f) com texto branco
+   tinha contraste 3,26:1, abaixo dos 4,5:1 da WCAG AA; #166534 tem 7,13:1. */
+.badge.baixo { background: #166534; }
+.resultado:focus { outline: 3px solid #86efac; outline-offset: 2px; }
 .resultado dl { display: grid; grid-template-columns: auto 1fr; gap: 6px 14px; margin: 14px 0 0; font-size: 1.05rem; }
 .resultado dt { color: var(--cinza); }
 .resultado dd { margin: 0; font-weight: 500; }

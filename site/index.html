@@ -42,7 +42,7 @@
       <button type="button" class="exemplo" data-q="Avenida Bandeirantes, Americana">Avenida Bandeirantes</button>
       <button type="button" class="exemplo" data-q="Rua Carioba, Americana">Rua Carioba</button>
     </p>
-    <div id="resultado" class="resultado" hidden></div>
+    <div id="resultado" class="resultado" tabindex="-1" aria-live="polite" hidden></div>
     <p class="nota">O resultado vale para a vizinhança, não para o número exato da casa.</p>
   </section>
 
@@ -54,7 +54,8 @@
       <label><input type="checkbox" data-layer="baixo" checked> Baixa suscetibilidade (<span data-count="baixo">…</span>)</label>
       <label><input type="checkbox" data-layer="ancoras" checked> Locais de alagamento (<span data-count="ancoras">…</span>)</label>
     </div>
-    <div id="map"></div>
+    <div id="map" role="img" aria-label="Mapa de Americana-SP com os pontos avaliados" aria-describedby="mapa-descricao"></div>
+    <p class="nota" id="mapa-descricao">O mapa mostra os pontos avaliados em Americana, coloridos por suscetibilidade a inundação, e os locais onde já houve alagamento.</p>
     <p class="nota" id="nota-pontos">O mapa tem pontos avaliados em Americana. Toque num ponto para ver os detalhes.</p>
   </section>
 </main>
