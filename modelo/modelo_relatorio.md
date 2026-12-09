@@ -88,17 +88,19 @@ Ver `mapa_risco.png`.
 
 **O que mudou:** o split aleatório (25%) e o KFold com shuffle da v1 foram
 substituídos por validação espacial. A grade foi dividida em **20 blocos**
-(4 faixas de latitude × 5 de longitude, ~60 pontos cada) e o GroupKFold (5 folds)
-mantém blocos inteiros no treino ou no teste — pontos vizinhos nunca ficam dos dois
-lados do corte. A métrica principal passa a ser a **PR-AUC**, porque só
+(4 faixas de latitude × 5 de longitude, ~60 pontos cada) e o StratifiedGroupKFold
+(4 folds) mantém blocos inteiros no treino ou no teste — pontos vizinhos nunca ficam
+dos dois lados do corte — e distribui os positivos entre os folds (o GroupKFold
+puro deixava 3 dos 5 folds sem nenhum positivo no teste, porque os alagamentos se
+concentram no centro da cidade). A métrica principal passa a ser a **PR-AUC**, porque só
 5.1% dos pontos são positivos e a ROC-AUC é otimista nesse caso.
 Intervalos de confiança por bootstrap (2.000 reamostragens das previsões
 out-of-fold). Rótulo e features ainda são os da v1; o limiar de referência é 0,5.
 
-**GroupKFold espacial (OOF, 1200 pontos, 61 positivos):**
-PR-AUC 0.407 (IC 95% 0.306–0.547); ROC-AUC
-0.908 (IC 95% 0.863–0.947); precisão 0.438;
-recall 0.574; F1 0.496.
+**GroupKFold espacial estratificado, 4 folds (OOF, 1200 pontos, 61 positivos):**
+PR-AUC 0.385 (IC 95% 0.307–0.500); ROC-AUC
+0.943 (IC 95% 0.911–0.966); precisão 0.444;
+recall 0.590; F1 0.507.
 Na v1, o teste aleatório dava ROC-AUC 0,975 e F1 0,595 — esses números estavam
 inflados pelo vazamento espacial (vizinhos no treino e no teste) e **não** são
 comparáveis com o OOF espacial. A queda é esperada e correta: o modelo
@@ -124,6 +126,67 @@ Eventos sem âncora mapeada (sem local detalhado nas fontes) e fora da avaliaç�
 ALG-2022-12-23, ALG-2012-01-09.
 
 <!-- V2-ITEM1-END -->
+
+<!-- V2-ITEM2-START -->
+
+## Baselines e importância das variáveis (v2 — item 2)
+
+**O que mudou:** o Random Forest foi comparado com baselines sob a **mesma**
+validação espacial do item 1 (GroupKFold por blocos, previsões out-of-fold).
+A importância por impureza da v1 foi substituída por **permutation importance**
+calculada na validação espacial (média dos 4 folds, scoring = PR-AUC).
+
+| Modelo / regra | PR-AUC (IC 95%) | ROC-AUC | Precisão | Recall | F1 |
+|---|---|---|---|---|---|
+| Random Forest | 0.385 (0.301–0.506) | 0.943 | 0.444 | 0.590 | 0.507 |
+| Regressão logística | 0.567 (0.448–0.697) | 0.969 | 0.386 | 0.967 | 0.551 |
+| Regra "perto do rio" | 0.387 | 0.940 | 0.397 | 0.377 | 0.387 |
+| Regra "altitude baixa" | 0.042 | 0.440 | 0.026 | 0.131 | 0.044 |
+| Regra "rio OU altitude" | — (só ponto de operação) | — | 0.075 | 0.426 | 0.128 |
+
+Pontos de operação das regras (fixos, não otimizados no teste): rio ≤ 1.000 m
+(58 pontos previstos positivos);
+altitude ≤ 551.0 m, o percentil 25 da grade
+(306 pontos). A PR-AUC das regras
+usa o score contínuo (-distância / -altitude), não o ponto de operação.
+
+**Leitura:** a regressão logística **supera o Random Forest em PR-AUC**
+(0.567 vs 0.385) e em ROC-AUC, com
+recall bem maior (0,934 vs 0,574) ao custo de precisão menor — com só 61
+positivos, o RF sobreajusta os blocos de treino e generaliza pior para
+regiões novas; o modelo linear, mais simples, extrapola melhor. Os
+intervalos de confiança se sobrepõem, então a diferença não é conclusiva,
+mas o RF **não** é o melhor modelo aqui — o item 5 vai testar os dois no
+pipeline final com calibração. A regra "perto do rio" sozinha já captura
+quase todo o sinal do RF (PR-AUC 0.387 vs
+0.385), o que é esperado: o rótulo v1 foi definido em parte
+pela proximidade do Quilombo, então a distância ao rio está parcialmente
+"vazando" a regra de rótulo. Já a altitude sozinha é inútil (PR-AUC
+0.042, abaixo da prevalência de 0,051): áreas baixas
+longe dos rios não alagam. O terreno (altitude, declividade, solo) adiciona
+pouco sobre a distância ao rio **neste rótulo** — a conclusão pode mudar com
+o rótulo v2 por geometria (item 3) e com as variáveis físicas (item 4).
+
+**Permutation importance (validação espacial, queda média na PR-AUC ao permutar):**
+
+- distancia_rio_m: 0.3601 ± 0.1548
+- solo_unidade_Area_Urbana: 0.1173 ± 0.0700
+- solo_unidade_PVAd20: 0.0077 ± 0.0115
+- declividade_pct: 0.0044 ± 0.0475
+- solo_unidade_LVwf1: 0.0030 ± 0.0145
+- solo_unidade_PVAd5: 0.0000 ± 0.0000
+- solo_unidade_PVAd9: 0.0000 ± 0.0000
+- solo_unidade_Corpo_dagua: -0.0001 ± 0.0016
+- solo_unidade_LVd6: -0.0034 ± 0.0094
+- altitude_m: -0.0247 ± 0.0394
+
+A importância por impureza da v1 dizia `distancia_rio_m: 0,540` e
+`solo_unidade_Area_Urbana: 0,232` — a permutação confirma a distância ao rio
+como a variável dominante, mas reduz o peso aparente do solo urbano: parte
+daquele 0,232 era viés da impureza (variáveis categóricas com muitos pontos
+ganham importância espúria).
+
+<!-- V2-ITEM2-END -->
 
 ## O que melhoraria o modelo (por ordem de impacto)
 

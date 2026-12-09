@@ -2,9 +2,10 @@
 
 Substitui o split aleatório e o KFold com shuffle da v1 por:
 
-1. GroupKFold espacial: a grade é dividida em 20 blocos (4 faixas de
-   latitude x 5 de longitude, ~60 pontos cada) e os folds mantêm blocos
-   inteiros no treino ou no teste. Pontos vizinhos nunca ficam dos dois
+1. GroupKFold espacial (StratifiedGroupKFold): a grade é dividida em 20
+   blocos (4 faixas de latitude x 5 de longitude, ~60 pontos cada) e os
+   folds mantêm blocos inteiros no treino ou no teste, distribuindo os
+   positivos entre os folds. Pontos vizinhos nunca ficam dos dois
    lados do corte — a v1, com split aleatório, media em grande parte a
    capacidade de interpolar vizinhos próximos, não de generalizar para
    uma região nova da cidade.
@@ -36,7 +37,7 @@ import pandas as pd
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.metrics import (average_precision_score, f1_score,
                              precision_score, recall_score, roc_auc_score)
-from sklearn.model_selection import GroupKFold
+from sklearn.model_selection import StratifiedGroupKFold
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from config import (LIMIAR_OPERACIONAL, N_BOOTSTRAP, N_SPLITS_ESPACIAL,
@@ -104,7 +105,12 @@ def oof_groupkfold(X, y, groups):
     """Probabilidades out-of-fold com GroupKFold espacial."""
     oof = np.full(len(y), np.nan)
     por_fold = []
-    gkf = GroupKFold(n_splits=N_SPLITS_ESPACIAL)
+    # StratifiedGroupKFold: blocos inteiros nunca se dividem, E os positivos
+    # são distribuídos entre os folds. O GroupKFold puro deixava 3 dos 5
+    # folds sem nenhum positivo no teste (os alagamentos se concentram no
+    # centro da cidade), o que inviabilizava as métricas por fold.
+    gkf = StratifiedGroupKFold(n_splits=N_SPLITS_ESPACIAL, shuffle=True,
+                               random_state=42)
     for k, (tr, te) in enumerate(gkf.split(X, y, groups)):
         clf = RandomForestClassifier(**RF_PARAMS)
         clf.fit(X.iloc[tr], y[tr])
@@ -216,14 +222,16 @@ def main():
 
     corpo = f"""**O que mudou:** o split aleatório (25%) e o KFold com shuffle da v1 foram
 substituídos por validação espacial. A grade foi dividida em **{m_esp['n_blocos']} blocos**
-(4 faixas de latitude × 5 de longitude, ~60 pontos cada) e o GroupKFold (5 folds)
-mantém blocos inteiros no treino ou no teste — pontos vizinhos nunca ficam dos dois
-lados do corte. A métrica principal passa a ser a **PR-AUC**, porque só
+(4 faixas de latitude × 5 de longitude, ~60 pontos cada) e o StratifiedGroupKFold
+(4 folds) mantém blocos inteiros no treino ou no teste — pontos vizinhos nunca ficam
+dos dois lados do corte — e distribui os positivos entre os folds (o GroupKFold
+puro deixava 3 dos 5 folds sem nenhum positivo no teste, porque os alagamentos se
+concentram no centro da cidade). A métrica principal passa a ser a **PR-AUC**, porque só
 {100*y.mean():.1f}% dos pontos são positivos e a ROC-AUC é otimista nesse caso.
 Intervalos de confiança por bootstrap (2.000 reamostragens das previsões
 out-of-fold). Rótulo e features ainda são os da v1; o limiar de referência é 0,5.
 
-**GroupKFold espacial (OOF, {m_esp['n']} pontos, {m_esp['n_positivos']} positivos):**
+**GroupKFold espacial estratificado, 4 folds (OOF, {m_esp['n']} pontos, {m_esp['n_positivos']} positivos):**
 PR-AUC {fmt_ic(m_esp['pr_auc'], m_esp['pr_auc_ic95'])}; ROC-AUC
 {fmt_ic(m_esp['roc_auc'], m_esp['roc_auc_ic95'])}; precisão {fmt(m_esp['precisao'])};
 recall {fmt(m_esp['recall'])}; F1 {fmt(m_esp['f1'])}.

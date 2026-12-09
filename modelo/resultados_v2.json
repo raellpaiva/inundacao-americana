@@ -6,71 +6,61 @@
       "groupkfold_espacial": {
         "n": 1200,
         "n_positivos": 61,
-        "roc_auc": 0.9078354610745694,
-        "pr_auc": 0.40710066729286953,
-        "precisao": 0.4375,
-        "recall": 0.5737704918032787,
-        "f1": 0.49645390070921985,
+        "roc_auc": 0.9432346464399314,
+        "pr_auc": 0.3850173226984322,
+        "precisao": 0.4444444444444444,
+        "recall": 0.5901639344262295,
+        "f1": 0.5070422535211268,
         "limiar": 0.5,
         "roc_auc_ic95": [
-          0.863,
-          0.947
+          0.911,
+          0.966
         ],
         "pr_auc_ic95": [
-          0.306,
-          0.547
+          0.307,
+          0.5
         ],
         "n_boot_efetivo": 2000,
         "por_fold": [
           {
             "fold": 0,
-            "n_teste": 240,
-            "n_positivos_teste": 0,
-            "roc_auc": null,
-            "pr_auc": null,
-            "precisao": 0.0,
-            "recall": 0.0,
-            "f1": 0.0
+            "n_teste": 304,
+            "n_positivos_teste": 20,
+            "roc_auc": 0.9704225352112676,
+            "pr_auc": 0.6558782431541156,
+            "precisao": 0.625,
+            "recall": 0.5,
+            "f1": 0.5555555555555556
           },
           {
             "fold": 1,
-            "n_teste": 240,
-            "n_positivos_teste": 0,
-            "roc_auc": null,
-            "pr_auc": null,
-            "precisao": 0.0,
-            "recall": 0.0,
-            "f1": 0.0
+            "n_teste": 304,
+            "n_positivos_teste": 22,
+            "roc_auc": 0.960186976144423,
+            "pr_auc": 0.5328315807994952,
+            "precisao": 0.5357142857142857,
+            "recall": 0.6818181818181818,
+            "f1": 0.6
           },
           {
             "fold": 2,
-            "n_teste": 240,
-            "n_positivos_teste": 24,
-            "roc_auc": 0.9160879629629628,
-            "pr_auc": 0.45305555391005514,
-            "precisao": 0.4,
-            "recall": 0.75,
-            "f1": 0.5217391304347826
+            "n_teste": 296,
+            "n_positivos_teste": 2,
+            "roc_auc": 0.9625850340136055,
+            "pr_auc": 0.11666666666666667,
+            "precisao": 0.09090909090909091,
+            "recall": 1.0,
+            "f1": 0.16666666666666666
           },
           {
             "fold": 3,
-            "n_teste": 240,
-            "n_positivos_teste": 37,
-            "roc_auc": 0.8879643189988018,
-            "pr_auc": 0.6221153896757428,
-            "precisao": 0.6296296296296297,
-            "recall": 0.4594594594594595,
-            "f1": 0.53125
-          },
-          {
-            "fold": 4,
-            "n_teste": 240,
-            "n_positivos_teste": 0,
-            "roc_auc": null,
-            "pr_auc": null,
-            "precisao": 0.0,
-            "recall": 0.0,
-            "f1": 0.0
+            "n_teste": 296,
+            "n_positivos_teste": 17,
+            "roc_auc": 0.9148218427155809,
+            "pr_auc": 0.5885938176719652,
+            "precisao": 0.6,
+            "recall": 0.5294117647058824,
+            "f1": 0.5625
           }
         ],
         "n_blocos": 20
@@ -373,6 +363,214 @@
         "roc_auc": 0.975,
         "nota": "valores da v1 (split aleatório 25%); não comparáveis diretamente com OOF espacial — o split aleatório infla as métricas porque pontos vizinhos ficam dos dois lados do corte"
       }
+    },
+    "2_baselines": {
+      "descricao": "Mesma validação espacial do item 1 (GroupKFold por blocos, OOF); PR-AUC é a métrica principal",
+      "random_forest": {
+        "modelo": "random_forest",
+        "n": 1200,
+        "n_positivos": 61,
+        "roc_auc": 0.9432346464399314,
+        "pr_auc": 0.3850173226984322,
+        "precisao": 0.4444444444444444,
+        "recall": 0.5901639344262295,
+        "f1": 0.5070422535211268,
+        "limiar": 0.5,
+        "roc_auc_ic95": [
+          0.909,
+          0.967
+        ],
+        "pr_auc_ic95": [
+          0.301,
+          0.506
+        ],
+        "n_boot_efetivo": 2000
+      },
+      "regressao_logistica": {
+        "modelo": "regressao_logistica",
+        "n": 1200,
+        "n_positivos": 61,
+        "roc_auc": 0.9689258624908246,
+        "pr_auc": 0.5669642989719843,
+        "precisao": 0.38562091503267976,
+        "recall": 0.9672131147540983,
+        "f1": 0.5514018691588785,
+        "limiar": 0.5,
+        "roc_auc_ic95": [
+          0.956,
+          0.979
+        ],
+        "pr_auc_ic95": [
+          0.448,
+          0.697
+        ],
+        "n_boot_efetivo": 2000
+      },
+      "regra_distancia_rio": {
+        "modelo": "regra_distancia_rio",
+        "n": 1200,
+        "n_positivos": 61,
+        "roc_auc": 0.9400610256336447,
+        "pr_auc": 0.3868961567659256,
+        "precisao": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "limiar": 0.5,
+        "roc_auc_ic95": [
+          0.922,
+          0.956
+        ],
+        "pr_auc_ic95": [
+          0.284,
+          0.514
+        ],
+        "n_boot_efetivo": 2000,
+        "ponto_operacao": {
+          "precisao": 0.39655172413793105,
+          "recall": 0.3770491803278688,
+          "f1": 0.3865546218487395,
+          "n_previstos_positivos": 58,
+          "regra": "distancia_rio_m <= 1000 m"
+        }
+      },
+      "regra_altitude_baixa": {
+        "modelo": "regra_altitude_baixa",
+        "n": 1200,
+        "n_positivos": 61,
+        "roc_auc": 0.440104204148016,
+        "pr_auc": 0.04228301651856757,
+        "precisao": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "limiar": 0.5,
+        "roc_auc_ic95": [
+          0.374,
+          0.508
+        ],
+        "pr_auc_ic95": [
+          0.032,
+          0.057
+        ],
+        "n_boot_efetivo": 2000,
+        "ponto_operacao": {
+          "precisao": 0.026143790849673203,
+          "recall": 0.13114754098360656,
+          "f1": 0.043596730245231606,
+          "n_previstos_positivos": 306,
+          "regra": "altitude_m <= 551.0 m (percentil 25)"
+        },
+        "limiar_altitude_m": 551.0
+      },
+      "regra_uniao": {
+        "modelo": "regra_uniao_rio_ou_altitude",
+        "roc_auc": null,
+        "pr_auc": null,
+        "precisao": null,
+        "recall": null,
+        "f1": null,
+        "nota": "sem score contínuo: avaliada só no ponto de operação",
+        "ponto_operacao": {
+          "regra": "rio <= 1000 m OU altitude <= p25",
+          "precisao": 0.07514450867052024,
+          "recall": 0.4262295081967213,
+          "f1": 0.12776412776412777,
+          "n_previstos_positivos": 346
+        }
+      },
+      "permutation_importance_espacial": [
+        {
+          "feature": "distancia_rio_m",
+          "importancia_media": 0.3601,
+          "importancia_std_folds": 0.1548
+        },
+        {
+          "feature": "solo_unidade_Area_Urbana",
+          "importancia_media": 0.1173,
+          "importancia_std_folds": 0.07
+        },
+        {
+          "feature": "solo_unidade_PVAd20",
+          "importancia_media": 0.0077,
+          "importancia_std_folds": 0.0115
+        },
+        {
+          "feature": "declividade_pct",
+          "importancia_media": 0.0044,
+          "importancia_std_folds": 0.0475
+        },
+        {
+          "feature": "solo_unidade_LVwf1",
+          "importancia_media": 0.003,
+          "importancia_std_folds": 0.0145
+        },
+        {
+          "feature": "solo_unidade_PVAd5",
+          "importancia_media": 0.0,
+          "importancia_std_folds": 0.0
+        },
+        {
+          "feature": "solo_unidade_PVAd9",
+          "importancia_media": 0.0,
+          "importancia_std_folds": 0.0
+        },
+        {
+          "feature": "solo_unidade_Corpo_dagua",
+          "importancia_media": -0.0001,
+          "importancia_std_folds": 0.0016
+        },
+        {
+          "feature": "solo_unidade_LVd6",
+          "importancia_media": -0.0034,
+          "importancia_std_folds": 0.0094
+        },
+        {
+          "feature": "altitude_m",
+          "importancia_media": -0.0247,
+          "importancia_std_folds": 0.0394
+        }
+      ],
+      "importancia_impureza_v1_referencia": [
+        {
+          "feature": "distancia_rio_m",
+          "importancia": 0.545
+        },
+        {
+          "feature": "solo_unidade_Area_Urbana",
+          "importancia": 0.235
+        },
+        {
+          "feature": "altitude_m",
+          "importancia": 0.064
+        },
+        {
+          "feature": "declividade_pct",
+          "importancia": 0.042
+        },
+        {
+          "feature": "solo_unidade_LVd6",
+          "importancia": 0.04
+        },
+        {
+          "feature": "solo_unidade_PVAd20",
+          "importancia": 0.035
+        },
+        {
+          "feature": "solo_unidade_LVwf1",
+          "importancia": 0.034
+        },
+        {
+          "feature": "solo_unidade_Corpo_dagua",
+          "importancia": 0.005
+        },
+        {
+          "feature": "solo_unidade_PVAd9",
+          "importancia": 0.0
+        },
+        {
+          "feature": "solo_unidade_PVAd5",
+          "importancia": 0.0
+        }
+      ]
     }
   }
 }

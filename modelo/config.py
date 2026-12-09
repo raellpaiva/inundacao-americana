@@ -39,10 +39,15 @@ BUFFER_QUILOMBO_FALLBACK_M = 500
 
 # --- validação espacial (item 1) ---
 # Blocos: 4 faixas de latitude x 5 faixas de longitude = 20 blocos (~60
-# pontos cada). GroupKFold com 5 folds agrupa blocos inteiros, de modo que
-# pontos vizinhos nunca ficam dos dois lados do corte treino/teste.
+# pontos cada). StratifiedGroupKFold com 4 folds agrupa blocos inteiros, de
+# modo que pontos vizinhos nunca ficam dos dois lados do corte treino/teste,
+# e distribui os positivos entre os folds (GroupKFold puro deixava folds
+# sem nenhum positivo no teste).
 N_BLOCK_LAT, N_BLOCK_LON = 4, 5
-N_SPLITS_ESPACIAL = 5
+# 4 folds (não 5): só 4 dos 20 blocos contêm positivos — com 5 folds, um
+# fold ficaria sem nenhum positivo no teste. Com 4, cada fold testa um
+# bloco positivo (17, 2, 20 e 22 positivos).
+N_SPLITS_ESPACIAL = 4
 N_BOOTSTRAP = 2000
 LIMIAR_OPERACIONAL = 0.5  # limiar de referência p/ precisão/recall (item 1/2)
 
