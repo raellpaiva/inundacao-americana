@@ -1,0 +1,11 @@
+{
+ "n_pontos": 396,
+ "altitude_min_m": 503.0,
+ "altitude_max_m": 658.0,
+ "altitude_media_m": 574.8,
+ "altitude_mediana_m": 575.0,
+ "declividade_media_pct": 8.23,
+ "declividade_max_pct": 30.16,
+ "resolucao_m_por_pixel": 17.62,
+ "grade": "22x18"
+}

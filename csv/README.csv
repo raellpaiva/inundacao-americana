@@ -1,0 +1,42 @@
+BASE DE DADOS — PREVISÃO DE INUNDAÇÕES EM AMERICANA-SP
+""
+Objetivo: base inicial para um modelo de Machine Learning que prevê áreas suscetíveis a inundação em Americana-SP. Gerada em 08/12/2026. Todas as abas trazem coluna de fonte (URL exata) e data de acesso.
+""
+ABA POR ABA
+"Chuva_mensal — totais mensais de chuva (mm) de 01/2021 a 09/2026, CHIRPS por satélite, média sobre polígono de 0,1°x0,1° centrado em Americana (-22,74; -47,33). Colunas: mês/ano, total mensal, dias com dados, dias com chuva (>0 mm), máxima diária. Out–dez/2026 estão marcados como 'não disponível' porque o CHIRPS final no ClimateSERV termina em 30/09/2026."
+"Relevo_pontos — grade amostral de 396 pontos (22x18) sobre o município, com altitude (m) e declividade (%), a partir de tiles Terrarium (base SRTM), zoom 13 (~17,6 m/px). Estatísticas da grade estão no fim da aba: altitude 503–658 m (média 574,8 m); declividade média 8,23%, máxima 30,16%."
+"Rios — Ribeirão do Quilombo, Rio Piracicaba e 5 córregos urbanos, com coordenadas de um ponto de referência cada (OpenStreetMap/Nominatim). ATENÇÃO: o ponto do Rio Piracicaba é o ponto de referência do OSM, distante de Americana; o traçado exato do rio junto ao limite norte de Americana não foi verificado."
+"Uso_do_solo — percentuais das classes de uso e cobertura do solo de Americana-SP, MapBiomas Coleção 11, ano de referência indicado na aba. Se a aba estiver marcada como NÃO OBTIDO, o download não foi concluído nesta sessão — ver 'O que ficou faltando' abaixo."
+"Alagamentos — 10 eventos verificados: 09/01/2012, 19/11/2013, 23/12/2022 (referência citada pela Defesa Civil estadual), 31/10/2023, 28/01/2026, 01/02/2026, 12/09/2026, 26/10/2026, 24–26/11/2026 e 06–07/12/2026 (chuvas mais recentes, incluindo a região do Centro Cívico). Cada evento traz data, locais (bairros/ruas), descrição, chuva acumulada quando informada e URL exata da fonte. Locais sem fonte confiável estão marcados como 'não confirmado'."
+"Fontes — URL exata e data de acesso de cada fonte usada, com o que cada uma forneceu."
+""
+COMO O DADO FOI OBTIDO
+"Chuva: API ClimateSERV (CHIRPS diário, datatype 0, operação 5 = média sobre polígono). 2.099 valores diários baixados e agregados por mês. Anuais: 2021: 918 mm; 2022: 1.120 mm; 2023: 1.452 mm; 2024: 1.151 mm; 2025: 1.111 mm; 2026 (jan–set): 1.011 mm. Média 2021–2025: 1.150 mm. Dezembro de 2022 foi o mês mais chuvoso (297,6 mm; máxima diária de 103,3 mm)."
+"Relevo: mosaico de tiles Terrarium (AWS, formato PNG com elevação codificada em RGB), amostrado em grade regular; declividade calculada pelo gradiente do mosaico (diferenças centrais)."
+Rios: busca por nome na API Nominatim do OpenStreetMap. A API Overpass estava indisponível neste ambiente (IP bloqueado na instância principal; espelhos com erro de banco de dados).
+"Uso do solo: pacote Python agrobr, função mapbiomas.cobertura (nível município, UF SP, Americana, coleção 11)."
+"Alagamentos: comunicados oficiais da Prefeitura de Americana e matérias locais (PodEmFocoNews, Correio Metropolitano, Itatiba News, Rede UTV, TV Canal Ricos, Wikinotícias, SM em Foco, O Jornal RMC, Câmara Municipal) e blogs locais reproduzindo EPTV/g1 (TVR Campinas) — páginas abertas e conferidas em 08/12/2026. As datas dos eventos de 01/02/2026 e 12/09/2026 foram cruzadas com a série diária CHIRPS da própria base."
+""
+O QUE FICOU FALTANDO / LIMITAÇÕES IMPORTANTES
+"1. Chuva de out–dez/2026 (CHIRPS): o CHIRPS final no ClimateSERV termina em 30/09/2026. Para os meses mais recentes, usar dados da estação INMET/CEMADEN mais próxima ou o CHIRPS preliminar (não incluído)."
+"2. Chuva é média de grade (0,1° ≈ 11 km), não de estação pluviométrica dentro da cidade. A estação INMET/CEMADEN mais próxima não foi incluída — pode ser acrescentada depois (BDMEP/INMET)."
+"3. Relevo: grade amostral de ~17,6 m/px (zoom 13). Para modelar ruas específicas, o ideal é o MDE SRTM/TOPODATA de 30 m (ou o MDE do IBGE) com o traçado viário — a grade atual serve como variável de altitude/declividade por ponto, não como mapa de rua."
+4. Rio Piracicaba: traçado exato junto a Americana não verificado; não usar a coordenada da aba Rios como 'ponto do rio em Americana'.
+"5. Alagamentos: histórico ampliado para 10 eventos verificados (2012, 2013, 2022, 2023 e 6 em 2026), mas ainda sem série completa de ocorrências — nem todo alagamento vira notícia. A Defesa Civil municipal pode ter registros adicionais. Não foi encontrado evento de 2024 com fonte verificável, e o 'Ano Novo de 2023' citado pela Defesa Civil estadual não foi confirmado para Americana (CHIRPS registra 0,0 mm em 01/01/2023)."
+"6. Uso do solo: ver a aba Uso_do_solo; se não obtido, baixar manualmente em https://mapbiomas.org/ (Coleção 11, município de Americana-SP)."
+7. O rótulo 'alagou / não alagou' por ponto só existe para os eventos listados; o modelo precisará de mais rótulos (ou de dados de ocorrência da Defesa Civil) para treinar bem.
+""
+SUGESTÃO DE USO NO MODELO
+"Variáveis por ponto (features): altitude, declividade, distância ao Ribeirão Quilombo (ou ao córrego mais próximo), classe de uso do solo (urbano/impermeável), chuva acumulada 24h/48h/30 dias antes do evento. Rótulo (target): 1 se o ponto/bairro consta na aba Alagamentos para aquele evento, 0 caso contrário. Começar com um classificador simples (ex.: Random Forest) e validar com os 6 eventos de 2026."
+""
+REGRAS DESTA BASE
+"Nenhum dado foi inventado: onde não havia dado, está escrito 'não encontrado' / 'não disponível' / 'não confirmado'. Valores de chuva e relevo são os valores reais baixados das fontes, com no máximo arredondamento de exibição (1 casa decimal na chuva, 2 na declividade)."
+""
+EXPANSÃO DA BASE (08/12/2026) — camadas novas
+"Relevo_fino — grade fina 40 x 30 (1.200 pontos), mesma fonte e método do relevo original (SRTM via AWS Terrain Tiles, zoom 13)."
+"Chuva_diaria_estacao — série diária da estação INMET A726 Piracicaba, a 30,2 km de Americana (não existe estação INMET em Americana). ATENÇÃO: 560 dias sem leitura; totais anuais de 2021, 2022, 2024 e 2025 estão subestimados. Em 26/10/2026 a estação marcou 0,0 mm enquanto Americana teve >100 mm e alagamentos — chuvas convectivas são muito localizadas."
+"Chuva_diaria — série diária CHIRPS 01/01/2021–30/09/2026 (2.099 dias), média sobre Americana. É a série de chuva usada como referência no modelo v1."
+"Distancia_rios — distância (haversine) de cada ponto da grade fina até o curso d'água mais próximo. APROXIMAÇÃO: cada rio é um único ponto de referência, não o traçado completo; a distância real até o leito é menor."
+"Solos — amostra de 400 pontos (1 em cada 3 da grade fina) com a unidade de solo do IBGE BDIA (1:250.000). 'Área Urbana' (33,5% da amostra) não é solo; no modelo funciona como indicador de impermeabilização."
+"MODELO v1 (pasta modelo/) — Random Forest treinado sobre a tabela de modelagem (1.200 pontos). Rótulo 'alagou' = ponto a até 800 m de um local de alagamento conhecido (14 âncoras geocodificadas) ou a até 500 m do ponto de referência do Ribeirão Quilombo. O rótulo é uma APROXIMAÇÃO por proximidade, não uma observação de campo por ponto — ver modelo/modelo_relatorio.md antes de usar o modelo para qualquer decisão."
+"Limitação nova: a chuva (CHIRPS e estação) é uma série única para o município — as métricas de chuva são constantes para todos os pontos e NÃO entram como variável espacial no modelo v1; o modelo usa altitude, declividade, distância ao rio e solo."

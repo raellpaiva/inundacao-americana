@@ -1,0 +1,401 @@
+ponto_id,latitude,longitude,unidade,simbolo,legenda,ordem,subordem,grande_grupo,textura,feature_id,fonte
+F0001,-22.68217,-47.41712,PVAd9,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,média/argilosa,pedo_area.64847,IBGE BDIA pedo_area
+F0004,-22.68217,-47.39988,PVAd9,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,média/argilosa,pedo_area.64847,IBGE BDIA pedo_area
+F0007,-22.68217,-47.38263,PVAd9,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,média/argilosa,pedo_area.64847,IBGE BDIA pedo_area
+F0010,-22.68217,-47.36538,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0013,-22.68217,-47.34813,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0016,-22.68217,-47.33087,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0019,-22.68217,-47.31363,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0022,-22.68217,-47.29637,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0025,-22.68217,-47.27913,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0028,-22.68217,-47.26187,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0031,-22.68217,-47.24462,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0034,-22.68217,-47.22737,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0037,-22.68217,-47.21012,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0040,-22.68217,-47.19288,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0043,-22.6865,-47.40563,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0046,-22.6865,-47.38838,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0049,-22.6865,-47.37112,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0052,-22.6865,-47.35388,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0055,-22.6865,-47.33662,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0058,-22.6865,-47.31938,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0061,-22.6865,-47.30212,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0064,-22.6865,-47.28487,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0067,-22.6865,-47.26763,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0070,-22.6865,-47.25037,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0073,-22.6865,-47.23313,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0076,-22.6865,-47.21587,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0079,-22.6865,-47.19862,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0082,-22.69083,-47.41137,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0085,-22.69083,-47.39413,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0088,-22.69083,-47.37687,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0091,-22.69083,-47.35963,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0094,-22.69083,-47.34237,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0097,-22.69083,-47.32512,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0100,-22.69083,-47.30788,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0103,-22.69083,-47.29062,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0106,-22.69083,-47.27338,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0109,-22.69083,-47.25612,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0112,-22.69083,-47.23888,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0115,-22.69083,-47.22162,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0118,-22.69083,-47.20437,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0121,-22.69517,-47.41712,PVAd9,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,média/argilosa,pedo_area.64847,IBGE BDIA pedo_area
+F0124,-22.69517,-47.39988,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0127,-22.69517,-47.38263,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0130,-22.69517,-47.36538,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0133,-22.69517,-47.34813,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0136,-22.69517,-47.33087,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0139,-22.69517,-47.31363,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0142,-22.69517,-47.29637,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0145,-22.69517,-47.27913,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0148,-22.69517,-47.26187,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0151,-22.69517,-47.24462,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0154,-22.69517,-47.22737,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0157,-22.69517,-47.21012,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0160,-22.69517,-47.19288,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64640,IBGE BDIA pedo_area
+F0163,-22.6995,-47.40563,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0166,-22.6995,-47.38838,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0169,-22.6995,-47.37112,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0172,-22.6995,-47.35388,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0175,-22.6995,-47.33662,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0178,-22.6995,-47.31938,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0181,-22.6995,-47.30212,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0184,-22.6995,-47.28487,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0187,-22.6995,-47.26763,,,Corpo d'água continental,None,None,None,None,pedo_area.109443,IBGE BDIA pedo_area
+F0190,-22.6995,-47.25037,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0193,-22.6995,-47.23313,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0196,-22.6995,-47.21587,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0199,-22.6995,-47.19862,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0202,-22.70383,-47.41137,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0205,-22.70383,-47.39413,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0208,-22.70383,-47.37687,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0211,-22.70383,-47.35963,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0214,-22.70383,-47.34237,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0217,-22.70383,-47.32512,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0220,-22.70383,-47.30788,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0223,-22.70383,-47.29062,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0226,-22.70383,-47.27338,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0229,-22.70383,-47.25612,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0232,-22.70383,-47.23888,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0235,-22.70383,-47.22162,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0238,-22.70383,-47.20437,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0241,-22.70817,-47.41712,PVAd9,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,média/argilosa,pedo_area.64847,IBGE BDIA pedo_area
+F0244,-22.70817,-47.39988,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0247,-22.70817,-47.38263,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0250,-22.70817,-47.36538,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0253,-22.70817,-47.34813,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0256,-22.70817,-47.33087,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0259,-22.70817,-47.31363,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0262,-22.70817,-47.29637,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0265,-22.70817,-47.27913,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0268,-22.70817,-47.26187,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0271,-22.70817,-47.24462,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0274,-22.70817,-47.22737,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0277,-22.70817,-47.21012,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0280,-22.70817,-47.19288,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64640,IBGE BDIA pedo_area
+F0283,-22.7125,-47.40563,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0286,-22.7125,-47.38838,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0289,-22.7125,-47.37112,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0292,-22.7125,-47.35388,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0295,-22.7125,-47.33662,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0298,-22.7125,-47.31938,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0301,-22.7125,-47.30212,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0304,-22.7125,-47.28487,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0307,-22.7125,-47.26763,,,Corpo d'água continental,None,None,None,None,pedo_area.109443,IBGE BDIA pedo_area
+F0310,-22.7125,-47.25037,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0313,-22.7125,-47.23313,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0316,-22.7125,-47.21587,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0319,-22.7125,-47.19862,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0322,-22.71683,-47.41137,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0325,-22.71683,-47.39413,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0328,-22.71683,-47.37687,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0331,-22.71683,-47.35963,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0334,-22.71683,-47.34237,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0337,-22.71683,-47.32512,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0340,-22.71683,-47.30788,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0343,-22.71683,-47.29062,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0346,-22.71683,-47.27338,,,Corpo d'água continental,None,None,None,None,pedo_area.109443,IBGE BDIA pedo_area
+F0349,-22.71683,-47.25612,,,Corpo d'água continental,None,None,None,None,pedo_area.109443,IBGE BDIA pedo_area
+F0352,-22.71683,-47.23888,,,Corpo d'água continental,None,None,None,None,pedo_area.109443,IBGE BDIA pedo_area
+F0355,-22.71683,-47.22162,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0358,-22.71683,-47.20437,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0361,-22.72117,-47.41712,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0364,-22.72117,-47.39988,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0367,-22.72117,-47.38263,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0370,-22.72117,-47.36538,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0373,-22.72117,-47.34813,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0376,-22.72117,-47.33087,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0379,-22.72117,-47.31363,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0382,-22.72117,-47.29637,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0385,-22.72117,-47.27913,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0388,-22.72117,-47.26187,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0391,-22.72117,-47.24462,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64641,IBGE BDIA pedo_area
+F0394,-22.72117,-47.22737,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0397,-22.72117,-47.21012,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0400,-22.72117,-47.19288,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0403,-22.7255,-47.40563,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0406,-22.7255,-47.38838,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0409,-22.7255,-47.37112,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0412,-22.7255,-47.35388,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0415,-22.7255,-47.33662,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0418,-22.7255,-47.31938,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0421,-22.7255,-47.30212,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0424,-22.7255,-47.28487,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0427,-22.7255,-47.26763,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0430,-22.7255,-47.25037,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64641,IBGE BDIA pedo_area
+F0433,-22.7255,-47.23313,,,Corpo d'água continental,None,None,None,None,pedo_area.109443,IBGE BDIA pedo_area
+F0436,-22.7255,-47.21587,,,Corpo d'água continental,None,None,None,None,pedo_area.109443,IBGE BDIA pedo_area
+F0439,-22.7255,-47.19862,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0442,-22.72983,-47.41137,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0445,-22.72983,-47.39413,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0448,-22.72983,-47.37687,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0451,-22.72983,-47.35963,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0454,-22.72983,-47.34237,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0457,-22.72983,-47.32512,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0460,-22.72983,-47.30788,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0463,-22.72983,-47.29062,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0466,-22.72983,-47.27338,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0469,-22.72983,-47.25612,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0472,-22.72983,-47.23888,,,Corpo d'água continental,None,None,None,None,pedo_area.109443,IBGE BDIA pedo_area
+F0475,-22.72983,-47.22162,,,Corpo d'água continental,None,None,None,None,pedo_area.109443,IBGE BDIA pedo_area
+F0478,-22.72983,-47.20437,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0481,-22.73417,-47.41712,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0484,-22.73417,-47.39988,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0487,-22.73417,-47.38263,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0490,-22.73417,-47.36538,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0493,-22.73417,-47.34813,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0496,-22.73417,-47.33087,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0499,-22.73417,-47.31363,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0502,-22.73417,-47.29637,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0505,-22.73417,-47.27913,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0508,-22.73417,-47.26187,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0511,-22.73417,-47.24462,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64641,IBGE BDIA pedo_area
+F0514,-22.73417,-47.22737,,,Corpo d'água continental,None,None,None,None,pedo_area.109443,IBGE BDIA pedo_area
+F0517,-22.73417,-47.21012,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0520,-22.73417,-47.19288,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0523,-22.7385,-47.40563,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0526,-22.7385,-47.38838,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0529,-22.7385,-47.37112,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0532,-22.7385,-47.35388,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0535,-22.7385,-47.33662,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0538,-22.7385,-47.31938,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0541,-22.7385,-47.30212,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0544,-22.7385,-47.28487,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0547,-22.7385,-47.26763,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0550,-22.7385,-47.25037,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64641,IBGE BDIA pedo_area
+F0553,-22.7385,-47.23313,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0556,-22.7385,-47.21587,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0559,-22.7385,-47.19862,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0562,-22.74283,-47.41137,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0565,-22.74283,-47.39413,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0568,-22.74283,-47.37687,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0571,-22.74283,-47.35963,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0574,-22.74283,-47.34237,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0577,-22.74283,-47.32512,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0580,-22.74283,-47.30788,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0583,-22.74283,-47.29062,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0586,-22.74283,-47.27338,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0589,-22.74283,-47.25612,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0592,-22.74283,-47.23888,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0595,-22.74283,-47.22162,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0598,-22.74283,-47.20437,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,pedo_area.64451,IBGE BDIA pedo_area
+F0601,-22.74717,-47.41712,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0604,-22.74717,-47.39988,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0607,-22.74717,-47.38263,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0610,-22.74717,-47.36538,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0613,-22.74717,-47.34813,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0616,-22.74717,-47.33087,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0619,-22.74717,-47.31363,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0622,-22.74717,-47.29637,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0625,-22.74717,-47.27913,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0628,-22.74717,-47.26187,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0631,-22.74717,-47.24462,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0634,-22.74717,-47.22737,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0637,-22.74717,-47.21012,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0640,-22.74717,-47.19288,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0643,-22.7515,-47.40563,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0646,-22.7515,-47.38838,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0649,-22.7515,-47.37112,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0652,-22.7515,-47.35388,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0655,-22.7515,-47.33662,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0658,-22.7515,-47.31938,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0661,-22.7515,-47.30212,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0664,-22.7515,-47.28487,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0667,-22.7515,-47.26763,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0670,-22.7515,-47.25037,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0673,-22.7515,-47.23313,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0676,-22.7515,-47.21587,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0679,-22.7515,-47.19862,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0682,-22.75583,-47.41137,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0685,-22.75583,-47.39413,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0688,-22.75583,-47.37687,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0691,-22.75583,-47.35963,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0694,-22.75583,-47.34237,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0697,-22.75583,-47.32512,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0700,-22.75583,-47.30788,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0703,-22.75583,-47.29062,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0706,-22.75583,-47.27338,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0709,-22.75583,-47.25612,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0712,-22.75583,-47.23888,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0715,-22.75583,-47.22162,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0718,-22.75583,-47.20437,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0721,-22.76017,-47.41712,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0724,-22.76017,-47.39988,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0727,-22.76017,-47.38263,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0730,-22.76017,-47.36538,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0733,-22.76017,-47.34813,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0736,-22.76017,-47.33087,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0739,-22.76017,-47.31363,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0742,-22.76017,-47.29637,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0745,-22.76017,-47.27913,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0748,-22.76017,-47.26187,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0751,-22.76017,-47.24462,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0754,-22.76017,-47.22737,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0757,-22.76017,-47.21012,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0760,-22.76017,-47.19288,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0763,-22.7645,-47.40563,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0766,-22.7645,-47.38838,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0769,-22.7645,-47.37112,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0772,-22.7645,-47.35388,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0775,-22.7645,-47.33662,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0778,-22.7645,-47.31938,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0781,-22.7645,-47.30212,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0784,-22.7645,-47.28487,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0787,-22.7645,-47.26763,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0790,-22.7645,-47.25037,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0793,-22.7645,-47.23313,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0796,-22.7645,-47.21587,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0799,-22.7645,-47.19862,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0802,-22.76883,-47.41137,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0805,-22.76883,-47.39413,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0808,-22.76883,-47.37687,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0811,-22.76883,-47.35963,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0814,-22.76883,-47.34237,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0817,-22.76883,-47.32512,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0820,-22.76883,-47.30788,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0823,-22.76883,-47.29062,,,Área Urbana,None,None,None,None,pedo_area.113027,IBGE BDIA pedo_area
+F0826,-22.76883,-47.27338,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0829,-22.76883,-47.25612,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0832,-22.76883,-47.23888,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0835,-22.76883,-47.22162,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0838,-22.76883,-47.20437,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0841,-22.77317,-47.41712,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0844,-22.77317,-47.39988,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0847,-22.77317,-47.38263,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0850,-22.77317,-47.36538,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0853,-22.77317,-47.34813,,,Área Urbana,None,None,None,None,pedo_area.114551,IBGE BDIA pedo_area
+F0856,-22.77317,-47.33087,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0859,-22.77317,-47.31363,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0862,-22.77317,-47.29637,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0865,-22.77317,-47.27913,,,Área Urbana,None,None,None,None,pedo_area.113027,IBGE BDIA pedo_area
+F0868,-22.77317,-47.26187,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0871,-22.77317,-47.24462,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0874,-22.77317,-47.22737,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0877,-22.77317,-47.21012,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0880,-22.77317,-47.19288,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0883,-22.7775,-47.40563,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0886,-22.7775,-47.38838,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0889,-22.7775,-47.37112,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0892,-22.7775,-47.35388,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0895,-22.7775,-47.33662,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0898,-22.7775,-47.31938,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0901,-22.7775,-47.30212,,,Área Urbana,None,None,None,None,pedo_area.113027,IBGE BDIA pedo_area
+F0904,-22.7775,-47.28487,,,Área Urbana,None,None,None,None,pedo_area.113027,IBGE BDIA pedo_area
+F0907,-22.7775,-47.26763,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0910,-22.7775,-47.25037,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0913,-22.7775,-47.23313,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0916,-22.7775,-47.21587,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0919,-22.7775,-47.19862,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0922,-22.78183,-47.41137,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0925,-22.78183,-47.39413,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0928,-22.78183,-47.37687,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0931,-22.78183,-47.35963,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0934,-22.78183,-47.34237,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0937,-22.78183,-47.32512,,,Corpo d'água continental,None,None,None,None,pedo_area.109467,IBGE BDIA pedo_area
+F0940,-22.78183,-47.30788,,,Área Urbana,None,None,None,None,pedo_area.113027,IBGE BDIA pedo_area
+F0943,-22.78183,-47.29062,,,Área Urbana,None,None,None,None,pedo_area.113027,IBGE BDIA pedo_area
+F0946,-22.78183,-47.27338,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0949,-22.78183,-47.25612,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0952,-22.78183,-47.23888,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0955,-22.78183,-47.22162,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0958,-22.78183,-47.20437,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0961,-22.78617,-47.41712,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0964,-22.78617,-47.39988,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0967,-22.78617,-47.38263,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0970,-22.78617,-47.36538,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0973,-22.78617,-47.34813,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0976,-22.78617,-47.33087,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F0979,-22.78617,-47.31363,,,Área Urbana,None,None,None,None,pedo_area.113027,IBGE BDIA pedo_area
+F0982,-22.78617,-47.29637,,,Área Urbana,None,None,None,None,pedo_area.113027,IBGE BDIA pedo_area
+F0985,-22.78617,-47.27913,,,Área Urbana,None,None,None,None,pedo_area.113027,IBGE BDIA pedo_area
+F0988,-22.78617,-47.26187,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0991,-22.78617,-47.24462,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0994,-22.78617,-47.22737,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F0997,-22.78617,-47.21012,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F1000,-22.78617,-47.19288,,,Área Urbana,None,None,None,None,pedo_area.113027,IBGE BDIA pedo_area
+F1003,-22.7905,-47.40563,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F1006,-22.7905,-47.38838,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F1009,-22.7905,-47.37112,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F1012,-22.7905,-47.35388,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F1015,-22.7905,-47.33662,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F1018,-22.7905,-47.31938,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F1021,-22.7905,-47.30212,,,Área Urbana,None,None,None,None,pedo_area.113027,IBGE BDIA pedo_area
+F1024,-22.7905,-47.28487,,,Área Urbana,None,None,None,None,pedo_area.113027,IBGE BDIA pedo_area
+F1027,-22.7905,-47.26763,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F1030,-22.7905,-47.25037,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F1033,-22.7905,-47.23313,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F1036,-22.7905,-47.21587,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F1039,-22.7905,-47.19862,,,Área Urbana,None,None,None,None,pedo_area.113027,IBGE BDIA pedo_area
+F1042,-22.79483,-47.41137,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F1045,-22.79483,-47.39413,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F1048,-22.79483,-47.37687,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F1051,-22.79483,-47.35963,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F1054,-22.79483,-47.34237,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F1057,-22.79483,-47.32512,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F1060,-22.79483,-47.30788,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F1063,-22.79483,-47.29062,,,Área Urbana,None,None,None,None,pedo_area.113027,IBGE BDIA pedo_area
+F1066,-22.79483,-47.27338,,,Área Urbana,None,None,None,None,pedo_area.113027,IBGE BDIA pedo_area
+F1069,-22.79483,-47.25612,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F1072,-22.79483,-47.23888,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F1075,-22.79483,-47.22162,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F1078,-22.79483,-47.20437,,,Área Urbana,None,None,None,None,pedo_area.113027,IBGE BDIA pedo_area
+F1081,-22.79917,-47.41712,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F1084,-22.79917,-47.39988,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F1087,-22.79917,-47.38263,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F1090,-22.79917,-47.36538,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F1093,-22.79917,-47.34813,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F1096,-22.79917,-47.33087,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F1099,-22.79917,-47.31363,,,Área Urbana,None,None,None,None,pedo_area.113027,IBGE BDIA pedo_area
+F1102,-22.79917,-47.29637,,,Área Urbana,None,None,None,None,pedo_area.113027,IBGE BDIA pedo_area
+F1105,-22.79917,-47.27913,,,Área Urbana,None,None,None,None,pedo_area.113027,IBGE BDIA pedo_area
+F1108,-22.79917,-47.26187,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F1111,-22.79917,-47.24462,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F1114,-22.79917,-47.22737,,,Área Urbana,None,None,None,None,pedo_area.113027,IBGE BDIA pedo_area
+F1117,-22.79917,-47.21012,,,Área Urbana,None,None,None,None,pedo_area.113027,IBGE BDIA pedo_area
+F1120,-22.79917,-47.19288,PVAd5,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média e média/argilosa,pedo_area.64820,IBGE BDIA pedo_area
+F1123,-22.8035,-47.40563,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F1126,-22.8035,-47.38838,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F1129,-22.8035,-47.37112,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F1132,-22.8035,-47.35388,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F1135,-22.8035,-47.33662,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F1138,-22.8035,-47.31938,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F1141,-22.8035,-47.30212,,,Área Urbana,None,None,None,None,pedo_area.113027,IBGE BDIA pedo_area
+F1144,-22.8035,-47.28487,,,Área Urbana,None,None,None,None,pedo_area.113027,IBGE BDIA pedo_area
+F1147,-22.8035,-47.26763,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F1150,-22.8035,-47.25037,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64892,IBGE BDIA pedo_area
+F1153,-22.8035,-47.23313,,,Área Urbana,None,None,None,None,pedo_area.113027,IBGE BDIA pedo_area
+F1156,-22.8035,-47.21587,,,Área Urbana,None,None,None,None,pedo_area.113027,IBGE BDIA pedo_area
+F1159,-22.8035,-47.19862,,,Área Urbana,None,None,None,None,pedo_area.113027,IBGE BDIA pedo_area
+F1162,-22.80783,-47.41137,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F1165,-22.80783,-47.39413,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,pedo_area.64894,IBGE BDIA pedo_area
+F1168,-22.80783,-47.37687,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F1171,-22.80783,-47.35963,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F1174,-22.80783,-47.34237,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F1177,-22.80783,-47.32512,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F1180,-22.80783,-47.30788,,,Área Urbana,None,None,None,None,pedo_area.113027,IBGE BDIA pedo_area
+F1183,-22.80783,-47.29062,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,pedo_area.64644,IBGE BDIA pedo_area
+F1186,-22.80783,-47.27338,,,Área Urbana,None,None,None,None,pedo_area.113027,IBGE BDIA pedo_area
+F1189,-22.80783,-47.25612,,,Área Urbana,None,None,None,None,pedo_area.113027,IBGE BDIA pedo_area
+F1192,-22.80783,-47.23888,,,Área Urbana,None,None,None,None,pedo_area.113027,IBGE BDIA pedo_area
+F1195,-22.80783,-47.22162,,,Área Urbana,None,None,None,None,pedo_area.113027,IBGE BDIA pedo_area
+F1198,-22.80783,-47.20437,,,Área Urbana,None,None,None,None,pedo_area.113027,IBGE BDIA pedo_area

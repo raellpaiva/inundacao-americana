@@ -1,0 +1,1201 @@
+ponto_id,distancia_rio_m,rio_mais_proximo
+F0001,9888,Córrego Pylles
+F0002,9423,Córrego Pylles
+F0003,8975,Córrego Pylles
+F0004,8542,Córrego Pylles
+F0005,8129,Córrego Pylles
+F0006,7739,Córrego Pylles
+F0007,7376,Córrego Pylles
+F0008,7043,Córrego Pylles
+F0009,6746,Córrego Pylles
+F0010,6490,Córrego Pylles
+F0011,6278,Córrego Pylles
+F0012,6115,Córrego Pylles
+F0013,6007,Córrego Pylles
+F0014,5888,Ribeirão do Quilombo
+F0015,5788,Ribeirão do Quilombo
+F0016,5746,Ribeirão do Quilombo
+F0017,5765,Ribeirão do Quilombo
+F0018,5843,Ribeirão do Quilombo
+F0019,5979,Ribeirão do Quilombo
+F0020,6169,Ribeirão do Quilombo
+F0021,6407,Ribeirão do Quilombo
+F0022,6689,Ribeirão do Quilombo
+F0023,7010,Ribeirão do Quilombo
+F0024,7364,Ribeirão do Quilombo
+F0025,7638,Córrego Fazenda Angélica
+F0026,7585,Córrego da Fazenda Santo Ângelo
+F0027,7136,Córrego Recanto das Águas
+F0028,6665,Córrego Recanto das Águas
+F0029,6216,Córrego Recanto das Águas
+F0030,5792,Córrego Recanto das Águas
+F0031,5399,Córrego Recanto das Águas
+F0032,5045,Córrego Recanto das Águas
+F0033,4737,Córrego Recanto das Águas
+F0034,4486,Córrego Recanto das Águas
+F0035,4303,Córrego Recanto das Águas
+F0036,4194,Córrego Recanto das Águas
+F0037,4168,Córrego Recanto das Águas
+F0038,4224,Córrego Recanto das Águas
+F0039,4360,Córrego Recanto das Águas
+F0040,4569,Córrego Recanto das Águas
+F0041,9606,Córrego Pylles
+F0042,9127,Córrego Pylles
+F0043,8663,Córrego Pylles
+F0044,8214,Córrego Pylles
+F0045,7784,Córrego Pylles
+F0046,7376,Córrego Pylles
+F0047,6994,Córrego Pylles
+F0048,6641,Córrego Pylles
+F0049,6325,Córrego Pylles
+F0050,6051,Córrego Pylles
+F0051,5823,Córrego Pylles
+F0052,5648,Córrego Pylles
+F0053,5530,Córrego Pylles
+F0054,5420,Ribeirão do Quilombo
+F0055,5310,Ribeirão do Quilombo
+F0056,5265,Ribeirão do Quilombo
+F0057,5285,Ribeirão do Quilombo
+F0058,5370,Ribeirão do Quilombo
+F0059,5518,Ribeirão do Quilombo
+F0060,5723,Ribeirão do Quilombo
+F0061,5979,Ribeirão do Quilombo
+F0062,6281,Ribeirão do Quilombo
+F0063,6621,Ribeirão do Quilombo
+F0064,6978,Córrego Fazenda Angélica
+F0065,7196,Córrego Fazenda Angélica
+F0066,7201,Córrego da Fazenda Santo Ângelo
+F0067,6851,Córrego da Fazenda Santo Ângelo
+F0068,6375,Córrego Recanto das Águas
+F0069,5904,Córrego Recanto das Águas
+F0070,5455,Córrego Recanto das Águas
+F0071,5036,Córrego Recanto das Águas
+F0072,4655,Córrego Recanto das Águas
+F0073,4320,Córrego Recanto das Águas
+F0074,4043,Córrego Recanto das Águas
+F0075,3838,Córrego Recanto das Águas
+F0076,3717,Córrego Recanto das Águas
+F0077,3687,Córrego Recanto das Águas
+F0078,3750,Córrego Recanto das Águas
+F0079,3903,Córrego Recanto das Águas
+F0080,4134,Córrego Recanto das Águas
+F0081,9340,Córrego Pylles
+F0082,8847,Córrego Pylles
+F0083,8367,Córrego Pylles
+F0084,7901,Córrego Pylles
+F0085,7453,Córrego Pylles
+F0086,7026,Córrego Pylles
+F0087,6624,Córrego Pylles
+F0088,6251,Córrego Pylles
+F0089,5914,Córrego Pylles
+F0090,5620,Córrego Pylles
+F0091,5373,Córrego Pylles
+F0092,5183,Córrego Pylles
+F0093,5055,Córrego Pylles
+F0094,4953,Ribeirão do Quilombo
+F0095,4833,Ribeirão do Quilombo
+F0096,4783,Ribeirão do Quilombo
+F0097,4806,Ribeirão do Quilombo
+F0098,4899,Ribeirão do Quilombo
+F0099,5061,Ribeirão do Quilombo
+F0100,5283,Ribeirão do Quilombo
+F0101,5560,Ribeirão do Quilombo
+F0102,5883,Ribeirão do Quilombo
+F0103,6245,Ribeirão do Quilombo
+F0104,6526,Córrego Fazenda Angélica
+F0105,6759,Córrego Fazenda Angélica
+F0106,6830,Córrego da Fazenda Santo Ângelo
+F0107,6460,Córrego da Fazenda Santo Ângelo
+F0108,6110,Córrego Recanto das Águas
+F0109,5616,Córrego Recanto das Águas
+F0110,5142,Córrego Recanto das Águas
+F0111,4695,Córrego Recanto das Águas
+F0112,4284,Córrego Recanto das Águas
+F0113,3917,Córrego Recanto das Águas
+F0114,3610,Córrego Recanto das Águas
+F0115,3379,Córrego Recanto das Águas
+F0116,3240,Córrego Recanto das Águas
+F0117,3205,Córrego Recanto das Águas
+F0118,3278,Córrego Recanto das Águas
+F0119,3452,Córrego Recanto das Águas
+F0120,3712,Córrego Recanto das Águas
+F0121,9091,Córrego Pylles
+F0122,8584,Córrego Pylles
+F0123,8089,Córrego Pylles
+F0124,7606,Córrego Pylles
+F0125,7139,Córrego Pylles
+F0126,6692,Córrego Pylles
+F0127,6268,Córrego Pylles
+F0128,5873,Córrego Pylles
+F0129,5513,Córrego Pylles
+F0130,5196,Córrego Pylles
+F0131,4929,Córrego Pylles
+F0132,4720,Córrego Pylles
+F0133,4579,Córrego Pylles
+F0134,4489,Ribeirão do Quilombo
+F0135,4356,Ribeirão do Quilombo
+F0136,4301,Ribeirão do Quilombo
+F0137,4326,Ribeirão do Quilombo
+F0138,4430,Ribeirão do Quilombo
+F0139,4607,Ribeirão do Quilombo
+F0140,4851,Ribeirão do Quilombo
+F0141,5151,Ribeirão do Quilombo
+F0142,5498,Ribeirão do Quilombo
+F0143,5876,Córrego Fazenda Angélica
+F0144,6078,Córrego Fazenda Angélica
+F0145,6327,Córrego Fazenda Angélica
+F0146,6473,Córrego da Fazenda Santo Ângelo
+F0147,6081,Córrego da Fazenda Santo Ângelo
+F0148,5722,Córrego da Fazenda Santo Ângelo
+F0149,5355,Córrego Recanto das Águas
+F0150,4857,Córrego Recanto das Águas
+F0151,4380,Córrego Recanto das Águas
+F0152,3936,Córrego Recanto das Águas
+F0153,3533,Córrego Recanto das Águas
+F0154,3189,Córrego Recanto das Águas
+F0155,2925,Córrego Recanto das Águas
+F0156,2764,Córrego Recanto das Águas
+F0157,2723,Córrego Recanto das Águas
+F0158,2809,Córrego Recanto das Águas
+F0159,3009,Córrego Recanto das Águas
+F0160,3304,Córrego Recanto das Águas
+F0161,8862,Córrego Pylles
+F0162,8341,Córrego Pylles
+F0163,7830,Córrego Pylles
+F0164,7331,Córrego Pylles
+F0165,6845,Córrego Pylles
+F0166,6378,Córrego Pylles
+F0167,5932,Córrego Pylles
+F0168,5512,Córrego Pylles
+F0169,5127,Córrego Pylles
+F0170,4785,Córrego Pylles
+F0171,4493,Córrego Pylles
+F0172,4263,Córrego Pylles
+F0173,4106,Córrego Pylles
+F0174,4030,Córrego Pylles
+F0175,3882,Ribeirão do Quilombo
+F0176,3820,Ribeirão do Quilombo
+F0177,3848,Ribeirão do Quilombo
+F0178,3964,Ribeirão do Quilombo
+F0179,4162,Ribeirão do Quilombo
+F0180,4430,Ribeirão do Quilombo
+F0181,4757,Ribeirão do Quilombo
+F0182,5130,Ribeirão do Quilombo
+F0183,5418,Córrego Fazenda Angélica
+F0184,5636,Córrego Fazenda Angélica
+F0185,5904,Córrego Fazenda Angélica
+F0186,6133,Córrego da Fazenda Santo Ângelo
+F0187,5718,Córrego da Fazenda Santo Ângelo
+F0188,5335,Córrego da Fazenda Santo Ângelo
+F0189,4994,Córrego da Fazenda Santo Ângelo
+F0190,4604,Córrego Recanto das Águas
+F0191,4099,Córrego Recanto das Águas
+F0192,3620,Córrego Recanto das Águas
+F0193,3178,Córrego Recanto das Águas
+F0194,2790,Córrego Recanto das Águas
+F0195,2484,Córrego Recanto das Águas
+F0196,2291,Córrego Recanto das Águas
+F0197,2242,Córrego Recanto das Águas
+F0198,2345,Córrego Recanto das Águas
+F0199,2582,Córrego Recanto das Águas
+F0200,2920,Córrego Recanto das Águas
+F0201,8654,Córrego Pylles
+F0202,8120,Córrego Pylles
+F0203,7594,Córrego Pylles
+F0204,7078,Córrego Pylles
+F0205,6574,Córrego Pylles
+F0206,6085,Córrego Pylles
+F0207,5616,Córrego Pylles
+F0208,5171,Córrego Pylles
+F0209,4759,Córrego Pylles
+F0210,4388,Córrego Pylles
+F0211,4067,Córrego Pylles
+F0212,3812,Córrego Pylles
+F0213,3636,Córrego Pylles
+F0214,3549,Córrego Pylles
+F0215,3409,Ribeirão do Quilombo
+F0216,3338,Ribeirão do Quilombo
+F0217,3370,Ribeirão do Quilombo
+F0218,3503,Ribeirão do Quilombo
+F0219,3725,Ribeirão do Quilombo
+F0220,4022,Ribeirão do Quilombo
+F0221,4380,Ribeirão do Quilombo
+F0222,4783,Ribeirão do Quilombo
+F0223,4965,Córrego Fazenda Angélica
+F0224,5202,Córrego Fazenda Angélica
+F0225,5491,Córrego Fazenda Angélica
+F0226,5814,Córrego da Fazenda Santo Ângelo
+F0227,5374,Córrego da Fazenda Santo Ângelo
+F0228,4965,Córrego da Fazenda Santo Ângelo
+F0229,4596,Córrego da Fazenda Santo Ângelo
+F0230,4277,Córrego da Fazenda Santo Ângelo
+F0231,3857,Córrego Recanto das Águas
+F0232,3343,Córrego Recanto das Águas
+F0233,2859,Córrego Recanto das Águas
+F0234,2420,Córrego Recanto das Águas
+F0235,2060,Córrego Recanto das Águas
+F0236,1823,Córrego Recanto das Águas
+F0237,1761,Córrego Recanto das Águas
+F0238,1891,Córrego Recanto das Águas
+F0239,2178,Córrego Recanto das Águas
+F0240,2570,Córrego Recanto das Águas
+F0241,8468,Córrego Pylles
+F0242,7921,Córrego Pylles
+F0243,7381,Córrego Pylles
+F0244,6849,Córrego Pylles
+F0245,6327,Córrego Pylles
+F0246,5818,Córrego Pylles
+F0247,5325,Córrego Pylles
+F0248,4853,Córrego Pylles
+F0249,4411,Córrego Pylles
+F0250,4008,Córrego Pylles
+F0251,3655,Córrego Pylles
+F0252,3369,Córrego Pylles
+F0253,3167,Córrego Pylles
+F0254,3068,Córrego Pylles
+F0255,2939,Ribeirão do Quilombo
+F0256,2856,Ribeirão do Quilombo
+F0257,2894,Ribeirão do Quilombo
+F0258,3047,Ribeirão do Quilombo
+F0259,3300,Ribeirão do Quilombo
+F0260,3632,Ribeirão do Quilombo
+F0261,4024,Ribeirão do Quilombo
+F0262,4323,Córrego Fazenda Angélica
+F0263,4516,Córrego Fazenda Angélica
+F0264,4775,Córrego Fazenda Angélica
+F0265,5089,Córrego Fazenda Angélica
+F0266,5449,Córrego Fazenda Angélica
+F0267,5052,Córrego da Fazenda Santo Ângelo
+F0268,4614,Córrego da Fazenda Santo Ângelo
+F0269,4214,Córrego da Fazenda Santo Ângelo
+F0270,3864,Córrego da Fazenda Santo Ângelo
+F0271,3577,Córrego da Fazenda Santo Ângelo
+F0272,3117,Córrego Recanto das Águas
+F0273,2590,Córrego Recanto das Águas
+F0274,2096,Córrego Recanto das Águas
+F0275,1667,Córrego Recanto das Águas
+F0276,1364,Córrego Recanto das Águas
+F0277,1280,Córrego Recanto das Águas
+F0278,1453,Córrego Recanto das Águas
+F0279,1811,Córrego Recanto das Águas
+F0280,2267,Córrego Recanto das Águas
+F0281,8306,Córrego Pylles
+F0282,7748,Córrego Pylles
+F0283,7195,Córrego Pylles
+F0284,6648,Córrego Pylles
+F0285,6109,Córrego Pylles
+F0286,5579,Córrego Pylles
+F0287,5064,Córrego Pylles
+F0288,4565,Córrego Pylles
+F0289,4092,Córrego Pylles
+F0290,3654,Córrego Pylles
+F0291,3262,Córrego Pylles
+F0292,2938,Córrego Pylles
+F0293,2705,Córrego Pylles
+F0294,2588,Córrego Pylles
+F0295,2474,Ribeirão do Quilombo
+F0296,2375,Ribeirão do Quilombo
+F0297,2420,Ribeirão do Quilombo
+F0298,2601,Ribeirão do Quilombo
+F0299,2893,Ribeirão do Quilombo
+F0300,3267,Ribeirão do Quilombo
+F0301,3698,Ribeirão do Quilombo
+F0302,3861,Córrego Fazenda Angélica
+F0303,4077,Córrego Fazenda Angélica
+F0304,4362,Córrego Fazenda Angélica
+F0305,4703,Córrego Fazenda Angélica
+F0306,5091,Córrego Fazenda Angélica
+F0307,4757,Córrego da Fazenda Santo Ângelo
+F0308,4289,Córrego da Fazenda Santo Ângelo
+F0309,3857,Córrego da Fazenda Santo Ângelo
+F0310,3470,Córrego da Fazenda Santo Ângelo
+F0311,3147,Córrego da Fazenda Santo Ângelo
+F0312,2910,Córrego da Fazenda Santo Ângelo
+F0313,2390,Córrego Recanto das Águas
+F0314,1843,Córrego Recanto das Águas
+F0315,1335,Córrego Recanto das Águas
+F0316,930,Córrego Recanto das Águas
+F0317,801,Córrego Recanto das Águas
+F0318,1056,Córrego Recanto das Águas
+F0319,1511,Córrego Recanto das Águas
+F0320,2036,Córrego Recanto das Águas
+F0321,8169,Córrego Pylles
+F0322,7601,Córrego Pylles
+F0323,7037,Córrego Pylles
+F0324,6476,Córrego Pylles
+F0325,5921,Córrego Pylles
+F0326,5374,Córrego Pylles
+F0327,4836,Córrego Pylles
+F0328,4312,Córrego Pylles
+F0329,3807,Córrego Pylles
+F0330,3332,Córrego Pylles
+F0331,2897,Córrego Pylles
+F0332,2526,Córrego Pylles
+F0333,2251,Córrego Pylles
+F0334,2109,Córrego Pylles
+F0335,2017,Ribeirão do Quilombo
+F0336,1894,Ribeirão do Quilombo
+F0337,1950,Ribeirão do Quilombo
+F0338,2171,Ribeirão do Quilombo
+F0339,2514,Ribeirão do Quilombo
+F0340,2936,Ribeirão do Quilombo
+F0341,3252,Córrego Fazenda Angélica
+F0342,3405,Córrego Fazenda Angélica
+F0343,3647,Córrego Fazenda Angélica
+F0344,3963,Córrego Fazenda Angélica
+F0345,4336,Córrego Fazenda Angélica
+F0346,4754,Córrego Fazenda Angélica
+F0347,4495,Córrego da Fazenda Santo Ângelo
+F0348,3997,Córrego da Fazenda Santo Ângelo
+F0349,3528,Córrego da Fazenda Santo Ângelo
+F0350,3101,Córrego da Fazenda Santo Ângelo
+F0351,2735,Córrego da Fazenda Santo Ângelo
+F0352,2458,Córrego da Fazenda Santo Ângelo
+F0353,2276,Córrego Recanto das Águas
+F0354,1692,Córrego Recanto das Águas
+F0355,1118,Córrego Recanto das Águas
+F0356,576,Córrego Recanto das Águas
+F0357,330,Córrego Recanto das Águas
+F0358,763,Córrego Recanto das Águas
+F0359,1323,Córrego Recanto das Águas
+F0360,1900,Córrego Recanto das Águas
+F0361,8059,Córrego Pylles
+F0362,7482,Córrego Pylles
+F0363,6908,Córrego Pylles
+F0364,6336,Córrego Pylles
+F0365,5768,Córrego Pylles
+F0366,5205,Córrego Pylles
+F0367,4648,Córrego Pylles
+F0368,4099,Córrego Pylles
+F0369,3564,Córrego Pylles
+F0370,3051,Córrego Pylles
+F0371,2570,Córrego Pylles
+F0372,2143,Córrego Pylles
+F0373,1810,Córrego Pylles
+F0374,1630,Córrego Pylles
+F0375,1573,Ribeirão do Quilombo
+F0376,1413,Ribeirão do Quilombo
+F0377,1487,Ribeirão do Quilombo
+F0378,1767,Ribeirão do Quilombo
+F0379,2174,Ribeirão do Quilombo
+F0380,2651,Ribeirão do Quilombo
+F0381,2778,Córrego Fazenda Angélica
+F0382,2955,Córrego Fazenda Angélica
+F0383,3232,Córrego Fazenda Angélica
+F0384,3585,Córrego Fazenda Angélica
+F0385,3993,Córrego Fazenda Angélica
+F0386,4443,Córrego Fazenda Angélica
+F0387,4271,Córrego da Fazenda Santo Ângelo
+F0388,3743,Córrego da Fazenda Santo Ângelo
+F0389,3238,Córrego da Fazenda Santo Ângelo
+F0390,2766,Córrego da Fazenda Santo Ângelo
+F0391,2349,Córrego da Fazenda Santo Ângelo
+F0392,2020,Córrego da Fazenda Santo Ângelo
+F0393,1826,Córrego da Fazenda Santo Ângelo
+F0394,1672,Córrego Recanto das Águas
+F0395,1087,Córrego Recanto das Águas
+F0396,513,Córrego Recanto das Águas
+F0397,200,Córrego Recanto das Águas
+F0398,716,Córrego Recanto das Águas
+F0399,1297,Córrego Recanto das Águas
+F0400,1882,Córrego Recanto das Águas
+F0401,7976,Córrego Pylles
+F0402,7393,Córrego Pylles
+F0403,6812,Córrego Pylles
+F0404,6231,Córrego Pylles
+F0405,5652,Córrego Pylles
+F0406,5076,Córrego Pylles
+F0407,4503,Córrego Pylles
+F0408,3934,Córrego Pylles
+F0409,3374,Córrego Pylles
+F0410,2826,Córrego Pylles
+F0411,2298,Córrego Pylles
+F0412,1808,Córrego Pylles
+F0413,1398,Córrego Pylles
+F0414,1155,Córrego Pylles
+F0415,1162,Ribeirão do Quilombo
+F0416,934,Ribeirão do Quilombo
+F0417,1043,Ribeirão do Quilombo
+F0418,1413,Ribeirão do Quilombo
+F0419,1898,Ribeirão do Quilombo
+F0420,2239,Córrego Fazenda Angélica
+F0421,2309,Córrego Fazenda Angélica
+F0422,2519,Córrego Fazenda Angélica
+F0423,2839,Córrego Fazenda Angélica
+F0424,3235,Córrego Fazenda Angélica
+F0425,3682,Córrego Fazenda Angélica
+F0426,4166,Córrego Fazenda Angélica
+F0427,4092,Córrego da Fazenda Santo Ângelo
+F0428,3537,Córrego da Fazenda Santo Ângelo
+F0429,2998,Córrego da Fazenda Santo Ângelo
+F0430,2481,Córrego da Fazenda Santo Ângelo
+F0431,2005,Córrego da Fazenda Santo Ângelo
+F0432,1607,Córrego da Fazenda Santo Ângelo
+F0433,1356,Córrego da Fazenda Santo Ângelo
+F0434,1337,Córrego da Fazenda Santo Ângelo
+F0435,1256,Córrego Recanto das Águas
+F0436,812,Córrego Recanto das Águas
+F0437,660,Córrego Recanto das Águas
+F0438,953,Córrego Recanto das Águas
+F0439,1441,Córrego Recanto das Águas
+F0440,1984,Córrego Recanto das Águas
+F0441,7922,Córrego Pylles
+F0442,7335,Córrego Pylles
+F0443,6748,Córrego Pylles
+F0444,6162,Córrego Pylles
+F0445,5576,Córrego Pylles
+F0446,4991,Córrego Pylles
+F0447,4407,Córrego Pylles
+F0448,3823,Córrego Pylles
+F0449,3244,Córrego Pylles
+F0450,2670,Córrego Pylles
+F0451,2103,Córrego Pylles
+F0452,1553,Córrego Pylles
+F0453,1047,Córrego Pylles
+F0454,690,Córrego Pylles
+F0455,744,Córrego Pylles
+F0456,459,Ribeirão do Quilombo
+F0457,653,Ribeirão do Quilombo
+F0458,1156,Ribeirão do Quilombo
+F0459,1715,Ribeirão do Quilombo
+F0460,1757,Córrego Fazenda Angélica
+F0461,1846,Córrego Fazenda Angélica
+F0462,2103,Córrego Fazenda Angélica
+F0463,2477,Córrego Fazenda Angélica
+F0464,2922,Córrego Fazenda Angélica
+F0465,3411,Córrego Fazenda Angélica
+F0466,3928,Córrego Fazenda Angélica
+F0467,3964,Córrego da Fazenda Santo Ângelo
+F0468,3388,Córrego da Fazenda Santo Ângelo
+F0469,2820,Córrego da Fazenda Santo Ângelo
+F0470,2263,Córrego da Fazenda Santo Ângelo
+F0471,1729,Córrego da Fazenda Santo Ângelo
+F0472,1245,Córrego da Fazenda Santo Ângelo
+F0473,897,Córrego da Fazenda Santo Ângelo
+F0474,869,Córrego da Fazenda Santo Ângelo
+F0475,1184,Córrego da Fazenda Santo Ângelo
+F0476,1232,Córrego Recanto das Águas
+F0477,1138,Córrego Recanto das Águas
+F0478,1330,Córrego Recanto das Águas
+F0479,1714,Córrego Recanto das Águas
+F0480,2190,Córrego Recanto das Águas
+F0481,7897,Córrego Pylles
+F0482,7307,Córrego Pylles
+F0483,6719,Córrego Pylles
+F0484,6130,Córrego Pylles
+F0485,5540,Córrego Pylles
+F0486,4951,Córrego Pylles
+F0487,4361,Córrego Pylles
+F0488,3771,Córrego Pylles
+F0489,3182,Córrego Pylles
+F0490,2595,Córrego Pylles
+F0491,2006,Córrego Pylles
+F0492,1420,Córrego Pylles
+F0493,837,Córrego Pylles
+F0494,284,Córrego Pylles
+F0495,398,Córrego Pylles
+F0496,118,Ribeirão do Quilombo
+F0497,479,Ribeirão do Quilombo
+F0498,1067,Ribeirão do Quilombo
+F0499,1415,Córrego Fazenda Angélica
+F0500,1275,Córrego Fazenda Angélica
+F0501,1394,Córrego Fazenda Angélica
+F0502,1720,Córrego Fazenda Angélica
+F0503,2161,Córrego Fazenda Angélica
+F0504,2660,Córrego Fazenda Angélica
+F0505,3189,Córrego Fazenda Angélica
+F0506,3737,Córrego Fazenda Angélica
+F0507,3891,Córrego da Fazenda Santo Ângelo
+F0508,3303,Córrego da Fazenda Santo Ângelo
+F0509,2717,Córrego da Fazenda Santo Ângelo
+F0510,2134,Córrego da Fazenda Santo Ângelo
+F0511,1555,Córrego da Fazenda Santo Ângelo
+F0512,990,Córrego da Fazenda Santo Ângelo
+F0513,485,Córrego da Fazenda Santo Ângelo
+F0514,431,Córrego da Fazenda Santo Ângelo
+F0515,913,Córrego da Fazenda Santo Ângelo
+F0516,1475,Córrego da Fazenda Santo Ângelo
+F0517,1619,Córrego Recanto das Águas
+F0518,1759,Córrego Recanto das Águas
+F0519,2065,Córrego Recanto das Águas
+F0520,2474,Córrego Recanto das Águas
+F0521,7901,Córrego Pylles
+F0522,7312,Córrego Pylles
+F0523,6724,Córrego Pylles
+F0524,6135,Córrego Pylles
+F0525,5546,Córrego Pylles
+F0526,4958,Córrego Pylles
+F0527,4369,Córrego Pylles
+F0528,3780,Córrego Pylles
+F0529,3193,Córrego Pylles
+F0530,2608,Córrego Pylles
+F0531,2024,Córrego Pylles
+F0532,1444,Córrego Pylles
+F0533,878,Córrego Pylles
+F0534,388,Córrego Pylles
+F0535,477,Córrego Pylles
+F0536,531,Ribeirão do Quilombo
+F0537,705,Ribeirão do Quilombo
+F0538,1186,Ribeirão do Quilombo
+F0539,1003,Córrego Fazenda Angélica
+F0540,793,Córrego Fazenda Angélica
+F0541,974,Córrego Fazenda Angélica
+F0542,1402,Córrego Fazenda Angélica
+F0543,1917,Córrego Fazenda Angélica
+F0544,2466,Córrego Fazenda Angélica
+F0545,3029,Córrego Fazenda Angélica
+F0546,3602,Córrego Fazenda Angélica
+F0547,3877,Córrego da Fazenda Santo Ângelo
+F0548,3287,Córrego da Fazenda Santo Ângelo
+F0549,2698,Córrego da Fazenda Santo Ângelo
+F0550,2109,Córrego da Fazenda Santo Ângelo
+F0551,1521,Córrego da Fazenda Santo Ângelo
+F0552,936,Córrego da Fazenda Santo Ângelo
+F0553,362,Córrego da Fazenda Santo Ângelo
+F0554,286,Córrego da Fazenda Santo Ângelo
+F0555,854,Córrego da Fazenda Santo Ângelo
+F0556,1439,Córrego da Fazenda Santo Ângelo
+F0557,2027,Córrego da Fazenda Santo Ângelo
+F0558,2210,Córrego Recanto das Águas
+F0559,2460,Córrego Recanto das Águas
+F0560,2813,Córrego Recanto das Águas
+F0561,7935,Córrego Pylles
+F0562,7348,Córrego Pylles
+F0563,6764,Córrego Pylles
+F0564,6178,Córrego Pylles
+F0565,5594,Córrego Pylles
+F0566,5011,Córrego Pylles
+F0567,4430,Córrego Pylles
+F0568,3850,Córrego Pylles
+F0569,3275,Córrego Pylles
+F0570,2708,Córrego Pylles
+F0571,2151,Córrego Pylles
+F0572,1618,Córrego Pylles
+F0573,1142,Córrego Pylles
+F0574,756,Córrego do Parque
+F0575,379,Córrego do Parque
+F0576,642,Córrego do Parque
+F0577,1109,Ribeirão do Quilombo
+F0578,1244,Córrego Fazenda Angélica
+F0579,689,Córrego Fazenda Angélica
+F0580,312,Córrego Fazenda Angélica
+F0581,646,Córrego Fazenda Angélica
+F0582,1197,Córrego Fazenda Angélica
+F0583,1773,Córrego Fazenda Angélica
+F0584,2356,Córrego Fazenda Angélica
+F0585,2940,Córrego Fazenda Angélica
+F0586,3527,Córrego Fazenda Angélica
+F0587,3923,Córrego da Fazenda Santo Ângelo
+F0588,3341,Córrego da Fazenda Santo Ângelo
+F0589,2764,Córrego da Fazenda Santo Ângelo
+F0590,2193,Córrego da Fazenda Santo Ângelo
+F0591,1635,Córrego da Fazenda Santo Ângelo
+F0592,1112,Córrego da Fazenda Santo Ângelo
+F0593,700,Córrego da Fazenda Santo Ângelo
+F0594,664,Córrego da Fazenda Santo Ângelo
+F0595,1043,Córrego da Fazenda Santo Ângelo
+F0596,1559,Córrego da Fazenda Santo Ângelo
+F0597,2114,Córrego da Fazenda Santo Ângelo
+F0598,2671,Córrego Recanto das Águas
+F0599,2881,Córrego Recanto das Águas
+F0600,3188,Córrego Recanto das Águas
+F0601,7998,Córrego Pylles
+F0602,7416,Córrego Pylles
+F0603,6837,Córrego Pylles
+F0604,6259,Córrego Pylles
+F0605,5683,Córrego Pylles
+F0606,5110,Córrego Pylles
+F0607,4541,Córrego Pylles
+F0608,3978,Córrego Pylles
+F0609,3425,Córrego Pylles
+F0610,2887,Córrego Pylles
+F0611,2372,Córrego Pylles
+F0612,1841,Córrego do Parque
+F0613,1253,Córrego do Parque
+F0614,666,Córrego do Parque
+F0615,129,Córrego do Parque
+F0616,533,Córrego do Parque
+F0617,1117,Córrego do Parque
+F0618,1216,Córrego Fazenda Angélica
+F0619,638,Córrego Fazenda Angélica
+F0620,173,Córrego Fazenda Angélica
+F0621,591,Córrego Fazenda Angélica
+F0622,1168,Córrego Fazenda Angélica
+F0623,1754,Córrego Fazenda Angélica
+F0624,2341,Córrego Fazenda Angélica
+F0625,2929,Córrego Fazenda Angélica
+F0626,3517,Córrego Fazenda Angélica
+F0627,4027,Córrego da Fazenda Santo Ângelo
+F0628,3463,Córrego da Fazenda Santo Ângelo
+F0629,2909,Córrego da Fazenda Santo Ângelo
+F0630,2374,Córrego da Fazenda Santo Ângelo
+F0631,1871,Córrego da Fazenda Santo Ângelo
+F0632,1436,Córrego da Fazenda Santo Ângelo
+F0633,1147,Córrego da Fazenda Santo Ângelo
+F0634,1126,Córrego da Fazenda Santo Ângelo
+F0635,1383,Córrego da Fazenda Santo Ângelo
+F0636,1804,Córrego da Fazenda Santo Ângelo
+F0637,2301,Córrego da Fazenda Santo Ângelo
+F0638,2833,Córrego da Fazenda Santo Ângelo
+F0639,3320,Córrego Recanto das Águas
+F0640,3589,Córrego Recanto das Águas
+F0641,8088,Córrego Pylles
+F0642,7514,Córrego Pylles
+F0643,6943,Córrego Pylles
+F0644,6374,Córrego Pylles
+F0645,5810,Córrego Pylles
+F0646,5251,Córrego Pylles
+F0647,4699,Córrego Pylles
+F0648,4157,Córrego Pylles
+F0649,3632,Córrego Pylles
+F0650,3074,Córrego do Parque
+F0651,2498,Córrego do Parque
+F0652,1930,Córrego do Parque
+F0653,1381,Córrego do Parque
+F0654,884,Córrego do Parque
+F0655,595,Córrego do Parque
+F0656,789,Córrego do Parque
+F0657,1259,Córrego do Parque
+F0658,1369,Córrego Fazenda Angélica
+F0659,896,Córrego Fazenda Angélica
+F0660,653,Córrego Fazenda Angélica
+F0661,864,Córrego Fazenda Angélica
+F0662,1327,Córrego Fazenda Angélica
+F0663,1863,Córrego Fazenda Angélica
+F0664,2424,Córrego Fazenda Angélica
+F0665,2995,Córrego Fazenda Angélica
+F0666,3573,Córrego Fazenda Angélica
+F0667,4154,Córrego Fazenda Angélica
+F0668,3644,Córrego da Fazenda Santo Ângelo
+F0669,3123,Córrego da Fazenda Santo Ângelo
+F0670,2631,Córrego da Fazenda Santo Ângelo
+F0671,2188,Córrego da Fazenda Santo Ângelo
+F0672,1830,Córrego da Fazenda Santo Ângelo
+F0673,1614,Córrego da Fazenda Santo Ângelo
+F0674,1598,Córrego da Fazenda Santo Ângelo
+F0675,1789,Córrego da Fazenda Santo Ângelo
+F0676,2132,Córrego da Fazenda Santo Ângelo
+F0677,2565,Córrego da Fazenda Santo Ângelo
+F0678,3052,Córrego da Fazenda Santo Ângelo
+F0679,3570,Córrego da Fazenda Santo Ângelo
+F0680,4008,Córrego Recanto das Águas
+F0681,8206,Córrego Pylles
+F0682,7641,Córrego Pylles
+F0683,7080,Córrego Pylles
+F0684,6523,Córrego Pylles
+F0685,5973,Córrego Pylles
+F0686,5431,Córrego Pylles
+F0687,4900,Córrego Pylles
+F0688,4330,Córrego do Parque
+F0689,3762,Córrego do Parque
+F0690,3202,Córrego do Parque
+F0691,2654,Córrego do Parque
+F0692,2128,Córrego do Parque
+F0693,1646,Córrego do Parque
+F0694,1258,Córrego do Parque
+F0695,1075,Córrego do Parque
+F0696,1193,Córrego do Parque
+F0697,1545,Córrego do Parque
+F0698,1654,Córrego Fazenda Angélica
+F0699,1290,Córrego Fazenda Angélica
+F0700,1134,Córrego Fazenda Angélica
+F0701,1267,Córrego Fazenda Angélica
+F0702,1619,Córrego Fazenda Angélica
+F0703,2081,Córrego Fazenda Angélica
+F0704,2596,Córrego Fazenda Angélica
+F0705,3136,Córrego Fazenda Angélica
+F0706,3692,Córrego Fazenda Angélica
+F0707,4257,Córrego Fazenda Angélica
+F0708,3877,Córrego da Fazenda Santo Ângelo
+F0709,3392,Córrego da Fazenda Santo Ângelo
+F0710,2945,Córrego da Fazenda Santo Ângelo
+F0711,2557,Córrego da Fazenda Santo Ângelo
+F0712,2258,Córrego da Fazenda Santo Ângelo
+F0713,2087,Córrego da Fazenda Santo Ângelo
+F0714,2075,Córrego da Fazenda Santo Ângelo
+F0715,2226,Córrego da Fazenda Santo Ângelo
+F0716,2509,Córrego da Fazenda Santo Ângelo
+F0717,2887,Córrego da Fazenda Santo Ângelo
+F0718,3326,Córrego da Fazenda Santo Ângelo
+F0719,3807,Córrego da Fazenda Santo Ângelo
+F0720,4314,Córrego da Fazenda Santo Ângelo
+F0721,8351,Córrego Pylles
+F0722,7796,Córrego Pylles
+F0723,7247,Córrego Pylles
+F0724,6704,Córrego Pylles
+F0725,6164,Córrego do Parque
+F0726,5596,Córrego do Parque
+F0727,5032,Córrego do Parque
+F0728,4474,Córrego do Parque
+F0729,3926,Córrego do Parque
+F0730,3394,Córrego do Parque
+F0731,2883,Córrego do Parque
+F0732,2407,Córrego do Parque
+F0733,1994,Córrego do Parque
+F0734,1688,Córrego do Parque
+F0735,1557,Córrego do Parque
+F0736,1640,Córrego do Parque
+F0737,1912,Córrego do Parque
+F0738,2016,Córrego Fazenda Angélica
+F0739,1729,Córrego Fazenda Angélica
+F0740,1617,Córrego Fazenda Angélica
+F0741,1713,Córrego Fazenda Angélica
+F0742,1987,Córrego Fazenda Angélica
+F0743,2379,Córrego Fazenda Angélica
+F0744,2840,Córrego Fazenda Angélica
+F0745,3341,Córrego Fazenda Angélica
+F0746,3867,Córrego Fazenda Angélica
+F0747,4410,Córrego Fazenda Angélica
+F0748,4153,Córrego da Fazenda Santo Ângelo
+F0749,3705,Córrego da Fazenda Santo Ângelo
+F0750,3301,Córrego da Fazenda Santo Ângelo
+F0751,2960,Córrego da Fazenda Santo Ângelo
+F0752,2706,Córrego da Fazenda Santo Ângelo
+F0753,2564,Córrego da Fazenda Santo Ângelo
+F0754,2555,Córrego da Fazenda Santo Ângelo
+F0755,2678,Córrego da Fazenda Santo Ângelo
+F0756,2918,Córrego da Fazenda Santo Ângelo
+F0757,3249,Córrego da Fazenda Santo Ângelo
+F0758,3645,Córrego da Fazenda Santo Ângelo
+F0759,4088,Córrego da Fazenda Santo Ângelo
+F0760,4564,Córrego da Fazenda Santo Ângelo
+F0761,8520,Córrego Pylles
+F0762,7977,Córrego Pylles
+F0763,7429,Córrego do Parque
+F0764,6863,Córrego do Parque
+F0765,6303,Córrego do Parque
+F0766,5748,Córrego do Parque
+F0767,5201,Córrego do Parque
+F0768,4663,Córrego do Parque
+F0769,4141,Córrego do Parque
+F0770,3640,Córrego do Parque
+F0771,3168,Córrego do Parque
+F0772,2743,Córrego do Parque
+F0773,2389,Córrego do Parque
+F0774,2140,Córrego do Parque
+F0775,2038,Córrego do Parque
+F0776,2102,Córrego do Parque
+F0777,2320,Córrego do Parque
+F0778,2419,Córrego Fazenda Angélica
+F0779,2186,Córrego Fazenda Angélica
+F0780,2098,Córrego Fazenda Angélica
+F0781,2173,Córrego Fazenda Angélica
+F0782,2395,Córrego Fazenda Angélica
+F0783,2729,Córrego Fazenda Angélica
+F0784,3139,Córrego Fazenda Angélica
+F0785,3598,Córrego Fazenda Angélica
+F0786,4092,Córrego Fazenda Angélica
+F0787,4608,Córrego Fazenda Angélica
+F0788,4464,Córrego da Fazenda Santo Ângelo
+F0789,4050,Córrego da Fazenda Santo Ângelo
+F0790,3684,Córrego da Fazenda Santo Ângelo
+F0791,3382,Córrego da Fazenda Santo Ângelo
+F0792,3162,Córrego da Fazenda Santo Ângelo
+F0793,3042,Córrego da Fazenda Santo Ângelo
+F0794,3034,Córrego da Fazenda Santo Ângelo
+F0795,3139,Córrego da Fazenda Santo Ângelo
+F0796,3346,Córrego da Fazenda Santo Ângelo
+F0797,3638,Córrego da Fazenda Santo Ângelo
+F0798,3996,Córrego da Fazenda Santo Ângelo
+F0799,4404,Córrego da Fazenda Santo Ângelo
+F0800,4849,Córrego da Fazenda Santo Ângelo
+F0801,8695,Córrego do Parque
+F0802,8132,Córrego do Parque
+F0803,7575,Córrego do Parque
+F0804,7021,Córrego do Parque
+F0805,6474,Córrego do Parque
+F0806,5936,Córrego do Parque
+F0807,5408,Córrego do Parque
+F0808,4893,Córrego do Parque
+F0809,4398,Córrego do Parque
+F0810,3930,Córrego do Parque
+F0811,3497,Córrego do Parque
+F0812,3117,Córrego do Parque
+F0813,2810,Córrego do Parque
+F0814,2603,Córrego do Parque
+F0815,2519,Córrego do Parque
+F0816,2572,Córrego do Parque
+F0817,2753,Córrego do Parque
+F0818,2847,Córrego Fazenda Angélica
+F0819,2652,Córrego Fazenda Angélica
+F0820,2580,Córrego Fazenda Angélica
+F0821,2641,Córrego Fazenda Angélica
+F0822,2827,Córrego Fazenda Angélica
+F0823,3114,Córrego Fazenda Angélica
+F0824,3479,Córrego Fazenda Angélica
+F0825,3899,Córrego Fazenda Angélica
+F0826,4358,Córrego Fazenda Angélica
+F0827,4846,Córrego Fazenda Angélica
+F0828,4803,Córrego da Fazenda Santo Ângelo
+F0829,4421,Córrego da Fazenda Santo Ângelo
+F0830,4089,Córrego da Fazenda Santo Ângelo
+F0831,3819,Córrego da Fazenda Santo Ângelo
+F0832,3626,Córrego da Fazenda Santo Ângelo
+F0833,3521,Córrego da Fazenda Santo Ângelo
+F0834,3514,Córrego da Fazenda Santo Ângelo
+F0835,3605,Córrego da Fazenda Santo Ângelo
+F0836,3787,Córrego da Fazenda Santo Ângelo
+F0837,4047,Córrego da Fazenda Santo Ângelo
+F0838,4371,Córrego da Fazenda Santo Ângelo
+F0839,4747,Córrego da Fazenda Santo Ângelo
+F0840,5163,Córrego da Fazenda Santo Ângelo
+F0841,8846,Córrego do Parque
+F0842,8294,Córrego do Parque
+F0843,7748,Córrego do Parque
+F0844,7208,Córrego do Parque
+F0845,6677,Córrego do Parque
+F0846,6156,Córrego do Parque
+F0847,5648,Córrego do Parque
+F0848,5158,Córrego do Parque
+F0849,4691,Córrego do Parque
+F0850,4255,Córrego do Parque
+F0851,3859,Córrego do Parque
+F0852,3519,Córrego do Parque
+F0853,3250,Córrego do Parque
+F0854,3072,Córrego do Parque
+F0855,3002,Córrego do Parque
+F0856,3046,Córrego do Parque
+F0857,3200,Córrego do Parque
+F0858,3290,Córrego Fazenda Angélica
+F0859,3123,Córrego Fazenda Angélica
+F0860,3062,Córrego Fazenda Angélica
+F0861,3114,Córrego Fazenda Angélica
+F0862,3273,Córrego Fazenda Angélica
+F0863,3525,Córrego Fazenda Angélica
+F0864,3851,Córrego Fazenda Angélica
+F0865,4233,Córrego Fazenda Angélica
+F0866,4660,Córrego Fazenda Angélica
+F0867,5119,Córrego Fazenda Angélica
+F0868,5166,Córrego da Fazenda Santo Ângelo
+F0869,4813,Córrego da Fazenda Santo Ângelo
+F0870,4509,Córrego da Fazenda Santo Ângelo
+F0871,4266,Córrego da Fazenda Santo Ângelo
+F0872,4094,Córrego da Fazenda Santo Ângelo
+F0873,4002,Córrego da Fazenda Santo Ângelo
+F0874,3996,Córrego da Fazenda Santo Ângelo
+F0875,4076,Córrego da Fazenda Santo Ângelo
+F0876,4237,Córrego da Fazenda Santo Ângelo
+F0877,4471,Córrego da Fazenda Santo Ângelo
+F0878,4767,Córrego da Fazenda Santo Ângelo
+F0879,5114,Córrego da Fazenda Santo Ângelo
+F0880,5502,Córrego da Fazenda Santo Ângelo
+F0881,9021,Córrego do Parque
+F0882,8480,Córrego do Parque
+F0883,7947,Córrego do Parque
+F0884,7422,Córrego do Parque
+F0885,6907,Córrego do Parque
+F0886,6404,Córrego do Parque
+F0887,5918,Córrego do Parque
+F0888,5452,Córrego do Parque
+F0889,5012,Córrego do Parque
+F0890,4607,Córrego do Parque
+F0891,4245,Córrego do Parque
+F0892,3937,Córrego do Parque
+F0893,3699,Córrego do Parque
+F0894,3544,Córrego do Parque
+F0895,3483,Córrego do Parque
+F0896,3521,Córrego do Parque
+F0897,3655,Córrego do Parque
+F0898,3743,Córrego Fazenda Angélica
+F0899,3597,Córrego Fazenda Angélica
+F0900,3544,Córrego Fazenda Angélica
+F0901,3589,Córrego Fazenda Angélica
+F0902,3727,Córrego Fazenda Angélica
+F0903,3950,Córrego Fazenda Angélica
+F0904,4244,Córrego Fazenda Angélica
+F0905,4594,Córrego Fazenda Angélica
+F0906,4990,Córrego Fazenda Angélica
+F0907,5421,Córrego Fazenda Angélica
+F0908,5546,Córrego da Fazenda Santo Ângelo
+F0909,5219,Córrego da Fazenda Santo Ângelo
+F0910,4940,Córrego da Fazenda Santo Ângelo
+F0911,4719,Córrego da Fazenda Santo Ângelo
+F0912,4564,Córrego da Fazenda Santo Ângelo
+F0913,4482,Córrego da Fazenda Santo Ângelo
+F0914,4476,Córrego da Fazenda Santo Ângelo
+F0915,4548,Córrego da Fazenda Santo Ângelo
+F0916,4693,Córrego da Fazenda Santo Ângelo
+F0917,4905,Córrego da Fazenda Santo Ângelo
+F0918,5176,Córrego da Fazenda Santo Ângelo
+F0919,5498,Córrego da Fazenda Santo Ângelo
+F0920,5860,Córrego da Fazenda Santo Ângelo
+F0921,9217,Córrego do Parque
+F0922,8689,Córrego do Parque
+F0923,8169,Córrego do Parque
+F0924,7659,Córrego do Parque
+F0925,7161,Córrego do Parque
+F0926,6678,Córrego do Parque
+F0927,6214,Córrego do Parque
+F0928,5771,Córrego do Parque
+F0929,5358,Córrego do Parque
+F0930,4981,Córrego do Parque
+F0931,4648,Córrego do Parque
+F0932,4369,Córrego do Parque
+F0933,4155,Córrego do Parque
+F0934,4018,Córrego do Parque
+F0935,3964,Córrego do Parque
+F0936,3998,Córrego do Parque
+F0937,4117,Córrego do Parque
+F0938,4201,Córrego Fazenda Angélica
+F0939,4072,Córrego Fazenda Angélica
+F0940,4025,Córrego Fazenda Angélica
+F0941,4065,Córrego Fazenda Angélica
+F0942,4188,Córrego Fazenda Angélica
+F0943,4387,Córrego Fazenda Angélica
+F0944,4653,Córrego Fazenda Angélica
+F0945,4975,Córrego Fazenda Angélica
+F0946,5342,Córrego Fazenda Angélica
+F0947,5747,Córrego Fazenda Angélica
+F0948,5941,Córrego da Fazenda Santo Ângelo
+F0949,5636,Córrego da Fazenda Santo Ângelo
+F0950,5379,Córrego da Fazenda Santo Ângelo
+F0951,5177,Córrego da Fazenda Santo Ângelo
+F0952,5037,Córrego da Fazenda Santo Ângelo
+F0953,4962,Córrego da Fazenda Santo Ângelo
+F0954,4957,Córrego da Fazenda Santo Ângelo
+F0955,5022,Córrego da Fazenda Santo Ângelo
+F0956,5154,Córrego da Fazenda Santo Ângelo
+F0957,5348,Córrego da Fazenda Santo Ângelo
+F0958,5597,Córrego da Fazenda Santo Ângelo
+F0959,5896,Córrego da Fazenda Santo Ângelo
+F0960,6235,Córrego da Fazenda Santo Ângelo
+F0961,9435,Córrego do Parque
+F0962,8919,Córrego do Parque
+F0963,8414,Córrego do Parque
+F0964,7920,Córrego do Parque
+F0965,7439,Córrego do Parque
+F0966,6975,Córrego do Parque
+F0967,6532,Córrego do Parque
+F0968,6113,Córrego do Parque
+F0969,5724,Córrego do Parque
+F0970,5373,Córrego do Parque
+F0971,5066,Córrego do Parque
+F0972,4811,Córrego do Parque
+F0973,4618,Córrego do Parque
+F0974,4495,Córrego do Parque
+F0975,4447,Córrego do Parque
+F0976,4477,Córrego do Parque
+F0977,4583,Córrego do Parque
+F0978,4666,Córrego Fazenda Angélica
+F0979,4549,Córrego Fazenda Angélica
+F0980,4508,Córrego Fazenda Angélica
+F0981,4543,Córrego Fazenda Angélica
+F0982,4653,Córrego Fazenda Angélica
+F0983,4834,Córrego Fazenda Angélica
+F0984,5076,Córrego Fazenda Angélica
+F0985,5373,Córrego Fazenda Angélica
+F0986,5715,Córrego Fazenda Angélica
+F0987,6095,Córrego Fazenda Angélica
+F0988,6349,Córrego da Fazenda Santo Ângelo
+F0989,6065,Córrego da Fazenda Santo Ângelo
+F0990,5827,Córrego da Fazenda Santo Ângelo
+F0991,5641,Córrego da Fazenda Santo Ângelo
+F0992,5512,Córrego da Fazenda Santo Ângelo
+F0993,5444,Córrego da Fazenda Santo Ângelo
+F0994,5439,Córrego da Fazenda Santo Ângelo
+F0995,5498,Córrego da Fazenda Santo Ângelo
+F0996,5619,Córrego da Fazenda Santo Ângelo
+F0997,5797,Córrego da Fazenda Santo Ângelo
+F0998,6028,Córrego da Fazenda Santo Ângelo
+F0999,6306,Córrego da Fazenda Santo Ângelo
+F1000,6625,Córrego da Fazenda Santo Ângelo
+F1001,9671,Córrego do Parque
+F1002,9169,Córrego do Parque
+F1003,8678,Córrego do Parque
+F1004,8200,Córrego do Parque
+F1005,7737,Córrego do Parque
+F1006,7292,Córrego do Parque
+F1007,6869,Córrego do Parque
+F1008,6471,Córrego do Parque
+F1009,6106,Córrego do Parque
+F1010,5778,Córrego do Parque
+F1011,5493,Córrego do Parque
+F1012,5259,Córrego do Parque
+F1013,5083,Córrego do Parque
+F1014,4971,Córrego do Parque
+F1015,4928,Córrego do Parque
+F1016,4955,Córrego do Parque
+F1017,5052,Córrego do Parque
+F1018,5132,Córrego Fazenda Angélica
+F1019,5027,Córrego Fazenda Angélica
+F1020,4989,Córrego Fazenda Angélica
+F1021,5021,Córrego Fazenda Angélica
+F1022,5121,Córrego Fazenda Angélica
+F1023,5286,Córrego Fazenda Angélica
+F1024,5508,Córrego Fazenda Angélica
+F1025,5782,Córrego Fazenda Angélica
+F1026,6102,Córrego Fazenda Angélica
+F1027,6459,Córrego Fazenda Angélica
+F1028,6765,Córrego da Fazenda Santo Ângelo
+F1029,6499,Córrego da Fazenda Santo Ângelo
+F1030,6278,Córrego da Fazenda Santo Ângelo
+F1031,6106,Córrego da Fazenda Santo Ângelo
+F1032,5987,Córrego da Fazenda Santo Ângelo
+F1033,5924,Córrego da Fazenda Santo Ângelo
+F1034,5920,Córrego da Fazenda Santo Ângelo
+F1035,5974,Córrego da Fazenda Santo Ângelo
+F1036,6086,Córrego da Fazenda Santo Ângelo
+F1037,6251,Córrego da Fazenda Santo Ângelo
+F1038,6466,Córrego da Fazenda Santo Ângelo
+F1039,6726,Córrego da Fazenda Santo Ângelo
+F1040,7025,Córrego da Fazenda Santo Ângelo
+F1041,9925,Córrego do Parque
+F1042,9436,Córrego do Parque
+F1043,8960,Córrego do Parque
+F1044,8498,Córrego do Parque
+F1045,8052,Córrego do Parque
+F1046,7625,Córrego do Parque
+F1047,7222,Córrego do Parque
+F1048,6845,Córrego do Parque
+F1049,6500,Córrego do Parque
+F1050,6193,Córrego do Parque
+F1051,5929,Córrego do Parque
+F1052,5713,Córrego do Parque
+F1053,5551,Córrego do Parque
+F1054,5449,Córrego do Parque
+F1055,5410,Córrego do Parque
+F1056,5434,Córrego do Parque
+F1057,5522,Córrego do Parque
+F1058,5602,Córrego Fazenda Angélica
+F1059,5505,Córrego Fazenda Angélica
+F1060,5471,Córrego Fazenda Angélica
+F1061,5500,Córrego Fazenda Angélica
+F1062,5591,Córrego Fazenda Angélica
+F1063,5742,Córrego Fazenda Angélica
+F1064,5948,Córrego Fazenda Angélica
+F1065,6203,Córrego Fazenda Angélica
+F1066,6501,Córrego Fazenda Angélica
+F1067,6838,Córrego Fazenda Angélica
+F1068,7190,Córrego da Fazenda Santo Ângelo
+F1069,6940,Córrego da Fazenda Santo Ângelo
+F1070,6734,Córrego da Fazenda Santo Ângelo
+F1071,6573,Córrego da Fazenda Santo Ângelo
+F1072,6463,Córrego da Fazenda Santo Ângelo
+F1073,6405,Córrego da Fazenda Santo Ângelo
+F1074,6401,Córrego da Fazenda Santo Ângelo
+F1075,6452,Córrego da Fazenda Santo Ângelo
+F1076,6555,Córrego da Fazenda Santo Ângelo
+F1077,6708,Córrego da Fazenda Santo Ângelo
+F1078,6909,Córrego da Fazenda Santo Ângelo
+F1079,7153,Córrego da Fazenda Santo Ângelo
+F1080,7435,Córrego da Fazenda Santo Ângelo
+F1081,10196,Córrego do Parque
+F1082,9721,Córrego do Parque
+F1083,9259,Córrego do Parque
+F1084,8813,Córrego do Parque
+F1085,8383,Córrego do Parque
+F1086,7975,Córrego do Parque
+F1087,7590,Córrego do Parque
+F1088,7232,Córrego do Parque
+F1089,6907,Córrego do Parque
+F1090,6619,Córrego do Parque
+F1091,6372,Córrego do Parque
+F1092,6172,Córrego do Parque
+F1093,6022,Córrego do Parque
+F1094,5928,Córrego do Parque
+F1095,5892,Córrego do Parque
+F1096,5915,Córrego do Parque
+F1097,5996,Córrego do Parque
+F1098,6074,Córrego Fazenda Angélica
+F1099,5985,Córrego Fazenda Angélica
+F1100,5953,Córrego Fazenda Angélica
+F1101,5980,Córrego Fazenda Angélica
+F1102,6064,Córrego Fazenda Angélica
+F1103,6204,Córrego Fazenda Angélica
+F1104,6395,Córrego Fazenda Angélica
+F1105,6632,Córrego Fazenda Angélica
+F1106,6912,Córrego Fazenda Angélica
+F1107,7230,Córrego Fazenda Angélica
+F1108,7580,Córrego Fazenda Angélica
+F1109,7388,Córrego da Fazenda Santo Ângelo
+F1110,7194,Córrego da Fazenda Santo Ângelo
+F1111,7044,Córrego da Fazenda Santo Ângelo
+F1112,6941,Córrego da Fazenda Santo Ângelo
+F1113,6887,Córrego da Fazenda Santo Ângelo
+F1114,6883,Córrego da Fazenda Santo Ângelo
+F1115,6930,Córrego da Fazenda Santo Ângelo
+F1116,7026,Córrego da Fazenda Santo Ângelo
+F1117,7170,Córrego da Fazenda Santo Ângelo
+F1118,7358,Córrego da Fazenda Santo Ângelo
+F1119,7587,Córrego da Fazenda Santo Ângelo
+F1120,7854,Córrego da Fazenda Santo Ângelo
+F1121,10481,Córrego do Parque
+F1122,10020,Córrego do Parque
+F1123,9573,Córrego do Parque
+F1124,9141,Córrego do Parque
+F1125,8729,Córrego do Parque
+F1126,8337,Córrego do Parque
+F1127,7970,Córrego do Parque
+F1128,7630,Córrego do Parque
+F1129,7322,Córrego do Parque
+F1130,7051,Córrego do Parque
+F1131,6820,Córrego do Parque
+F1132,6633,Córrego do Parque
+F1133,6494,Córrego do Parque
+F1134,6407,Córrego do Parque
+F1135,6374,Córrego do Parque
+F1136,6395,Córrego do Parque
+F1137,6469,Córrego do Parque
+F1138,6546,Córrego Fazenda Angélica
+F1139,6464,Córrego Fazenda Angélica
+F1140,6435,Córrego Fazenda Angélica
+F1141,6460,Córrego Fazenda Angélica
+F1142,6538,Córrego Fazenda Angélica
+F1143,6667,Córrego Fazenda Angélica
+F1144,6845,Córrego Fazenda Angélica
+F1145,7067,Córrego Fazenda Angélica
+F1146,7331,Córrego Fazenda Angélica
+F1147,7631,Córrego Fazenda Angélica
+F1148,7964,Córrego Fazenda Angélica
+F1149,7838,Córrego da Fazenda Santo Ângelo
+F1150,7655,Córrego da Fazenda Santo Ângelo
+F1151,7515,Córrego da Fazenda Santo Ângelo
+F1152,7418,Córrego da Fazenda Santo Ângelo
+F1153,7368,Córrego da Fazenda Santo Ângelo
+F1154,7365,Córrego da Fazenda Santo Ângelo
+F1155,7408,Córrego da Fazenda Santo Ângelo
+F1156,7498,Córrego da Fazenda Santo Ângelo
+F1157,7633,Córrego da Fazenda Santo Ângelo
+F1158,7810,Córrego da Fazenda Santo Ângelo
+F1159,8026,Córrego da Fazenda Santo Ângelo
+F1160,8279,Córrego da Fazenda Santo Ângelo
+F1161,10781,Córrego do Parque
+F1162,10333,Córrego do Parque
+F1163,9900,Córrego do Parque
+F1164,9483,Córrego do Parque
+F1165,9086,Córrego do Parque
+F1166,8710,Córrego do Parque
+F1167,8360,Córrego do Parque
+F1168,8036,Córrego do Parque
+F1169,7745,Córrego do Parque
+F1170,7489,Córrego do Parque
+F1171,7272,Córrego do Parque
+F1172,7097,Córrego do Parque
+F1173,6967,Córrego do Parque
+F1174,6886,Córrego do Parque
+F1175,6855,Córrego do Parque
+F1176,6875,Córrego do Parque
+F1177,6944,Córrego do Parque
+F1178,7020,Córrego Fazenda Angélica
+F1179,6943,Córrego Fazenda Angélica
+F1180,6916,Córrego Fazenda Angélica
+F1181,6939,Córrego Fazenda Angélica
+F1182,7012,Córrego Fazenda Angélica
+F1183,7133,Córrego Fazenda Angélica
+F1184,7300,Córrego Fazenda Angélica
+F1185,7508,Córrego Fazenda Angélica
+F1186,7757,Córrego Fazenda Angélica
+F1187,8041,Córrego Fazenda Angélica
+F1188,8358,Córrego Fazenda Angélica
+F1189,8292,Córrego da Fazenda Santo Ângelo
+F1190,8119,Córrego da Fazenda Santo Ângelo
+F1191,7987,Córrego da Fazenda Santo Ângelo
+F1192,7896,Córrego da Fazenda Santo Ângelo
+F1193,7849,Córrego da Fazenda Santo Ângelo
+F1194,7846,Córrego da Fazenda Santo Ângelo
+F1195,7887,Córrego da Fazenda Santo Ângelo
+F1196,7971,Córrego da Fazenda Santo Ângelo
+F1197,8098,Córrego da Fazenda Santo Ângelo
+F1198,8265,Córrego da Fazenda Santo Ângelo
+F1199,8470,Córrego da Fazenda Santo Ângelo
+F1200,8709,Córrego da Fazenda Santo Ângelo

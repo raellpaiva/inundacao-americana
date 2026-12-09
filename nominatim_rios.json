@@ -1,0 +1,491 @@
+{
+ "Ribeirão Quilombo, Americana, SP, Brasil": [
+  {
+   "place_id": 9466941,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 156233118,
+   "lat": "-22.7338350",
+   "lon": "-47.3297808",
+   "class": "waterway",
+   "type": "river",
+   "place_rank": 19,
+   "importance": 0.14672958495460436,
+   "addresstype": "river",
+   "name": "Ribeirão do Quilombo",
+   "display_name": "Ribeirão do Quilombo, Americana, São Paulo, Região Sudeste, Brasil",
+   "address": {
+    "river": "Ribeirão do Quilombo",
+    "city": "Americana",
+    "state": "São Paulo",
+    "ISO3166-2-lvl4": "BR-SP",
+    "region": "Região Sudeste",
+    "country": "Brasil",
+    "country_code": "br"
+   },
+   "boundingbox": [
+    "-22.7614225",
+    "-22.7134033",
+    "-47.3343551",
+    "-47.3151457"
+   ]
+  },
+  {
+   "place_id": 9533238,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 668988263,
+   "lat": "-22.7633571",
+   "lon": "-47.3156567",
+   "class": "waterway",
+   "type": "river",
+   "place_rank": 19,
+   "importance": 0.14672958495460436,
+   "addresstype": "river",
+   "name": "Ribeirão do Quilombo",
+   "display_name": "Ribeirão do Quilombo, Nova Odessa, São Paulo, Região Sudeste, 13387-130, Brasil",
+   "address": {
+    "river": "Ribeirão do Quilombo",
+    "town": "Nova Odessa",
+    "state": "São Paulo",
+    "ISO3166-2-lvl4": "BR-SP",
+    "region": "Região Sudeste",
+    "postcode": "13387-130",
+    "country": "Brasil",
+    "country_code": "br"
+   },
+   "boundingbox": [
+    "-22.7651596",
+    "-22.7614225",
+    "-47.3158716",
+    "-47.3155037"
+   ]
+  }
+ ],
+ "Rio Piracicaba, Americana, SP, Brasil": [
+  {
+   "place_id": 9331235,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 124816832,
+   "lat": "-22.7169752",
+   "lon": "-47.2078340",
+   "class": "highway",
+   "type": "residential",
+   "place_rank": 26,
+   "importance": 0.05339625162127104,
+   "addresstype": "residential",
+   "name": "Rua Rio Piracicaba",
+   "display_name": "Rua Rio Piracicaba, Recanto das Águas, Americana, São Paulo, Região Sudeste, 13145-735, Brasil",
+   "address": {
+    "road": "Rua Rio Piracicaba",
+    "neighbourhood": "Recanto das Águas",
+    "suburb": "Recanto das Águas",
+    "city": "Americana",
+    "state": "São Paulo",
+    "ISO3166-2-lvl4": "BR-SP",
+    "region": "Região Sudeste",
+    "postcode": "13145-735",
+    "country": "Brasil",
+    "country_code": "br"
+   },
+   "boundingbox": [
+    "-22.7177697",
+    "-22.7162805",
+    "-47.2088039",
+    "-47.2068040"
+   ]
+  }
+ ],
+ "Córrego, Americana, SP, Brasil": [
+  {
+   "place_id": 9432554,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 538391733,
+   "lat": "-22.7456309",
+   "lon": "-47.3076392",
+   "class": "waterway",
+   "type": "stream",
+   "place_rank": 22,
+   "importance": 0.10672958495460438,
+   "addresstype": "stream",
+   "name": "Córrego Fazenda Angélica",
+   "display_name": "Córrego Fazenda Angélica, Jardim Nossa Senhora de Fátima., Americana, São Paulo, Região Sudeste, 13477-492, Brasil",
+   "address": {
+    "stream": "Córrego Fazenda Angélica",
+    "suburb": "Jardim Nossa Senhora de Fátima.",
+    "city": "Americana",
+    "state": "São Paulo",
+    "ISO3166-2-lvl4": "BR-SP",
+    "region": "Região Sudeste",
+    "postcode": "13477-492",
+    "country": "Brasil",
+    "country_code": "br"
+   },
+   "boundingbox": [
+    "-22.7475200",
+    "-22.7449588",
+    "-47.3145528",
+    "-47.3000099"
+   ]
+  },
+  {
+   "place_id": 9527426,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 690113219,
+   "lat": "-22.7196402",
+   "lon": "-47.2111534",
+   "class": "waterway",
+   "type": "stream",
+   "place_rank": 22,
+   "importance": 0.10672958495460438,
+   "addresstype": "stream",
+   "name": "Córrego Recanto das Águas",
+   "display_name": "Córrego Recanto das Águas, Recanto das Águas, Americana, São Paulo, Região Sudeste, 13145-735, Brasil",
+   "address": {
+    "stream": "Córrego Recanto das Águas",
+    "suburb": "Recanto das Águas",
+    "city": "Americana",
+    "state": "São Paulo",
+    "ISO3166-2-lvl4": "BR-SP",
+    "region": "Região Sudeste",
+    "postcode": "13145-735",
+    "country": "Brasil",
+    "country_code": "br"
+   },
+   "boundingbox": [
+    "-22.7219423",
+    "-22.7166359",
+    "-47.2125545",
+    "-47.2106069"
+   ]
+  },
+  {
+   "place_id": 9357868,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 156574242,
+   "lat": "-22.7461837",
+   "lon": "-47.3359601",
+   "class": "waterway",
+   "type": "stream",
+   "place_rank": 22,
+   "importance": 0.10672958495460438,
+   "addresstype": "stream",
+   "name": "Córrego do Parque",
+   "display_name": "Córrego do Parque, Vila Medon, Girassol, Americana, São Paulo, Região Sudeste, 13465-240, Brasil",
+   "address": {
+    "stream": "Córrego do Parque",
+    "quarter": "Vila Medon",
+    "suburb": "Girassol",
+    "city": "Americana",
+    "state": "São Paulo",
+    "ISO3166-2-lvl4": "BR-SP",
+    "region": "Região Sudeste",
+    "postcode": "13465-240",
+    "country": "Brasil",
+    "country_code": "br"
+   },
+   "boundingbox": [
+    "-22.7470694",
+    "-22.7455091",
+    "-47.3370112",
+    "-47.3347651"
+   ]
+  },
+  {
+   "place_id": 9410264,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 543597704,
+   "lat": "-22.7356842",
+   "lon": "-47.3401348",
+   "class": "waterway",
+   "type": "stream",
+   "place_rank": 22,
+   "importance": 0.10672958495460438,
+   "addresstype": "stream",
+   "name": "Córrego Pylles",
+   "display_name": "Córrego Pylles, Jardim Bela Vista, Girassol, Americana, São Paulo, Região Sudeste, 13465-450, Brasil",
+   "address": {
+    "stream": "Córrego Pylles",
+    "quarter": "Jardim Bela Vista",
+    "suburb": "Girassol",
+    "city": "Americana",
+    "state": "São Paulo",
+    "ISO3166-2-lvl4": "BR-SP",
+    "region": "Região Sudeste",
+    "postcode": "13465-450",
+    "country": "Brasil",
+    "country_code": "br"
+   },
+   "boundingbox": [
+    "-22.7361337",
+    "-22.7352348",
+    "-47.3411570",
+    "-47.3391127"
+   ]
+  },
+  {
+   "place_id": 9436060,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 538623601,
+   "lat": "-22.7346865",
+   "lon": "-47.3346243",
+   "class": "waterway",
+   "type": "stream",
+   "place_rank": 22,
+   "importance": 0.10672958495460438,
+   "addresstype": "stream",
+   "name": "Córrego Pylles",
+   "display_name": "Córrego Pylles, Jardim Bela Vista, Centro, Americana, São Paulo, Região Sudeste, 13471-274, Brasil",
+   "address": {
+    "stream": "Córrego Pylles",
+    "quarter": "Jardim Bela Vista",
+    "suburb": "Centro",
+    "city": "Americana",
+    "state": "São Paulo",
+    "ISO3166-2-lvl4": "BR-SP",
+    "region": "Região Sudeste",
+    "postcode": "13471-274",
+    "country": "Brasil",
+    "country_code": "br"
+   },
+   "boundingbox": [
+    "-22.7352015",
+    "-22.7341715",
+    "-47.3352431",
+    "-47.3340055"
+   ]
+  },
+  {
+   "place_id": 9436543,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 704436286,
+   "lat": "-22.7430715",
+   "lon": "-47.3309887",
+   "class": "waterway",
+   "type": "stream",
+   "place_rank": 22,
+   "importance": 0.10672958495460438,
+   "addresstype": "stream",
+   "name": "Córrego do Parque",
+   "display_name": "Córrego do Parque, Vila Medon, Centro, Americana, São Paulo, Região Sudeste, 13465-320, Brasil",
+   "address": {
+    "stream": "Córrego do Parque",
+    "quarter": "Vila Medon",
+    "suburb": "Centro",
+    "city": "Americana",
+    "state": "São Paulo",
+    "ISO3166-2-lvl4": "BR-SP",
+    "region": "Região Sudeste",
+    "postcode": "13465-320",
+    "country": "Brasil",
+    "country_code": "br"
+   },
+   "boundingbox": [
+    "-22.7437106",
+    "-22.7423649",
+    "-47.3314966",
+    "-47.3305526"
+   ]
+  },
+  {
+   "place_id": 9405908,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 543597701,
+   "lat": "-22.7360173",
+   "lon": "-47.3366926",
+   "class": "waterway",
+   "type": "stream",
+   "place_rank": 22,
+   "importance": 0.10672958495460438,
+   "addresstype": "stream",
+   "name": "Córrego Pylles",
+   "display_name": "Córrego Pylles, Jardim Bela Vista, Centro, Americana, São Paulo, Região Sudeste, 13465-450, Brasil",
+   "address": {
+    "stream": "Córrego Pylles",
+    "quarter": "Jardim Bela Vista",
+    "suburb": "Centro",
+    "city": "Americana",
+    "state": "São Paulo",
+    "ISO3166-2-lvl4": "BR-SP",
+    "region": "Região Sudeste",
+    "postcode": "13465-450",
+    "country": "Brasil",
+    "country_code": "br"
+   },
+   "boundingbox": [
+    "-22.7363992",
+    "-22.7356976",
+    "-47.3372152",
+    "-47.3361270"
+   ]
+  },
+  {
+   "place_id": 9442926,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 992752360,
+   "lat": "-22.7349836",
+   "lon": "-47.3417283",
+   "class": "waterway",
+   "type": "stream",
+   "place_rank": 22,
+   "importance": 0.10672958495460438,
+   "addresstype": "stream",
+   "name": "Córrego Pylles",
+   "display_name": "Córrego Pylles, Jardim Bela Vista, Girassol, Americana, São Paulo, Região Sudeste, 13465-490, Brasil",
+   "address": {
+    "stream": "Córrego Pylles",
+    "quarter": "Jardim Bela Vista",
+    "suburb": "Girassol",
+    "city": "Americana",
+    "state": "São Paulo",
+    "ISO3166-2-lvl4": "BR-SP",
+    "region": "Região Sudeste",
+    "postcode": "13465-490",
+    "country": "Brasil",
+    "country_code": "br"
+   },
+   "boundingbox": [
+    "-22.7351644",
+    "-22.7348028",
+    "-47.3421395",
+    "-47.3413172"
+   ]
+  },
+  {
+   "place_id": 9331308,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 704436287,
+   "lat": "-22.7437733",
+   "lon": "-47.3316047",
+   "class": "waterway",
+   "type": "stream",
+   "place_rank": 22,
+   "importance": 0.10672958495460438,
+   "addresstype": "stream",
+   "name": "Córrego do Parque",
+   "display_name": "Córrego do Parque, Vila Medon, Centro, Americana, São Paulo, Região Sudeste, 13465-060, Brasil",
+   "address": {
+    "stream": "Córrego do Parque",
+    "quarter": "Vila Medon",
+    "suburb": "Centro",
+    "city": "Americana",
+    "state": "São Paulo",
+    "ISO3166-2-lvl4": "BR-SP",
+    "region": "Região Sudeste",
+    "postcode": "13465-060",
+    "country": "Brasil",
+    "country_code": "br"
+   },
+   "boundingbox": [
+    "-22.7438360",
+    "-22.7437106",
+    "-47.3317128",
+    "-47.3314966"
+   ]
+  },
+  {
+   "place_id": 9447879,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 745527609,
+   "lat": "-22.7373078",
+   "lon": "-47.2298429",
+   "class": "waterway",
+   "type": "stream",
+   "place_rank": 22,
+   "importance": 0.10672958495460438,
+   "addresstype": "stream",
+   "name": "Córrego da Fazenda Santo Ângelo",
+   "display_name": "Córrego da Fazenda Santo Ângelo, Nova Odessa, São Paulo, Região Sudeste, 13476-681, Brasil",
+   "address": {
+    "stream": "Córrego da Fazenda Santo Ângelo",
+    "town": "Nova Odessa",
+    "state": "São Paulo",
+    "ISO3166-2-lvl4": "BR-SP",
+    "region": "Região Sudeste",
+    "postcode": "13476-681",
+    "country": "Brasil",
+    "country_code": "br"
+   },
+   "boundingbox": [
+    "-22.7448785",
+    "-22.7292379",
+    "-47.2310621",
+    "-47.2284458"
+   ]
+  }
+ ],
+ "Ribeirão, Americana, SP, Brasil": [
+  {
+   "place_id": 9466941,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 156233118,
+   "lat": "-22.7338350",
+   "lon": "-47.3297808",
+   "class": "waterway",
+   "type": "river",
+   "place_rank": 19,
+   "importance": 0.14672958495460436,
+   "addresstype": "river",
+   "name": "Ribeirão do Quilombo",
+   "display_name": "Ribeirão do Quilombo, Americana, São Paulo, Região Sudeste, Brasil",
+   "address": {
+    "river": "Ribeirão do Quilombo",
+    "city": "Americana",
+    "state": "São Paulo",
+    "ISO3166-2-lvl4": "BR-SP",
+    "region": "Região Sudeste",
+    "country": "Brasil",
+    "country_code": "br"
+   },
+   "boundingbox": [
+    "-22.7614225",
+    "-22.7134033",
+    "-47.3343551",
+    "-47.3151457"
+   ]
+  },
+  {
+   "place_id": 9533238,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 668988263,
+   "lat": "-22.7633571",
+   "lon": "-47.3156567",
+   "class": "waterway",
+   "type": "river",
+   "place_rank": 19,
+   "importance": 0.14672958495460436,
+   "addresstype": "river",
+   "name": "Ribeirão do Quilombo",
+   "display_name": "Ribeirão do Quilombo, Nova Odessa, São Paulo, Região Sudeste, 13387-130, Brasil",
+   "address": {
+    "river": "Ribeirão do Quilombo",
+    "town": "Nova Odessa",
+    "state": "São Paulo",
+    "ISO3166-2-lvl4": "BR-SP",
+    "region": "Região Sudeste",
+    "postcode": "13387-130",
+    "country": "Brasil",
+    "country_code": "br"
+   },
+   "boundingbox": [
+    "-22.7651596",
+    "-22.7614225",
+    "-47.3158716",
+    "-47.3155037"
+   ]
+  }
+ ]
+}

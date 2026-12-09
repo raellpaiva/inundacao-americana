@@ -1,0 +1,15 @@
+classe_id,classe,categoria,ano,area_ha,percentual,fonte,fonte_url,data_acesso
+3,Formação Florestal,Natural,2025,752.77,5.62,MapBiomas Coleção 11 (agrobr),https://drive.google.com/uc?export=download&id=1otOqymHuixvkRGVl65zTTNyfaHo46Gqk,08/12/2026
+9,Silvicultura,Antropic,2025,67.68,0.51,MapBiomas Coleção 11 (agrobr),https://drive.google.com/uc?export=download&id=1otOqymHuixvkRGVl65zTTNyfaHo46Gqk,08/12/2026
+11,Campo Alagado e Área Pantanosa,Natural,2025,198.21,1.48,MapBiomas Coleção 11 (agrobr),https://drive.google.com/uc?export=download&id=1otOqymHuixvkRGVl65zTTNyfaHo46Gqk,08/12/2026
+12,Formação Campestre,Natural,2025,0,0,MapBiomas Coleção 11 (agrobr),https://drive.google.com/uc?export=download&id=1otOqymHuixvkRGVl65zTTNyfaHo46Gqk,08/12/2026
+15,Pastagem,Antropic,2025,719.55,5.37,MapBiomas Coleção 11 (agrobr),https://drive.google.com/uc?export=download&id=1otOqymHuixvkRGVl65zTTNyfaHo46Gqk,08/12/2026
+20,Cana,Antropic,2025,1923.92,14.37,MapBiomas Coleção 11 (agrobr),https://drive.google.com/uc?export=download&id=1otOqymHuixvkRGVl65zTTNyfaHo46Gqk,08/12/2026
+21,Mosaico de Usos,Antropic,2025,2830.17,21.14,MapBiomas Coleção 11 (agrobr),https://drive.google.com/uc?export=download&id=1otOqymHuixvkRGVl65zTTNyfaHo46Gqk,08/12/2026
+24,Área Urbanizada,Antropic,2025,5627.2,42.03,MapBiomas Coleção 11 (agrobr),https://drive.google.com/uc?export=download&id=1otOqymHuixvkRGVl65zTTNyfaHo46Gqk,08/12/2026
+25,Outras Áreas não Vegetadas,Natural/Antropic,2025,47.43,0.35,MapBiomas Coleção 11 (agrobr),https://drive.google.com/uc?export=download&id=1otOqymHuixvkRGVl65zTTNyfaHo46Gqk,08/12/2026
+33,"Rio, Lago e Oceano",Natural,2025,925.01,6.91,MapBiomas Coleção 11 (agrobr),https://drive.google.com/uc?export=download&id=1otOqymHuixvkRGVl65zTTNyfaHo46Gqk,08/12/2026
+39,Soja,Antropic,2025,264.57,1.98,MapBiomas Coleção 11 (agrobr),https://drive.google.com/uc?export=download&id=1otOqymHuixvkRGVl65zTTNyfaHo46Gqk,08/12/2026
+41,Outras Lavouras Temporárias,Antropic,2025,29.33,0.22,MapBiomas Coleção 11 (agrobr),https://drive.google.com/uc?export=download&id=1otOqymHuixvkRGVl65zTTNyfaHo46Gqk,08/12/2026
+47,Citrus,Antropic,2025,2.73,0.02,MapBiomas Coleção 11 (agrobr),https://drive.google.com/uc?export=download&id=1otOqymHuixvkRGVl65zTTNyfaHo46Gqk,08/12/2026
+48,Outras Lavouras Perenes,Antropic,2025,1.24,0.01,MapBiomas Coleção 11 (agrobr),https://drive.google.com/uc?export=download&id=1otOqymHuixvkRGVl65zTTNyfaHo46Gqk,08/12/2026

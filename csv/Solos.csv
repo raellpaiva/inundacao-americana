@@ -1,0 +1,411 @@
+ponto_id,latitude,longitude,unidade,simbolo,legenda,ordem,subordem,grande_grupo,textura,fonte,fonte_url,data_acesso
+F0001,-22.68217,-47.41712,PVAd9,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,média/argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0004,-22.68217,-47.39988,PVAd9,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,média/argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0007,-22.68217,-47.38263,PVAd9,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,média/argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0010,-22.68217,-47.36538,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0013,-22.68217,-47.34813,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0016,-22.68217,-47.33087,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0019,-22.68217,-47.31363,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0022,-22.68217,-47.29637,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0025,-22.68217,-47.27913,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0028,-22.68217,-47.26187,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0031,-22.68217,-47.24462,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0034,-22.68217,-47.22737,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0037,-22.68217,-47.21012,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0040,-22.68217,-47.19288,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0043,-22.6865,-47.40563,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0046,-22.6865,-47.38838,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0049,-22.6865,-47.37112,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0052,-22.6865,-47.35388,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0055,-22.6865,-47.33662,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0058,-22.6865,-47.31938,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0061,-22.6865,-47.30212,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0064,-22.6865,-47.28487,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0067,-22.6865,-47.26763,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0070,-22.6865,-47.25037,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0073,-22.6865,-47.23313,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0076,-22.6865,-47.21587,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0079,-22.6865,-47.19862,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0082,-22.69083,-47.41137,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0085,-22.69083,-47.39413,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0088,-22.69083,-47.37687,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0091,-22.69083,-47.35963,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0094,-22.69083,-47.34237,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0097,-22.69083,-47.32512,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0100,-22.69083,-47.30788,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0103,-22.69083,-47.29062,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0106,-22.69083,-47.27338,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0109,-22.69083,-47.25612,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0112,-22.69083,-47.23888,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0115,-22.69083,-47.22162,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0118,-22.69083,-47.20437,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0121,-22.69517,-47.41712,PVAd9,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,média/argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0124,-22.69517,-47.39988,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0127,-22.69517,-47.38263,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0130,-22.69517,-47.36538,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0133,-22.69517,-47.34813,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0136,-22.69517,-47.33087,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0139,-22.69517,-47.31363,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0142,-22.69517,-47.29637,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0145,-22.69517,-47.27913,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0148,-22.69517,-47.26187,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0151,-22.69517,-47.24462,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0154,-22.69517,-47.22737,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0157,-22.69517,-47.21012,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0160,-22.69517,-47.19288,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0163,-22.6995,-47.40563,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0166,-22.6995,-47.38838,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0169,-22.6995,-47.37112,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0172,-22.6995,-47.35388,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0175,-22.6995,-47.33662,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0178,-22.6995,-47.31938,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0181,-22.6995,-47.30212,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0184,-22.6995,-47.28487,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0187,-22.6995,-47.26763,,,Corpo d'água continental,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0190,-22.6995,-47.25037,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0193,-22.6995,-47.23313,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0196,-22.6995,-47.21587,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0199,-22.6995,-47.19862,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0202,-22.70383,-47.41137,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0205,-22.70383,-47.39413,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0208,-22.70383,-47.37687,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0211,-22.70383,-47.35963,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0214,-22.70383,-47.34237,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0217,-22.70383,-47.32512,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0220,-22.70383,-47.30788,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0223,-22.70383,-47.29062,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0226,-22.70383,-47.27338,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0229,-22.70383,-47.25612,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0232,-22.70383,-47.23888,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0235,-22.70383,-47.22162,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0238,-22.70383,-47.20437,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0241,-22.70817,-47.41712,PVAd9,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,média/argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0244,-22.70817,-47.39988,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0247,-22.70817,-47.38263,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0250,-22.70817,-47.36538,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0253,-22.70817,-47.34813,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0256,-22.70817,-47.33087,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0259,-22.70817,-47.31363,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0262,-22.70817,-47.29637,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0265,-22.70817,-47.27913,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0268,-22.70817,-47.26187,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0271,-22.70817,-47.24462,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0274,-22.70817,-47.22737,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0277,-22.70817,-47.21012,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0280,-22.70817,-47.19288,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0283,-22.7125,-47.40563,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0286,-22.7125,-47.38838,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0289,-22.7125,-47.37112,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0292,-22.7125,-47.35388,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0295,-22.7125,-47.33662,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0298,-22.7125,-47.31938,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0301,-22.7125,-47.30212,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0304,-22.7125,-47.28487,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0307,-22.7125,-47.26763,,,Corpo d'água continental,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0310,-22.7125,-47.25037,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0313,-22.7125,-47.23313,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0316,-22.7125,-47.21587,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0319,-22.7125,-47.19862,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0322,-22.71683,-47.41137,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0325,-22.71683,-47.39413,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0328,-22.71683,-47.37687,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0331,-22.71683,-47.35963,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0334,-22.71683,-47.34237,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0337,-22.71683,-47.32512,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0340,-22.71683,-47.30788,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0343,-22.71683,-47.29062,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0346,-22.71683,-47.27338,,,Corpo d'água continental,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0349,-22.71683,-47.25612,,,Corpo d'água continental,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0352,-22.71683,-47.23888,,,Corpo d'água continental,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0355,-22.71683,-47.22162,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0358,-22.71683,-47.20437,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0361,-22.72117,-47.41712,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0364,-22.72117,-47.39988,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0367,-22.72117,-47.38263,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0370,-22.72117,-47.36538,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0373,-22.72117,-47.34813,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0376,-22.72117,-47.33087,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0379,-22.72117,-47.31363,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0382,-22.72117,-47.29637,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0385,-22.72117,-47.27913,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0388,-22.72117,-47.26187,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0391,-22.72117,-47.24462,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0394,-22.72117,-47.22737,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0397,-22.72117,-47.21012,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0400,-22.72117,-47.19288,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0403,-22.7255,-47.40563,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0406,-22.7255,-47.38838,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0409,-22.7255,-47.37112,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0412,-22.7255,-47.35388,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0415,-22.7255,-47.33662,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0418,-22.7255,-47.31938,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0421,-22.7255,-47.30212,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0424,-22.7255,-47.28487,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0427,-22.7255,-47.26763,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0430,-22.7255,-47.25037,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0433,-22.7255,-47.23313,,,Corpo d'água continental,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0436,-22.7255,-47.21587,,,Corpo d'água continental,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0439,-22.7255,-47.19862,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0442,-22.72983,-47.41137,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0445,-22.72983,-47.39413,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0448,-22.72983,-47.37687,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0451,-22.72983,-47.35963,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0454,-22.72983,-47.34237,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0457,-22.72983,-47.32512,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0460,-22.72983,-47.30788,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0463,-22.72983,-47.29062,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0466,-22.72983,-47.27338,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0469,-22.72983,-47.25612,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0472,-22.72983,-47.23888,,,Corpo d'água continental,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0475,-22.72983,-47.22162,,,Corpo d'água continental,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0478,-22.72983,-47.20437,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0481,-22.73417,-47.41712,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0484,-22.73417,-47.39988,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0487,-22.73417,-47.38263,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0490,-22.73417,-47.36538,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0493,-22.73417,-47.34813,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0496,-22.73417,-47.33087,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0499,-22.73417,-47.31363,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0502,-22.73417,-47.29637,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0505,-22.73417,-47.27913,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0508,-22.73417,-47.26187,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0511,-22.73417,-47.24462,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0514,-22.73417,-47.22737,,,Corpo d'água continental,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0517,-22.73417,-47.21012,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0520,-22.73417,-47.19288,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0523,-22.7385,-47.40563,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0526,-22.7385,-47.38838,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0529,-22.7385,-47.37112,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0532,-22.7385,-47.35388,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0535,-22.7385,-47.33662,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0538,-22.7385,-47.31938,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0541,-22.7385,-47.30212,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0544,-22.7385,-47.28487,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0547,-22.7385,-47.26763,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0550,-22.7385,-47.25037,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0553,-22.7385,-47.23313,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0556,-22.7385,-47.21587,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0559,-22.7385,-47.19862,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0562,-22.74283,-47.41137,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0565,-22.74283,-47.39413,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0568,-22.74283,-47.37687,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0571,-22.74283,-47.35963,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0574,-22.74283,-47.34237,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0577,-22.74283,-47.32512,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0580,-22.74283,-47.30788,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0583,-22.74283,-47.29062,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0586,-22.74283,-47.27338,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0589,-22.74283,-47.25612,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0592,-22.74283,-47.23888,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0595,-22.74283,-47.22162,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0598,-22.74283,-47.20437,LVd6,LVd,LVd - Latossolo Vermelho Distrófico,LATOSSOLO,VERMELHO,Distrófico,média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0601,-22.74717,-47.41712,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0604,-22.74717,-47.39988,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0607,-22.74717,-47.38263,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0610,-22.74717,-47.36538,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0613,-22.74717,-47.34813,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0616,-22.74717,-47.33087,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0619,-22.74717,-47.31363,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0622,-22.74717,-47.29637,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0625,-22.74717,-47.27913,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0628,-22.74717,-47.26187,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0631,-22.74717,-47.24462,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0634,-22.74717,-47.22737,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0637,-22.74717,-47.21012,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0640,-22.74717,-47.19288,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0643,-22.7515,-47.40563,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0646,-22.7515,-47.38838,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0649,-22.7515,-47.37112,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0652,-22.7515,-47.35388,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0655,-22.7515,-47.33662,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0658,-22.7515,-47.31938,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0661,-22.7515,-47.30212,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0664,-22.7515,-47.28487,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0667,-22.7515,-47.26763,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0670,-22.7515,-47.25037,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0673,-22.7515,-47.23313,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0676,-22.7515,-47.21587,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0679,-22.7515,-47.19862,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0682,-22.75583,-47.41137,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0685,-22.75583,-47.39413,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0688,-22.75583,-47.37687,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0691,-22.75583,-47.35963,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0694,-22.75583,-47.34237,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0697,-22.75583,-47.32512,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0700,-22.75583,-47.30788,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0703,-22.75583,-47.29062,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0706,-22.75583,-47.27338,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0709,-22.75583,-47.25612,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0712,-22.75583,-47.23888,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0715,-22.75583,-47.22162,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0718,-22.75583,-47.20437,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0721,-22.76017,-47.41712,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0724,-22.76017,-47.39988,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0727,-22.76017,-47.38263,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0730,-22.76017,-47.36538,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0733,-22.76017,-47.34813,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0736,-22.76017,-47.33087,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0739,-22.76017,-47.31363,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0742,-22.76017,-47.29637,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0745,-22.76017,-47.27913,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0748,-22.76017,-47.26187,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0751,-22.76017,-47.24462,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0754,-22.76017,-47.22737,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0757,-22.76017,-47.21012,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0760,-22.76017,-47.19288,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0763,-22.7645,-47.40563,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0766,-22.7645,-47.38838,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0769,-22.7645,-47.37112,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0772,-22.7645,-47.35388,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0775,-22.7645,-47.33662,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0778,-22.7645,-47.31938,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0781,-22.7645,-47.30212,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0784,-22.7645,-47.28487,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0787,-22.7645,-47.26763,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0790,-22.7645,-47.25037,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0793,-22.7645,-47.23313,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0796,-22.7645,-47.21587,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0799,-22.7645,-47.19862,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0802,-22.76883,-47.41137,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0805,-22.76883,-47.39413,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0808,-22.76883,-47.37687,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0811,-22.76883,-47.35963,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0814,-22.76883,-47.34237,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0817,-22.76883,-47.32512,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0820,-22.76883,-47.30788,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0823,-22.76883,-47.29062,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0826,-22.76883,-47.27338,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0829,-22.76883,-47.25612,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0832,-22.76883,-47.23888,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0835,-22.76883,-47.22162,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0838,-22.76883,-47.20437,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0841,-22.77317,-47.41712,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0844,-22.77317,-47.39988,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0847,-22.77317,-47.38263,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0850,-22.77317,-47.36538,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0853,-22.77317,-47.34813,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0856,-22.77317,-47.33087,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0859,-22.77317,-47.31363,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0862,-22.77317,-47.29637,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0865,-22.77317,-47.27913,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0868,-22.77317,-47.26187,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0871,-22.77317,-47.24462,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0874,-22.77317,-47.22737,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0877,-22.77317,-47.21012,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0880,-22.77317,-47.19288,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0883,-22.7775,-47.40563,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0886,-22.7775,-47.38838,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0889,-22.7775,-47.37112,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0892,-22.7775,-47.35388,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0895,-22.7775,-47.33662,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0898,-22.7775,-47.31938,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0901,-22.7775,-47.30212,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0904,-22.7775,-47.28487,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0907,-22.7775,-47.26763,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0910,-22.7775,-47.25037,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0913,-22.7775,-47.23313,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0916,-22.7775,-47.21587,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0919,-22.7775,-47.19862,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0922,-22.78183,-47.41137,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0925,-22.78183,-47.39413,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0928,-22.78183,-47.37687,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0931,-22.78183,-47.35963,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0934,-22.78183,-47.34237,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0937,-22.78183,-47.32512,,,Corpo d'água continental,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0940,-22.78183,-47.30788,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0943,-22.78183,-47.29062,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0946,-22.78183,-47.27338,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0949,-22.78183,-47.25612,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0952,-22.78183,-47.23888,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0955,-22.78183,-47.22162,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0958,-22.78183,-47.20437,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0961,-22.78617,-47.41712,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0964,-22.78617,-47.39988,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0967,-22.78617,-47.38263,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0970,-22.78617,-47.36538,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0973,-22.78617,-47.34813,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0976,-22.78617,-47.33087,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0979,-22.78617,-47.31363,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0982,-22.78617,-47.29637,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0985,-22.78617,-47.27913,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0988,-22.78617,-47.26187,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0991,-22.78617,-47.24462,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0994,-22.78617,-47.22737,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F0997,-22.78617,-47.21012,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1000,-22.78617,-47.19288,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1003,-22.7905,-47.40563,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1006,-22.7905,-47.38838,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1009,-22.7905,-47.37112,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1012,-22.7905,-47.35388,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1015,-22.7905,-47.33662,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1018,-22.7905,-47.31938,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1021,-22.7905,-47.30212,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1024,-22.7905,-47.28487,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1027,-22.7905,-47.26763,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1030,-22.7905,-47.25037,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1033,-22.7905,-47.23313,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1036,-22.7905,-47.21587,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1039,-22.7905,-47.19862,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1042,-22.79483,-47.41137,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1045,-22.79483,-47.39413,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1048,-22.79483,-47.37687,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1051,-22.79483,-47.35963,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1054,-22.79483,-47.34237,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1057,-22.79483,-47.32512,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1060,-22.79483,-47.30788,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1063,-22.79483,-47.29062,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1066,-22.79483,-47.27338,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1069,-22.79483,-47.25612,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1072,-22.79483,-47.23888,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1075,-22.79483,-47.22162,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1078,-22.79483,-47.20437,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1081,-22.79917,-47.41712,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1084,-22.79917,-47.39988,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1087,-22.79917,-47.38263,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1090,-22.79917,-47.36538,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1093,-22.79917,-47.34813,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1096,-22.79917,-47.33087,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1099,-22.79917,-47.31363,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1102,-22.79917,-47.29637,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1105,-22.79917,-47.27913,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1108,-22.79917,-47.26187,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1111,-22.79917,-47.24462,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1114,-22.79917,-47.22737,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1117,-22.79917,-47.21012,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1120,-22.79917,-47.19288,PVAd5,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média e média/argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1123,-22.8035,-47.40563,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1126,-22.8035,-47.38838,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1129,-22.8035,-47.37112,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1132,-22.8035,-47.35388,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1135,-22.8035,-47.33662,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1138,-22.8035,-47.31938,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1141,-22.8035,-47.30212,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1144,-22.8035,-47.28487,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1147,-22.8035,-47.26763,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1150,-22.8035,-47.25037,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1153,-22.8035,-47.23313,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1156,-22.8035,-47.21587,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1159,-22.8035,-47.19862,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1162,-22.80783,-47.41137,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1165,-22.80783,-47.39413,PVAd20,PVAd,PVAd - Argissolo Vermelho-Amarelo Distrófico,ARGISSOLO,VERMELHO-AMARELO,Distrófico,arenosa/média,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1168,-22.80783,-47.37687,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1171,-22.80783,-47.35963,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1174,-22.80783,-47.34237,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1177,-22.80783,-47.32512,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1180,-22.80783,-47.30788,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1183,-22.80783,-47.29062,LVwf1,LVwf,LVwf - Latossolo Vermelho Acriférrico,LATOSSOLO,VERMELHO,Acriférrico,argilosa e muito argilosa,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1186,-22.80783,-47.27338,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1189,-22.80783,-47.25612,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1192,-22.80783,-47.23888,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1195,-22.80783,-47.22162,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+F1198,-22.80783,-47.20437,,,Área Urbana,None,None,None,None,"IBGE BDIA (pedo_area, 1:250.000)",https://geoservicos.ibge.gov.br/geoserver/BDIA/wms,08/12/2026
+,,,,,,,,,,,,
+RESUMO DAS UNIDADES NA AMOSTRA (400 pontos),,,,,,,,,,,,
+unidade,n_pontos_amostra,pct_amostra,,,,,,,,,,
+Área Urbana,134,33.5,,,,,,,,,,
+LVwf1,103,25.75,,,,,,,,,,
+PVAd20,74,18.5,,,,,,,,,,
+LVd6,72,18.0,,,,,,,,,,
+Área Urbana,11,2.75,,,,,,,,,,
+PVAd9,5,1.25,,,,,,,,,,
+PVAd5,1,0.25,,,,,,,,,,

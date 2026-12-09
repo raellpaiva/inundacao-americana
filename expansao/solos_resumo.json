@@ -1,0 +1,44 @@
+[
+ {
+  "unidade": "None",
+  "legenda": "Área Urbana",
+  "n_pontos": 134,
+  "pct_amostra": 33.5
+ },
+ {
+  "unidade": "LVwf1",
+  "legenda": "LVwf - Latossolo Vermelho Acriférrico",
+  "n_pontos": 103,
+  "pct_amostra": 25.75
+ },
+ {
+  "unidade": "PVAd20",
+  "legenda": "PVAd - Argissolo Vermelho-Amarelo Distrófico",
+  "n_pontos": 74,
+  "pct_amostra": 18.5
+ },
+ {
+  "unidade": "LVd6",
+  "legenda": "LVd - Latossolo Vermelho Distrófico",
+  "n_pontos": 72,
+  "pct_amostra": 18.0
+ },
+ {
+  "unidade": "None",
+  "legenda": "Corpo d'água continental",
+  "n_pontos": 11,
+  "pct_amostra": 2.75
+ },
+ {
+  "unidade": "PVAd9",
+  "legenda": "PVAd - Argissolo Vermelho-Amarelo Distrófico",
+  "n_pontos": 5,
+  "pct_amostra": 1.25
+ },
+ {
+  "unidade": "PVAd5",
+  "legenda": "PVAd - Argissolo Vermelho-Amarelo Distrófico",
+  "n_pontos": 1,
+  "pct_amostra": 0.25
+ }
+]

@@ -1,0 +1,59 @@
+{
+ "estacao": "A726 - PIRACICABA",
+ "latitude": -22.70305555,
+ "longitude": -47.62333332,
+ "distancia_km_americana": 30.2,
+ "fonte": "INMET - ZIPs anuais publicos (dadoshistoricos)",
+ "fonte_url": "https://portal.inmet.gov.br/uploads/dadoshistoricos/{ano}.zip",
+ "catalogo_estacoes_url": "https://apitempo.inmet.gov.br/estacoes/T",
+ "data_acesso": "08/12/2026",
+ "agregacao": "soma das leituras horarias por dia em hora local (UTC-3); dias sem nenhuma leitura tem chuva_mm em branco",
+ "periodo": "2020-12-31 a 2026-11-30 (2020-12-31 e parcial: 3h)",
+ "n_dias": 2161,
+ "totais_anuais_mm": {
+  "2022": 651.0,
+  "2023": 1334.2,
+  "2024": 840.2,
+  "2025": 652.4,
+  "2026": 1561.6
+ },
+ "cobertura_por_ano": {
+  "2020": {
+   "dias": 1,
+   "dias_sem_leitura": 1,
+   "media_horas_dia": 0.0
+  },
+  "2021": {
+   "dias": 365,
+   "dias_sem_leitura": 365,
+   "media_horas_dia": 0.0
+  },
+  "2022": {
+   "dias": 365,
+   "dias_sem_leitura": 69,
+   "media_horas_dia": 19.4
+  },
+  "2023": {
+   "dias": 365,
+   "dias_sem_leitura": 0,
+   "media_horas_dia": 24.0
+  },
+  "2024": {
+   "dias": 366,
+   "dias_sem_leitura": 35,
+   "media_horas_dia": 21.4
+  },
+  "2025": {
+   "dias": 365,
+   "dias_sem_leitura": 90,
+   "media_horas_dia": 17.7
+  },
+  "2026": {
+   "dias": 334,
+   "dias_sem_leitura": 0,
+   "media_horas_dia": 24.0
+  }
+ },
+ "lacunas": "Estacao sem nenhum dado em todo o ano de 2021 (arquivo anual com todas as linhas em branco); jan-fev/2022 sem dados; jan-mar/2025 sem dados (fev-mar zerados, jan e abr parciais); 2024 com 35 dias sem leitura. Totais anuais de 2021, 2022, 2024 e 2025 estao subestimados e NAO sao comparaveis entre anos.",
+ "nota_representatividade": "Em 26/10/2026 a estacao registrou 0,0 mm (24h de leitura) enquanto Americana teve >100 mm/24h e alagamentos; em 24-26/11/2026 registrou 0,0 / 6,4 / 4,0 mm contra 74 mm noticiados em Americana. Chuvas convectivas localizadas: a estacao a 30 km nem sempre representa a chuva em Americana."
+}

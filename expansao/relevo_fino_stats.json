@@ -1,0 +1,14 @@
+{
+ "n_pontos": 1200,
+ "altitude_min_m": 502.0,
+ "altitude_max_m": 659.0,
+ "altitude_media_m": 574.7,
+ "altitude_mediana_m": 575.5,
+ "declividade_media_pct": 8.01,
+ "declividade_max_pct": 41.89,
+ "resolucao_m_por_pixel": 17.62,
+ "grade": "40x30",
+ "fonte": "AWS Terrain Tiles Terrarium (base SRTM), zoom 13",
+ "fonte_url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png",
+ "data_acesso": "08/12/2026"
+}
